@@ -81,13 +81,14 @@
         "concurrency_policy": "memory_only",
         "coordination": "short_admission_lock_and_per_task_gpu_reservations_v1",
         "enabled": true,
-        "max_attempts_per_task": 1,
+        "max_attempts_per_task": 2,
         "max_jobs_per_gpu": null,
         "max_temperature_c": 90,
         "measurement_mode": "ordinary_accuracy",
         "memory_estimate_policy": "verified_profile",
         "memory_headroom_policy": "lab_permissive_v1",
         "memory_reserve_mib": 0,
+        "oom_retry_queue_position": "tail",
         "verified_profiles": {}
       },
       "capacity_packing_status": "frozen_contract_opt_in_gpu_acceptance_pending",
@@ -138,7 +139,7 @@
   ],
   "program_id": "mvcnet",
   "prompt_governance": {
-    "expected_active_chain_id": "mvcnet-transaction-v4.1",
+    "expected_active_chain_id": "mvcnet-transaction-v4.2",
     "index": "ai4s/PROMPT_INDEX.yaml",
     "mismatch_policy": "BLOCK"
   },

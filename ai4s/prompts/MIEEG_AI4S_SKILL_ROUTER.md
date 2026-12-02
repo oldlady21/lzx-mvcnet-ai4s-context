@@ -30,7 +30,7 @@ description: 在 MI-EEG 仓库中启动、恢复或审阅已登记的 AI4S Progr
 
 MVCNet 与 DSAINet 的新委托按[选题、验证与串行续接规则](../README.md#mvcnet-与-dsainet-的新研究委托)比较构思结果。
 
-**正式文献库已启用按需检索。** 构思新方向、寻找机制近邻或选择关键对照时，主 Agent 自主判断外部证据能否改变当前取舍，可直接查询 [refs/papers 正式库](../../refs/papers/_index/README.md)。已有 Program 证据、精读卡或上轮已核实的定位足够时直接推进，无需逐轮检索或记录跳过理由。
+**正式文献库已启用按需检索。** 构思新方向、寻找机制近邻或选择关键对照时，主 Agent 自主判断外部证据能否改变当前取舍，可直接查询 [refs/papers 正式库](https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/refs/papers/_index/PUBLIC_SEARCH.md)。已有 Program 证据、精读卡或上轮已核实的定位足够时直接推进，无需逐轮检索或记录跳过理由。
 
 围绕一个待决问题，以机制、协议或对照关键词查询已整理总账。优先读少量命中，按返回的版本、PDF 页码和实验协议核实真正影响决定的原文。在已有 brief 记下论文 ID、版本或路径、页码，以及它改变或限定了哪个假设或对照。将论文事实与本项目迁移设想分别表述。
 

@@ -11,7 +11,7 @@
 | 查清某项取舍的依据 | [有效决策](DECISIONS.md#当前有效决策入口) |
 | 设计、继续或核对一个 Program 的研究 | [AI4S 工作入口](ai4s/README.md) |
 | 查协议、比较结果或实验原件 | [实验记录](experiments/README.md) · [结果归档](results/README.md) |
-| 查原文、读精读卡或整理实验室来件 | [文献与复现材料](refs/README.md) |
+| 查原文、读精读卡或整理实验室来件 | [文献与复现材料](https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/refs/papers/_index/PUBLIC_SEARCH.md) |
 | 生成 GPT 讨论库的本地预览 | [同步说明](docs/GPT_CONTEXT_SYNC.md) |
 
 ## 当前研究阶段

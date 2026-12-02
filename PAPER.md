@@ -26,7 +26,7 @@ DSAINet 与 MVCNet 的长期方向由各自的活动 L3 维护。当轮干预、
 | 这些信息能否转成相对基线的净收益？ | 先用冻结 checkpoint 的消融、支持区域或顺序扰动确定模型依赖的线索，再用独立基线和匹配控制检验新结构的效用。 |
 | 收益对随机种子、被试和评估条件是否稳定？ | 预先固定候选、比较和汇总方式，报告被试风险与已有选择暴露。跨 seed 的正筛查、跨被试稳定性和跨数据泛化需要各自的证据。 |
 
-文献筛选沿用 2025 至 2026 年、至少一个 MI-EEG 数据集、以网络结构或模块为核心的口径，优先有作者代码且与当前比较直接相关的工作。期刊原则上为中科院二区及以上，会议至少 CCF-B。优先核对 TBME、TNSRE、JNE、JBHI，再延伸到相关 AI 和信号处理研究。既定正式高价值池排除 Scientific Reports 与 Frontiers。预训练、基础模型、测试时适配与主要依赖损失或特征对齐的方法供对照和设计参考。 [固定筛选口径](_work/paper_refresh_20260923/PAPER.before.md#文献搜集固定口径) · [正式文献库](refs/papers/_index/README.md)
+文献筛选沿用 2025 至 2026 年、至少一个 MI-EEG 数据集、以网络结构或模块为核心的口径，优先有作者代码且与当前比较直接相关的工作。期刊原则上为中科院二区及以上，会议至少 CCF-B。优先核对 TBME、TNSRE、JNE、JBHI，再延伸到相关 AI 和信号处理研究。既定正式高价值池排除 Scientific Reports 与 Frontiers。预训练、基础模型、测试时适配与主要依赖损失或特征对齐的方法供对照和设计参考。 [固定筛选口径](_work/paper_refresh_20260923/PAPER.before.md#文献搜集固定口径) · [正式文献库](https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/refs/papers/_index/PUBLIC_SEARCH.md)
 
 ## 3. 数据与比较协议
 

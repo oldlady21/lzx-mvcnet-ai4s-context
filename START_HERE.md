@@ -1,8 +1,8 @@
 # lzx-mvcnet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-mvcnet-ai4s-context
-导出时间（UTC）：2026-11-28T11:18:05.432235+00:00
-快照身份：`175ca63eaae40b7375ab394f2244cdf7c75784488a374a69688f08898d31c086`
+导出时间（UTC）：2026-12-02T16:58:22.407106+00:00
+快照身份：`edb375272a890e9d0efe4527d37acb6a9fee8edbd02c5dc8177a5b73bf05d3aa`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
@@ -17,17 +17,24 @@
 {
   "mvcnet": {
     "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-    "source_sha256": "63e09c871e65ba4b305f65ba3e8fcc657538382327e298606cf31ee34d79e109",
+    "source_sha256": "bbd2f05109487e1ed688ca8856390d119c013fec70fcf6cb8138c71896ef3590",
     "source_public_url": "https://github.com/oldlady21/lzx-mvcnet-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.yaml",
     "source_in_this_repository": true,
-    "source_updated_at": "2026-11-28T11:07:15.985509+00:00",
-    "status": "COMPLETE_MAX_ROUNDS",
-    "paused": true,
-    "active_run": null,
+    "source_updated_at": "2026-12-02T15:58:25.548255+00:00",
+    "status": "WAITING_REMOTE",
+    "paused": false,
+    "active_run": {
+      "round_id": "mvcnet-paired-temporal-binding-001-development-v1",
+      "dispatch_status": "REMOTE_ACCEPTED"
+    },
     "active_operation": null
   }
 }
 ```
+
+## 文献检索
+
+[MI-EEG 文献检索指南](https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/refs/papers/_index/PUBLIC_SEARCH.md)
 
 ## 阅读顺序
 
@@ -49,7 +56,7 @@
 - [ai4s/PROMPT_INDEX.yaml](<ai4s/PROMPT_INDEX.yaml>)
 - [ai4s/README.md](<ai4s/README.md>)
 - [ai4s/programs/mvcnet/PROGRAM.yaml](<ai4s/programs/mvcnet/PROGRAM.yaml>)
-- [ai4s/programs/mvcnet/PROJECT_PROMPT_v4.1.md](<ai4s/programs/mvcnet/PROJECT_PROMPT_v4.1.md>)
+- [ai4s/programs/mvcnet/PROJECT_PROMPT_v4.2.md](<ai4s/programs/mvcnet/PROJECT_PROMPT_v4.2.md>)
 - [ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md](<ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md>)
 - [ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml](<ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml>)
 - [ai4s/programs/mvcnet/research/STATE.yaml](<ai4s/programs/mvcnet/research/STATE.yaml>)
@@ -80,6 +87,7 @@
 ## 未公开范围
 
 - 论文PDF、*-paper.md原文读取稿/全文翻译及DOCX继续作为网页项目稳定附件，未纳入公开同步。
+- 文献本地总账、库存、待核版本、入库日志、迁移回执和检索数据库均留在本地。母库仅提供公开检索指南、分类和研究问题索引。
 - boundary.py有多个同名实例，未确认截图文件身份，未纳入。
 - 不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。
 - 不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。
