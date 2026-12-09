@@ -32,7 +32,15 @@ MVCNet 与 DSAINet 的新委托按[选题、验证与串行续接规则](../READ
 
 **正式文献库已启用按需检索。** 构思新方向、寻找机制近邻或选择关键对照时，主 Agent 自主判断外部证据能否改变当前取舍，可直接查询 [refs/papers 正式库](https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/refs/papers/_index/PUBLIC_SEARCH.md)。已有 Program 证据、精读卡或上轮已核实的定位足够时直接推进，无需逐轮检索或记录跳过理由。
 
-围绕一个待决问题，以机制、协议或对照关键词查询已整理总账。优先读少量命中，按返回的版本、PDF 页码和实验协议核实真正影响决定的原文。在已有 brief 记下论文 ID、版本或路径、页码，以及它改变或限定了哪个假设或对照。将论文事实与本项目迁移设想分别表述。
+各 Program 在构思、核对协议或设计对照时，按当前待决问题选用相应入口，可单独使用其中一项。
+
+| 需要作出的判断 | 优先使用的入口 | 核对重点 |
+|---|---|---|
+| 原论文结果能否与本轮协议比较？ | 用 `query-facts` 按数据集、划分和目标被试数据用途筛选协议事实。 | 沿字段的原文定位核对训练、选模和测试分别用了哪些人、会话或试次，再决定比较范围。 |
+| 已发表的消融能否排除当前的简单解释？ | 用 `search-text` 查已解析论文的实验章节。已知论文时用 `--paper` 限定，定位消融表时加 `--tables-only`。 | 对照表头、脚注与方法段，查清移除了什么、两臂保留哪些输入、参数或训练机会。 |
+| 新机制与哪种已有方法最接近，哪项对照能区分它们？ | 用 `search` 以干预位置、算子或预测查询正式总账。需要核实具体结构时，用 `search-text` 定位方法段；需要追踪来源时再查 `citations`。 | 比较实际信息路径与可观察预测，区分论文已验证的效果和向本 Program 迁移的假设。 |
+
+只有核实的文献事实确实改变了设计、对照或其适用范围时，才在现有 brief 留一句依据。例如：“[论文 ID、版本或路径，页码或表号] 的两臂同时改变了输入和融合位置，因此本轮固定输入，只比较融合位置。”已有证据足够时直接推进。
 
 确需扩大召回或定位指定 PDF 时，再用[原文检索](../references/lab_literature_lookup.py)。库内无命中仅说明本地覆盖有限；正式查新沿用既有触发条件。以下命令从仓库根运行。
 
@@ -41,6 +49,15 @@ $researchPython = '[REDACTED_MACHINE]'
 & $researchPython -X utf8 ai4s/references/paper_library.py search '梯度 多损失' --limit 3
 & $researchPython -X utf8 ai4s/references/lab_literature_lookup.py 'global local decoupling'
 & $researchPython -X utf8 ai4s/references/lab_literature_lookup.py 'ablation gated memory' --paper '06-ai-methods/01-architecture-theory/03_2026_CVPR_局部卷积与全局记忆解耦.pdf'
+```
+
+**试点检索入口（协议结构化筛选与已解析全文检索）：** 当需要按数据集、划分方式或目标被试数据用途做协议初分组，或在已解析论文的正文/表格深处定位细节时，可直接调用以下试点命令（与现有总账共用 `refs/papers/_index/search.sqlite`，无需额外运行环境）。返回结果仅提供协议初分组与原论文原生报告值，仍须按返回页码/引句核对测试会话、试次范围与预处理细节，不替代本地 UEP 复跑或授予实验权限；标注 `visual_table_manual` 的非文本表格数值依赖人工视觉复核。
+
+```powershell
+& $researchPython -X utf8 ai4s/references/paper_library.py query-facts --dataset BCI-IV-2a --split loso --pack protocol
+& $researchPython -X utf8 ai4s/references/paper_library.py search-text 'euclidean alignment online' --limit 5
+& $researchPython -X utf8 ai4s/references/paper_library.py search-text 'ablation' --paper dsainet --tables-only
+& $researchPython -X utf8 ai4s/references/paper_library.py citations dbconformer
 ```
 
 调用方已准备的上下文替代 Phase 0/1 的重复准备，采用 Phase 1.5 多视角、Phase 2 构思及 Phase 3 合并。跳过 standalone 的 wiki rebuild、pilot、完整评审／报告、wiki 写入和自动后续阶段。输出回原 research 目录／brief，记录实际 `adapted` 范围与产物引用；技能不可用时主 Agent 可完成等价构思并如实注明，不假称已调用。

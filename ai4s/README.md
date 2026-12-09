@@ -14,6 +14,8 @@ Foundry 独立生成候选，由用户选择后交接给相应 Program。用户�
 
 ## 每次任务的读取顺序
 
+干净 checkout 提供提示链、Program 配置、共享执行代码与离线测试。接续现有研究时，从该 Program 的可核验备份恢复与目标 Run 对应的 State、Evidence Index、冻结合同及其清单所需产物，再按原绑定核对。离线接口测试可直接运行 `python -B tests/run_ai4s_transaction_regression.py --suite interfaces`。
+
 1. 从 `PROMPT_INDEX.yaml` 找到 Program 条目，结合 State 中所选对象的身份选链：新设计用 active_chain；已有 Run／operation／冻结续接用其精确旧工作绑定。共享 L1/L2 本轮只读适用版本，模型差异查对应 L3。
 2. 查运行时读取 `PROGRAM.yaml` 与 `research/STATE.yaml` 的 active_run、active_operation、campaign/续接身份；查结果时用 `research/EVIDENCE_INDEX.yaml` 的精确 evidence ID。由这些引用定位合同、准备记录、staging 或 intake，不从目录新旧或标题猜当前对象。
 3. 只读取所选对象及核验所需的直接引用。先用 [历史路径映射](archive/PATH_MAP.json) 解析旧路径。历史 staging、Run 或其他机器产物在本地缺失时，按[外盘归档资产指南](../docs/ASSET_ARCHIVE.md)查对应索引、清单和批次回执。缺少明确路径时，在该 Program 内按文件名查找。
@@ -21,6 +23,8 @@ Foundry 独立生成候选，由用户选择后交接给相应 Program。用户�
    各 Program 新合同冻结前运行 `python scripts/ai4s/transaction.py validate-new --contract <合同路径>`；缺少精简回传策略会阻断冻结续接、打包和新 Run 登记。按该文档“精简回传”填写实际分析依赖；全 Program 历史实验归档/本地清理使用 [全库执行提示词](prompts/ALL_PROGRAMS_HISTORICAL_CLEANUP_AGENT_PROMPT.md)。覆盖实际目录与索引外实验，不限 checkpoint、大文件或 Lab10 匹配项；盘点清单仅作定位，保留端及消费者仍逐项核验。
    字段、返回结构、遥测补写或来源子清单发生变化时，按 runtime“字段接口与产物闭环”验证实际生产者到消费者，运行原统一入口的 `--suite interfaces`；通用接口通过不替代 Program 专属分析／复用分支覆盖。近期案例与修复见 [_work/retro_field_contract_20261028/REPORT.md](_work/retro_field_contract_20261028/REPORT.md)。
 5. 用 `python scripts/ai4s/program_controller.py --program <program> next-action` 查动作。摘要、日志和解释均不授予执行权限；按原授权及冻结规则推进。
+
+选下一题时，依[串行探索中的选题复核](prompts/LEVEL2_EXECUTION_v4.1.md#串行探索中的选题复核)判断上一轮局部发现的适用范围。收尾按[研究总览怎样读写](prompts/LEVEL2_EXECUTION_v4.1.md#研究总览怎样读写)把改变设计的认识合并回同一主题。两个已重整的入口为 [MVCNet 研究总览](programs/mvcnet/research/CURRENT_UNDERSTANDING.md) 和 [DSAINet 研究总览](programs/dsainet/research/CURRENT_UNDERSTANDING.md)。
 
 ### v4 追加核验与阶段汇报
 
@@ -32,12 +36,21 @@ Foundry 独立生成候选，由用户选择后交接给相应 Program。用户�
 
 MVCNet 和 DSAINet 均已接入 Transaction v2。接入不启动实验；当前状态仍以 State 为准。旧 VOGD operation 已按用户授权关闭，未记为 verified intake 或科学负结果。
 
+## 新 Program 如何选择第一项和后续主创新
+
+新接入默认用[研究原则 L1 v4.1](prompts/LEVEL1_RESEARCH_v4.1.md#1-选择能改变研究判断的行动) 和[执行规范 L2 v4.1](prompts/LEVEL2_EXECUTION_v4.1.md#2-用现有-brief-完成一页决策)准备候选链，按[项目接入](prompts/PROJECT_ADMISSION.md)确认。已有 Program 的新工作由 Prompt Index 选链，具体宿主、数据与比较由各自活动 L3 落实。
+
+1. 尚缺第一项主创新 A 时，围绕成熟基模的具体局限做可证伪的干预。可信信号出现后，先补会改变 A 去留的证据。
+2. A 已可作为宿主时，固定 A，选择另一项有独立预测的核心问题。只有指出 A 在哪种条件下仍会失效，才据此选择更能区分解释的开发库，并预留原优势库的回测。强对照若追平候选，就按证据收窄机制解释。
+3. 核心方法已足以支撑论文时，集中复核并收敛。训练配比、稳定性或效率等辅助项最后按完整核心方法上的边际价值决定去留。
+
 ### MVCNet 与 DSAINet 的新研究委托
 
 本节适用于 MVCNet 与 DSAINet 的新委托。分别读取 [Prompt Index](PROMPT_INDEX.yaml) 登记的活动 L3，确定各自的研究主线。按当次任务确定可做的阶段、数据、预算与交回点。仅设计、仅核查、暂停或只上传均按用户指定范围执行。已有委托和冻结工作沿用原约定。
 
 - **选下一项。** 在选案时用现有 brief 说明：哪条论文判断仍未解决，候选与最强简单解释在哪个条件下预测不同，结果将改变什么取舍。MVCNet 对照其 L3 中的跨人类别线索与利用条件；DSAINet 对照其 L3 中的多尺度时空表征、双分支分工与交互问题。优先选能解决重要未知的方案，再选足以区分解释的最低成本验证。关键对照和适用边界补证也可优先；仅改善局部近似或少量参数的方案，按它能回答的问题或可实测的效用与成本确定优先级。
-- **选验证方式。** 冻结保真直接检验候选的预测时，才用它决定科学去留，例如检验低成本替换能否保住某条判别信息。效应依赖共同学习时，零训练只核查必要前提，如输入线索可观测、干预生效、对照匹配。数据合格、有可证伪预测和必要对照后，按 [L2 的有限联合训练规则](prompts/LEVEL2_EXECUTION_v4.0.md#2-用现有-brief-完成一页决策)设计最小比较，训练规模随问题确定。零步接线、梯度或恒等回退通过只说明技术可行。
+- **MVCNet 新研究。** 默认在 BNCI2014002 的 S0（VCN-P1）上寻找解决另一项类别判别局限的机制 M，用 S0 与匹配控制分别检查净收益和专属预测。初筛判断是否值得复核，指标、数值与代价随主张事前冻结。出现可信信号后固定 M，优先在 001 跨任务复核，再检查加入原 raw/flip 配比后的条件增量和交互。匹配控制追平时，记录一般干预效用并收束专属解释。数据角色及晋级细则见 [MVCNet L3](programs/mvcnet/PROJECT_PROMPT_v4.4.md)，近期轮次安排见[研究总览](programs/mvcnet/research/CURRENT_UNDERSTANDING.md)。
+- **选验证方式。** 冻结保真直接检验候选的预测时，才用它决定科学去留，例如检验低成本替换能否保住某条判别信息。效应依赖共同学习时，零训练只核查必要前提，如输入线索可观测、干预生效、对照匹配。数据合格、有可证伪预测和必要对照后，按 Program 当前绑定的 L2 第 2 节设计最小比较，训练规模随问题确定。零步接线、梯度或恒等回退通过只说明技术可行。
 - **串行续接。** 在获准自主寻找候选时，一次推进一项。候选失败就登记其关闭范围；只要仍有可区分的新预测，实际开始下一项，续接限于已获准的阶段。例如仅授权构思时只推进设计。若只是换算子却仍在检验同一个预测，先结合历史反例换一个解释。允许的证据和资源已无法区分剩余解释时，说明试过什么、缺什么以及重新推进的条件；连续失败次数本身不决定整项委托的去留。
 - **模型分工。** GPT-6.2 Sol High 负责日常构思（提出备选、整理历史反例）、执行已定核查、判读结果并给出去留建议。进入具体 idea 设计、选定关键对照或决定候选去留时，由 GPT-6.2 Astra High 担任主 Agent，依据证据作决定。定案后的日常工作交回 Sol High，出现下一个研究决策时再由 Astra High 主持。
 - **执行方式。** 宿主支持切换主模型时按上述阶段切换。主模型在会话内固定时，可用 Astra High 主会话串行委派 Sol High 完成日常工作并回收证据，沿同一委托推进。若当前是 Sol 主会话且无法切换主模型，到决策点时带着待决问题、关键证据和备选对照交接给 Astra High 主会话；按实际执行者记录。外部第二意见及机制反复或关键证据冲突时的定向复核仍由 Neon High 承担，见[科研交叉思考](prompts/EXTERNAL_REVIEW.md#科研交叉思考)。
@@ -47,7 +60,7 @@ MVCNet 和 DSAINet 均已接入 Transaction v2。接入不启动实验；当前�
 
 当前活动链以 Prompt Index 为准。正式候选的选择审计、benchmark 和 Claim 判断按 `prompts/EVALUATION_EVIDENCE.md` 执行，普通探索不建立正式评估台账。外审何时触发、如何联合审查及复用，见 [`prompts/EXTERNAL_REVIEW.md`](prompts/EXTERNAL_REVIEW.md)。普通探索不例行外审，高风险设计或实现按需复核；正式 Claim 采用一次覆盖完整的联合审查，并保留两份职责报告和真实 trace。冻结合同已有的审查要求继续有效。
 
-MVCNet 和 DSAINet 的新工作均使用 L3 v4.2，共享 L1/L2 v4.0。MVCNet 于 2026-11-30 切换，DSAINet 于 2026-12-01 切换，日期按北京时间。两者在此之前分别于 11 月 19 日和 11 月 21 日启动 L3 v4.1。精确激活记录与历史绑定见 [Prompt Index](PROMPT_INDEX.yaml)。
+五个 Program 的新工作均使用共享 L1/L2 v4.1。MVCNet 使用 L3 v4.4，DSAINet 使用 L3 v4.3，DBConformer、OTA 和 SST-DPN 使用 L3 v4.1。DSAINet 的第 18 项扩大复验已按原合同和 L3 v4.2 正式收尾，之后才切换新工作入口。[DSAINet L3](programs/dsainet/PROJECT_PROMPT_v4.3.md) · [逐链核验记录](_work/shared_v41_20261204/REPORT.md) · [当前活动索引](PROMPT_INDEX.yaml)
 
 2026-11-17：DSAINet、MVCNet 与 DBConformer 的新工作默认链先后激活 v4.0。各 Program 的当前版本查 [Prompt Index](PROMPT_INDEX.yaml)，既有 campaign、冻结 Run 和执行授权按精确绑定读取。见 [v4.0 离线验收](_work/prompt_v4_design_20261116/REPORT.md)与 [v3.4 激活验收](_work/prompt_v34_implementation_20261111/ACTIVATION.md)。
 

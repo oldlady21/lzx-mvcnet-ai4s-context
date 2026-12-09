@@ -8,7 +8,7 @@
 
 | 研究线 | 当前要跟进的工作 |
 | --- | --- |
-| DSAINet | 核对空间梯度个体差异对照已登记的预算续接 Run。完成验收后，按冻结比较判断结果如何影响下一项结构选择。 [DSAINet State](ai4s/programs/dsainet/research/STATE.yaml) |
+| DSAINet | 跨头共识调节复核已结案。当前验证双尺度读出的同刻共波动是否提供增量，并以同容量时间错位读出作为对照。 [DSAINet State](ai4s/programs/dsainet/research/STATE.yaml) |
 | MVCNet | raw/flip 四库开发复核已收尾。001 保留原开发正信号，004、002、Zhou 均未过等权增量门，登记 NO_SIGNAL。 [MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
 | 其他 Program | 按各自授权并行探索。给已有结果登记去留，取出能帮助 DSAINet 区分解释或选择对照的证据。 [Program 入口](README.md#ai4s-program-与研究入口) |
 
