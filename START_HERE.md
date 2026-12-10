@@ -1,8 +1,8 @@
 # lzx-mvcnet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-mvcnet-ai4s-context
-导出时间（UTC）：2026-12-09T12:48:35.600439+00:00
-快照身份：`b32022d89b83fed1f465ec30e7fe080e1d8bdd22cc7ae076aeac840bc76647ee`
+导出时间（UTC）：2026-12-10T11:02:15.681599+00:00
+快照身份：`a8e2b343c3ca3f07d4ed957ec220115980e67540b57fe46aa68af13202392179`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
@@ -56,18 +56,19 @@
 - [ai4s/PROMPT_INDEX.yaml](<ai4s/PROMPT_INDEX.yaml>)
 - [ai4s/README.md](<ai4s/README.md>)
 - [ai4s/programs/mvcnet/PROGRAM.yaml](<ai4s/programs/mvcnet/PROGRAM.yaml>)
-- [ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md](<ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md>)
+- [ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md](<ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md>)
 - [ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md](<ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md>)
 - [ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml](<ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml>)
 - [ai4s/programs/mvcnet/research/STATE.yaml](<ai4s/programs/mvcnet/research/STATE.yaml>)
 - [ai4s/programs/mvcnet/research/augmentation_readout/repair_resume69_oom_20261018/analysis_20261024/REPORT.md](<ai4s/programs/mvcnet/research/augmentation_readout/repair_resume69_oom_20261018/analysis_20261024/REPORT.md>)
+- [ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md](<ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md>)
+- [ai4s/programs/mvcnet/research/mvcnet-view-ce-balance-xdataset-development-v1_decision.yaml](<ai4s/programs/mvcnet/research/mvcnet-view-ce-balance-xdataset-development-v1_decision.yaml>)
 - [ai4s/programs/mvcnet/research/mvcnet-xsn-r1-screen-lab10-r1-budget480.yaml](<ai4s/programs/mvcnet/research/mvcnet-xsn-r1-screen-lab10-r1-budget480.yaml>)
 - [ai4s/programs/mvcnet/research/next_auxiliary_20261029/gradient_audit_20261029/REPORT.md](<ai4s/programs/mvcnet/research/next_auxiliary_20261029/gradient_audit_20261029/REPORT.md>)
 - [ai4s/programs/mvcnet/research/next_auxiliary_20261029/research_brief.md](<ai4s/programs/mvcnet/research/next_auxiliary_20261029/research_brief.md>)
 - [ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/PRECISE_CLOSURE.json](<ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/PRECISE_CLOSURE.json>)
 - [ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/REPORT.md](<ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/REPORT.md>)
 - [ai4s/programs/mvcnet/research/vbr-r1/research_brief.md](<ai4s/programs/mvcnet/research/vbr-r1/research_brief.md>)
-- [ai4s/programs/mvcnet/research/xsn-r1/execution/LATEST_EXECUTION_STATUS.json](<ai4s/programs/mvcnet/research/xsn-r1/execution/LATEST_EXECUTION_STATUS.json>)
 - [ai4s/programs/mvcnet/research/xsn-r1/execution/budget480/REPORT.md](<ai4s/programs/mvcnet/research/xsn-r1/execution/budget480/REPORT.md>)
 - [ai4s/programs/mvcnet/research/xsn-r1/mask_audit_20261029/REPORT.md](<ai4s/programs/mvcnet/research/xsn-r1/mask_audit_20261029/REPORT.md>)
 - [ai4s/programs/mvcnet/research/xsn-r1/research_brief.md](<ai4s/programs/mvcnet/research/xsn-r1/research_brief.md>)
@@ -75,10 +76,11 @@
 - [ai4s/programs/mvcnet/research/xsn-r1/review_20261029/NOVELTY_AND_REBUTTAL.md](<ai4s/programs/mvcnet/research/xsn-r1/review_20261029/NOVELTY_AND_REBUTTAL.md>)
 - [ai4s/prompts/EVALUATION_EVIDENCE.md](<ai4s/prompts/EVALUATION_EVIDENCE.md>)
 - [ai4s/prompts/EXTERNAL_REVIEW.md](<ai4s/prompts/EXTERNAL_REVIEW.md>)
-- [ai4s/prompts/LEVEL1_RESEARCH_v4.1.md](<ai4s/prompts/LEVEL1_RESEARCH_v4.1.md>)
-- [ai4s/prompts/LEVEL2_EXECUTION_v4.1.md](<ai4s/prompts/LEVEL2_EXECUTION_v4.1.md>)
+- [ai4s/prompts/LEVEL1_RESEARCH_v4.2.md](<ai4s/prompts/LEVEL1_RESEARCH_v4.2.md>)
+- [ai4s/prompts/LEVEL2_EXECUTION_v4.2.md](<ai4s/prompts/LEVEL2_EXECUTION_v4.2.md>)
 - [ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md](<ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md>)
 - [ai4s/prompts/TRANSACTION_RUNTIME.md](<ai4s/prompts/TRANSACTION_RUNTIME.md>)
+- [experiments/BNCI2014002_EVALUATION_PROTOCOL.md](<experiments/BNCI2014002_EVALUATION_PROTOCOL.md>)
 - [experiments/UNIFIED_EVALUATION_PROTOCOL.md](<experiments/UNIFIED_EVALUATION_PROTOCOL.md>)
 - [refs/paper-cards/mvcnet/MVCNet-note.md](<refs/paper-cards/mvcnet/MVCNet-note.md>)
 - [refs/paper-cards/mvcnet/MVCNet-paper-card.md](<refs/paper-cards/mvcnet/MVCNet-paper-card.md>)
@@ -87,7 +89,7 @@
 ## 未公开范围
 
 - 论文PDF、*-paper.md原文读取稿/全文翻译及DOCX继续作为网页项目稳定附件，未纳入公开同步。
-- 文献本地总账、库存、待核版本、入库日志、迁移回执和检索数据库均留在本地。母库仅提供公开检索指南、分类和研究问题索引。
+- 文献本地总账、库存、待核版本、入库日志、迁移回执和检索数据库均留在本地。母库提供公开检索指南、分类、研究问题索引和主线选读。
 - boundary.py有多个同名实例，未确认截图文件身份，未纳入。
 - 不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。
 - 不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。

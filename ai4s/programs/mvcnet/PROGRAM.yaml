@@ -139,7 +139,7 @@
   ],
   "program_id": "mvcnet",
   "prompt_governance": {
-    "expected_active_chain_id": "mvcnet-transaction-v4.4",
+    "expected_active_chain_id": "mvcnet-transaction-v4.5",
     "index": "ai4s/PROMPT_INDEX.yaml",
     "mismatch_policy": "BLOCK"
   },

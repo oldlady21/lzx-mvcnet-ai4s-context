@@ -1,12 +1,12 @@
 {
   "exclusions": [
     "论文PDF、*-paper.md原文读取稿/全文翻译及DOCX继续作为网页项目稳定附件，未纳入公开同步。",
-    "文献本地总账、库存、待核版本、入库日志、迁移回执和检索数据库均留在本地。母库仅提供公开检索指南、分类和研究问题索引。",
+    "文献本地总账、库存、待核版本、入库日志、迁移回执和检索数据库均留在本地。母库提供公开检索指南、分类、研究问题索引和主线选读。",
     "boundary.py有多个同名实例，未确认截图文件身份，未纳入。",
     "不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。",
     "不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。"
   ],
-  "exported_at": "2026-12-09T12:48:35.600439+00:00",
+  "exported_at": "2026-12-10T11:02:15.681599+00:00",
   "files": [
     {
       "bytes": 12158,
@@ -20,26 +20,26 @@
       "source_sha256": "03aef7fd42bb19cabae6c630098cbb66259d9d47141a8c897811d9304080e239"
     },
     {
-      "bytes": 694897,
+      "bytes": 694887,
       "path": "DECISIONS.md",
-      "public_git_blob_sha1": "bf3107141e513816748beda5c267fb0ef0316e03",
-      "public_sha256": "8e3c68d2fb9f0b6aa397439699a822a4e4d9f8ea529a7e64a9013a4ecbc56de9",
+      "public_git_blob_sha1": "4cb34102167002c86c40d9bf6cbbbcc7e575c58e",
+      "public_sha256": "bcb7a3c82e3eb3baf8f6f16794936dce2f5adfec07cb85476c9420fa311b6f9c",
       "redactions": {
         "host_alias": 16,
         "ipv4": 2,
         "unix_home_path": 5
       },
-      "source_sha256": "d1a4ed45f26456b47dc01ddcf75a3495f2e1288facd7f22bca5588bf23f44208"
+      "source_sha256": "85e3fef073b61c8c775b7ed6f6f319f28c757dc9e5427cd7abc73b4fed9f121b"
     },
     {
-      "bytes": 309534,
+      "bytes": 309487,
       "path": "PAPER.md",
-      "public_git_blob_sha1": "69e712cb2f30c48fbecb5a25e2355b36ca07d0eb",
-      "public_sha256": "92c38ef81c4e3bdb926e985ab7e2238e701aedc6f7571ab0ed13715c88d821e2",
+      "public_git_blob_sha1": "e258c0a2beed9b26e8d7d07cfd5445c403a17ab6",
+      "public_sha256": "0d7dbb7a9f3ea6c3def3edd97e619e6d88b0dd1fb16bea2ce4aff5d7e04e38a3",
       "redactions": {
         "host_alias": 1
       },
-      "source_sha256": "1f2b61088193455a768d7bbf97d36cae9eee384bdfdc7a975bdab781e5164750"
+      "source_sha256": "ea9c1cd45c5898d5b4bff9f475db7a70b841cac4bb3673eae431559c82ebc8a1"
     },
     {
       "bytes": 7107,
@@ -50,44 +50,44 @@
       "source_sha256": "e749fbe7af9469bc353e0965c1e61349ce7bb94382c8caefdf6d5271bc5413fa"
     },
     {
-      "bytes": 367670,
+      "bytes": 367658,
       "path": "TASKS.md",
-      "public_git_blob_sha1": "703e167cac877615fdf2c707357dbb503f53606f",
-      "public_sha256": "6ff82650e1a281f65166dcc5544ee9383283d4675681f1442ddfcf14292ff570",
+      "public_git_blob_sha1": "b3ad6e158c412ce439a30b4acdfc094a6da05ddc",
+      "public_sha256": "ac18b1d55f98fa4c9214cf1afd8d4683d713ec2a2234d6d212f922df27b146aa",
       "redactions": {
         "host_alias": 9
       },
-      "source_sha256": "0e0f2273d37b0cd921a623b2f03259ed967ca0957ab32c34961ad295db737023"
+      "source_sha256": "46dca8dc89435c9019080c82d11cbb45822a2482c8620c3a9ff7ae80221457da"
     },
     {
-      "bytes": 304245,
+      "bytes": 358974,
       "path": "ai4s/PROMPT_INDEX.yaml",
-      "public_git_blob_sha1": "a2b2c9398330718420eef236a0ddebf24f7d71cb",
-      "public_sha256": "4ce109cdc900b1b7fb6d6c2faa941dac5dabd9a8b12ca527218dc9bc943150fe",
+      "public_git_blob_sha1": "32a4398fd7733a5f52ab9307d9fd55d98a5376af",
+      "public_sha256": "dd6fe0e53af7a69b78ad9c4a0f940270b9133002d699167425f1b49a89606fde",
       "redactions": {},
-      "source_sha256": "accd22acd4b79ca398fd3f97f4cb8a163c301f416bf201c8639e8900543d8025"
+      "source_sha256": "06b4d584d42d0f9bc33e7614ff0e90764154f7f122b27fdab8d0b9d07e0e683e"
     },
     {
-      "bytes": 21752,
+      "bytes": 21813,
       "path": "ai4s/README.md",
-      "public_git_blob_sha1": "0977ac755fe6f1f0e61d42dec9d01916032e5e99",
-      "public_sha256": "571559a329f3d27a08d6b86385d8f2dcf9ffcd2af4f6f476cfaf37ff50099457",
+      "public_git_blob_sha1": "90c82e7d17fd9cae5b86681d2099566e6e742e39",
+      "public_sha256": "ab97f4d8be538984c23bc75e73d4042d3735f54177487f40ddbf51a73ef3186d",
       "redactions": {
         "host_alias": 4
       },
-      "source_sha256": "bb5017b1def120ac5703b4a2d49e3174865408b8291728d0c0b52e093292139f"
+      "source_sha256": "97609b8ee2df042e81aa3f47594fc66bdd68ebbc0f66faa35fd35c93ed6fe2ff"
     },
     {
       "bytes": 7570,
       "path": "ai4s/programs/mvcnet/PROGRAM.yaml",
-      "public_git_blob_sha1": "770410d11009f502fb91448e66dc6c7c4a6e4353",
-      "public_sha256": "f059ca369567553a243e2611fc676f8893a508755c09f0d60127d0ff415d8084",
+      "public_git_blob_sha1": "99140c9e2db55380d3eda0e8303a52c1d713da50",
+      "public_sha256": "8b80627926abc4916cee6461ed22b8aeefd7121bc901f67f4a59f8ca42aa56ed",
       "redactions": {
         "host_alias": 3,
         "machine_field": 9,
         "workspace_prefix": 1
       },
-      "source_sha256": "bfcb961a1f39984263cc6f5c9fd8bf954b5b8c1fb4608c8ce3754db0fdda9574"
+      "source_sha256": "5848f61dca2648e8b70d49b304d1a00b902b805e56a186e340b7db2ac6d3fca4"
     },
     {
       "bytes": 8126,
@@ -130,12 +130,20 @@
       "source_sha256": "3118ae71af1955d223e43bc3f0e2daca4eba2537b92cee54ee4e3ea111b517d8"
     },
     {
-      "bytes": 9977,
-      "path": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
-      "public_git_blob_sha1": "7f1bfbab4e575edc8c7d42bf17136d590a0ee2dd",
-      "public_sha256": "4ea7cdb9d878432267488e96eb85e7ad2938aa26a6e0839deb39d164159cfdd0",
+      "bytes": 16975,
+      "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
+      "public_git_blob_sha1": "c28d11282a48bc08c3b25244049ed926c932cbd5",
+      "public_sha256": "418034ac287d5381340c652a6c28ace542c9cb2cc6e52fd1eb6c78c89648805c",
       "redactions": {},
-      "source_sha256": "4ea7cdb9d878432267488e96eb85e7ad2938aa26a6e0839deb39d164159cfdd0"
+      "source_sha256": "418034ac287d5381340c652a6c28ace542c9cb2cc6e52fd1eb6c78c89648805c"
+    },
+    {
+      "bytes": 10082,
+      "path": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "public_git_blob_sha1": "cf94e6bf67096ff8816f61a4da3e51f82712feb9",
+      "public_sha256": "5beeb316bdd54696e9f763962d6ba0564c26b325db3a22cab61544825a5477cd",
+      "redactions": {},
+      "source_sha256": "5beeb316bdd54696e9f763962d6ba0564c26b325db3a22cab61544825a5477cd"
     },
     {
       "bytes": 397075,
@@ -167,6 +175,22 @@
       "public_sha256": "b09012b9ac434adb18628df02b31f7b677dedbf7286f3964bddbfa2594f5e36d",
       "redactions": {},
       "source_sha256": "b09012b9ac434adb18628df02b31f7b677dedbf7286f3964bddbfa2594f5e36d"
+    },
+    {
+      "bytes": 3023,
+      "path": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md",
+      "public_git_blob_sha1": "c2819bf46288aafc5897d7e4932a66025eadee4a",
+      "public_sha256": "a55dd2d07a7baf5fff630940eccbb679bf5cf92d7dd96d549dbe514369ccc073",
+      "redactions": {},
+      "source_sha256": "a55dd2d07a7baf5fff630940eccbb679bf5cf92d7dd96d549dbe514369ccc073"
+    },
+    {
+      "bytes": 42974,
+      "path": "ai4s/programs/mvcnet/research/mvcnet-view-ce-balance-xdataset-development-v1_decision.yaml",
+      "public_git_blob_sha1": "17597c9c26fc0d3b098410f6734dccc9e0242a44",
+      "public_sha256": "df164fb2e6ac2fecbc3682492de19c500c6e26b1f0678176d7ad93dacdc2df6a",
+      "redactions": {},
+      "source_sha256": "636013f3aa78eae25555be8d78a72dd13bf6d89721fc7379f287ce4767470290"
     },
     {
       "bytes": 415622,
@@ -329,6 +353,14 @@
       "source_sha256": "50413c87403b8f98503788f11676a243ed0b4c6b4ed2064e32e3195c20055197"
     },
     {
+      "bytes": 9905,
+      "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.2.md",
+      "public_git_blob_sha1": "07dabc895c3b3640d130a29297ee8dc5cd2158fd",
+      "public_sha256": "f301e16876ecae9b10639cddb2deca225c229b0e324dca017055ca2fd49a73cf",
+      "redactions": {},
+      "source_sha256": "f301e16876ecae9b10639cddb2deca225c229b0e324dca017055ca2fd49a73cf"
+    },
+    {
       "bytes": 23489,
       "path": "ai4s/prompts/LEVEL2_EXECUTION_v3.3.md",
       "public_git_blob_sha1": "6b3c657b7891553f57b8cd61a0aa6357e4b83a47",
@@ -361,6 +393,14 @@
       "source_sha256": "1ac6f908feaab0642555551836b8b2c72a04aef4c2c25b0f6d822362c504e486"
     },
     {
+      "bytes": 33702,
+      "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md",
+      "public_git_blob_sha1": "743fa5b7837a9fdcb40ab48cb02e96a164f087ed",
+      "public_sha256": "4a910843ca581337ac0fe74b50a29811de7bc304e8399d03e2f4f0842c7c0ddc",
+      "redactions": {},
+      "source_sha256": "4a910843ca581337ac0fe74b50a29811de7bc304e8399d03e2f4f0842c7c0ddc"
+    },
+    {
       "bytes": 13130,
       "path": "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md",
       "public_git_blob_sha1": "2d42098bdd206c4725a8973f41445748fd417635",
@@ -380,6 +420,14 @@
         "host_alias": 4
       },
       "source_sha256": "56968f1ba30aa4edaf03623ab6749fd62a625dcc2a294ffc5a715fc28b9ba1f8"
+    },
+    {
+      "bytes": 4221,
+      "path": "experiments/BNCI2014002_EVALUATION_PROTOCOL.md",
+      "public_git_blob_sha1": "8a0df11b419eeb47776f781c67dbdc4174b0beb0",
+      "public_sha256": "a7ca684c222bc909c6579a9e5ede4924be9b20406c508de463c5313202db7146",
+      "redactions": {},
+      "source_sha256": "a7ca684c222bc909c6579a9e5ede4924be9b20406c508de463c5313202db7146"
     },
     {
       "bytes": 10071,
@@ -414,6 +462,9 @@
       "source_sha256": "6a6eeaa22cad9faa1c7f2ae71ed8701f184c995e5557e9af6a079a1074ccc747"
     }
   ],
+  "historical_files": [
+    "ai4s/programs/mvcnet/research/xsn-r1/execution/LATEST_EXECUTION_STATUS.json"
+  ],
   "managed_by": "mieeg-gpt-context-v1",
   "observed_local_state": {
     "mvcnet": {
@@ -433,19 +484,25 @@
   },
   "policy_version": "public-documents-v1",
   "repository": "oldlady21/lzx-mvcnet-ai4s-context",
+  "retained_document_paths": [
+    "ai4s/programs/mvcnet/research/xsn-r1/execution/LATEST_EXECUTION_STATUS.json"
+  ],
   "retained_prompt_paths": [
     "ai4s/programs/mvcnet/PROJECT_PROMPT_v3.3.md",
     "ai4s/programs/mvcnet/PROJECT_PROMPT_v3.4.md",
     "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.1.md",
     "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.2.md",
+    "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md",
     "ai4s/prompts/LEVEL1_RESEARCH_v3.3.md",
     "ai4s/prompts/LEVEL1_RESEARCH_v3.4.md",
     "ai4s/prompts/LEVEL1_RESEARCH_v4.0.md",
+    "ai4s/prompts/LEVEL1_RESEARCH_v4.1.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v3.3.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v3.4.md",
-    "ai4s/prompts/LEVEL2_EXECUTION_v4.0.md"
+    "ai4s/prompts/LEVEL2_EXECUTION_v4.0.md",
+    "ai4s/prompts/LEVEL2_EXECUTION_v4.1.md"
   ],
-  "snapshot_id": "b32022d89b83fed1f465ec30e7fe080e1d8bdd22cc7ae076aeac840bc76647ee",
+  "snapshot_id": "a8e2b343c3ca3f07d4ed957ec220115980e67540b57fe46aa68af13202392179",
   "unpublished_references": [
     {
       "from": "AGENTS.md",
@@ -462,6 +519,10 @@
     {
       "from": "DECISIONS.md",
       "not_in_snapshot": "ai4s/_work/workflow_review_20260924/V3_IMPLEMENTATION_REPORT.md"
+    },
+    {
+      "from": "DECISIONS.md",
+      "not_in_snapshot": "ai4s/_work/workflow_strategy_20261209/PLAN.md"
     },
     {
       "from": "DECISIONS.md",
@@ -1034,10 +1095,6 @@
     {
       "from": "DECISIONS.md",
       "not_in_snapshot": "docs/GPT_CONTEXT_SYNC.md"
-    },
-    {
-      "from": "DECISIONS.md",
-      "not_in_snapshot": "experiments/BNCI2014002_EVALUATION_PROTOCOL.md"
     },
     {
       "from": "DECISIONS.md",
@@ -1673,10 +1730,6 @@
     },
     {
       "from": "PAPER.md",
-      "not_in_snapshot": "experiments/BNCI2014002_EVALUATION_PROTOCOL.md"
-    },
-    {
-      "from": "PAPER.md",
       "not_in_snapshot": "experiments/records/2026-08-21_smanet_band_specific_spatial_factorization/research_cycle.md"
     },
     {
@@ -1822,10 +1875,6 @@
     {
       "from": "README.md",
       "not_in_snapshot": "draft/README.md"
-    },
-    {
-      "from": "README.md",
-      "not_in_snapshot": "experiments/BNCI2014002_EVALUATION_PROTOCOL.md"
     },
     {
       "from": "README.md",
@@ -2273,10 +2322,6 @@
     },
     {
       "from": "TASKS.md",
-      "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md"
-    },
-    {
-      "from": "TASKS.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/next_auxiliary_20261029/review_20261029/CONTROL_COST_ANALYSIS.md"
     },
     {
@@ -2421,10 +2466,6 @@
     },
     {
       "from": "TASKS.md",
-      "not_in_snapshot": "experiments/BNCI2014002_EVALUATION_PROTOCOL.md"
-    },
-    {
-      "from": "TASKS.md",
       "not_in_snapshot": "experiments/records/dsainet/zhou2016_3class_loso.md"
     },
     {
@@ -2517,6 +2558,10 @@
     },
     {
       "from": "ai4s/README.md",
+      "not_in_snapshot": "ai4s/_work/workflow_strategy_20261209/VERIFICATION.md"
+    },
+    {
+      "from": "ai4s/README.md",
       "not_in_snapshot": "ai4s/archive/PATH_MAP.json"
     },
     {
@@ -2541,7 +2586,19 @@
     },
     {
       "from": "ai4s/README.md",
-      "not_in_snapshot": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.3.md"
+      "not_in_snapshot": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.4.md"
+    },
+    {
+      "from": "ai4s/README.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/baseline_reuse/README.md"
+    },
+    {
+      "from": "ai4s/README.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/development_co/PROTOCOL.md"
+    },
+    {
+      "from": "ai4s/README.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/development_utility/README.md"
     },
     {
       "from": "ai4s/README.md",
@@ -2600,32 +2657,28 @@
       "not_in_snapshot": "docs/ASSET_ARCHIVE.md"
     },
     {
-      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md",
+      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/damvnet_001_20261128/SCIENCE_CLOSEOUT.md"
     },
     {
-      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md",
+      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/identity_freeze_20261118/README.md"
     },
     {
-      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md",
+      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/DIRECTION_CLOSEOUT.md"
     },
     {
-      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md",
+      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-acm-r1-screen-lab10-checkrepair2_decision.yaml"
     },
     {
-      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md",
+      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/source_pseudotarget_001_004_20261130/PROTOCOL.md"
     },
     {
-      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md",
+      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/source_pseudotarget_001_004_20261130/SCIENCE_CLOSEOUT.md"
-    },
-    {
-      "from": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.4.md",
-      "not_in_snapshot": "experiments/BNCI2014002_EVALUATION_PROTOCOL.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
@@ -2654,10 +2707,6 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/identity_freeze_20261118/README.md"
-    },
-    {
-      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
-      "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
@@ -2706,6 +2755,34 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/within_person_stage_class_direction_002_20261207/worker.py"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_ANALYSIS.json"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CONTROLLER_CLOSEOUT.json"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_INTAKE_RECEIPT.json"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_REGISTRATION_REJECTED_JOURNAL.yaml"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_SCHEMA_RECOVERY.json"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_STREAM_RECEIPT.json"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-view-ce-balance-xdataset-development-v1.yaml"
     },
     {
       "from": "ai4s/programs/mvcnet/research/next_auxiliary_20261029/research_brief.md",
