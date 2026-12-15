@@ -363,6 +363,24 @@
   ],
   "imports": [
     {
+      "adapter_probe": "ai4s/programs/mvcnet/research/stopnorm_transfer_20261215/ADAPTER_PROBE.json",
+      "adapter_probe_sha256": "445dded1a440a2346b8a473eb96cb77c12c57dec16ea022d8185e5ece4496715",
+      "claim_release": false,
+      "evidence_id": "MVCNET-S0-002-RAW-GRADIENT-ALLOCATION-20261215",
+      "governance_chain_id": "mvcnet-transaction-v4.7",
+      "new_mvcnet_fits": 0,
+      "report": "ai4s/programs/mvcnet/research/stopnorm_transfer_20261215/LOCAL_DECISION.md",
+      "report_sha256": "f1b4b14ef0e0d02ed621096c3a4a5d1044bf3a1396bac33cfe8fb45fee9dd3dd",
+      "result": "ai4s/programs/mvcnet/research/stopnorm_transfer_20261215/RESULT.json",
+      "result_sha256": "32dd8bc85e587db3baf9f7b899bf7e81c9adce12633aa9f9f46db4cd340062a9",
+      "role": "native_b64_same_forward_equal_branch_norm_trialwise_gradient_allocation",
+      "source_evidence_ids": [
+        "AI4S-MVCNET-mvcnet-raw-ce-radius-002-development-v1",
+        "MVCNET-S0-002-RAW-CE-RADIUS-20261209"
+      ],
+      "status": "SOURCE_QUALIFIED"
+    },
+    {
       "adapter_probe": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/ADAPTER_PROBE.json",
       "adapter_probe_sha256": "2cc3a73fa004f70330e9ff840d7d9360ff801eb4e345f9b55535501928a648be",
       "claim_release": false,
@@ -6888,6 +6906,21 @@
       "round_contract": "ai4s/programs/mvcnet/research/mvcnet-cross-band-conditional-readout-002-development-v1.yaml",
       "round_id": "mvcnet-cross-band-conditional-readout-002-development-v1",
       "run_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-raw-ce-radius-002-development-v1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "See frozen decision record.",
+      "prohibited_follow_up": "exact_candidate_rescue_or_recombination_under_the_frozen_contract",
+      "role": "exact_negative_boundary",
+      "round_contract": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1.yaml",
+      "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+      "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1"
     }
   ],
   "schema_version": "mieeg-ai4s-evidence-index-v1",

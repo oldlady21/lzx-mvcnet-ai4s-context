@@ -906,10 +906,10 @@
     },
     "dsainet": {
       "active_chain": {
-        "activated_at": "2026-12-09T16:10:10.329212+00:00",
-        "activation_authority": "User approved the finalized workflow plan for new work; frozen work retains its exact original binding.",
-        "based_on_chain_id": "dsainet-transaction-v4.3",
-        "chain_id": "dsainet-transaction-v4.4",
+        "activated_at": "2026-12-13T11:40:44.504316+00:00",
+        "activation_authority": "User authorized second-batch workflow changes for new work only.",
+        "based_on_chain_id": "dsainet-transaction-v4.6",
+        "chain_id": "dsainet-transaction-v4.7",
         "compatibility": "PASS",
         "continuation_policy_version": "evidence_to_design_v1",
         "evaluation_evidence_version": "1",
@@ -939,19 +939,19 @@
           "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
         },
         "level_1": {
-          "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.2.md",
+          "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
           "prompt_id": "MIEEG_AI4S_RESEARCH",
-          "version": "4.2"
+          "version": "4.3"
         },
         "level_2": {
-          "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md",
+          "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.5.md",
           "prompt_id": "MIEEG_AI4S_EXECUTION",
-          "version": "4.2"
+          "version": "4.5"
         },
         "level_3": {
-          "path": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.4.md",
+          "path": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.7.md",
           "prompt_id": "DSAINET_MI_EEG_PROJECT",
-          "version": "4.4"
+          "version": "4.7"
         },
         "required_contract_schema": "mieeg-ai4s-round-contract-v2",
         "required_paths": [
@@ -967,7 +967,25 @@
           "ai4s/programs/dsainet/development_utility/prepare_screen.py",
           "ai4s/programs/dsainet/development_utility/analyze_screen.py",
           "ai4s/programs/dsainet/replay_development.py",
-          "ai4s/programs/dsainet/baseline_reuse/verify.py"
+          "ai4s/programs/dsainet/baseline_reuse/verify.py",
+          "ai4s/programs/dsainet/development_recipe/README.md",
+          "ai4s/programs/dsainet/development_recipe/prepare.py",
+          "ai4s/programs/dsainet/development_recipe/schedule_screen.py",
+          "ai4s/programs/dsainet/development_recipe/train_screen.py",
+          "ai4s/programs/dsainet/development_recipe/analyze.py",
+          "ai4s/programs/dsainet/development_recipe/contract_support.py",
+          "ai4s/programs/dsainet/development_utility/source_recipe_binding.py",
+          "ai4s/references/CONFIRMATION_COHORTS.md",
+          "ai4s/prediction_integrity.py",
+          "ai4s/development_review.py",
+          "ai4s/programs/dsainet/development_utility_v2/prepare_screen.py",
+          "ai4s/programs/dsainet/development_utility_v2/run_worker.py",
+          "ai4s/programs/dsainet/development_utility_v2/train_screen.py",
+          "ai4s/programs/dsainet/development_utility_v2/diagnostics.py",
+          "ai4s/programs/dsainet/development_utility_v2/schedule_screen.py",
+          "ai4s/programs/dsainet/development_utility_v2/README.md",
+          "ai4s/programs/dsainet/development_utility_v2/contract_support.py",
+          "ai4s/programs/dsainet/development_utility_v2/analyze_screen.py"
         ],
         "runtime_controller": {
           "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
@@ -3281,9 +3299,496 @@
           },
           "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
           "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-persistent-spatial-slots-r1-20261210",
+          "chain_id": "dsainet-transaction-v4.4",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-token-pyramid-r1-20261210",
+          "chain_id": "dsainet-transaction-v4.4",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-coarse-decay-memory-r1-20261212",
+          "chain_id": "dsainet-transaction-v4.5",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-ordered-cell-pooling-r1-20261213",
+          "chain_id": "dsainet-transaction-v4.5",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-ordered-segment-evidence-r1-20261210",
+          "chain_id": "dsainet-transaction-v4.5",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-trial-spatial-canceller-r1-20261212",
+          "chain_id": "dsainet-transaction-v4.5",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
         }
       ],
       "retired_chains": [
+        {
+          "activated_at": "2026-12-13T09:53:34.431062+00:00",
+          "activation_authority": "User authorized first-batch workflow changes for new work only.",
+          "based_on_chain_id": "dsainet-transaction-v4.5",
+          "chain_id": "dsainet-transaction-v4.6",
+          "compatibility": "PASS",
+          "continuation_policy_version": "evidence_to_design_v1",
+          "evaluation_evidence_version": "1",
+          "implementation_readiness": {
+            "authorization_transition_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "dsainet_l3_v42_binding": {
+              "evidence": "ai4s/programs/dsainet/research/l3_v42_activation_20261201/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "frozen_contract_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "gpu_capacity_acceptance": "NOT_RUN",
+            "prompt_index_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "seed_cap_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "v40_regression": "PASS",
+            "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
+          },
+          "level_1": {
+            "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
+            "prompt_id": "MIEEG_AI4S_RESEARCH",
+            "version": "4.3"
+          },
+          "level_2": {
+            "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.4.md",
+            "prompt_id": "MIEEG_AI4S_EXECUTION",
+            "version": "4.4"
+          },
+          "level_3": {
+            "path": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.6.md",
+            "prompt_id": "DSAINET_MI_EEG_PROJECT",
+            "version": "4.6"
+          },
+          "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+          "required_paths": [
+            "ai4s/programs/dsainet/PROGRAM.yaml",
+            "ai4s/programs/dsainet/research/STATE.yaml",
+            "ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml",
+            "docs/notes/DSAINET_BASELINE_EVIDENCE_MAP_2026-08-26.md",
+            "docs/notes/SAFSS_CYCLE_HANDOFF_2026-08-26.md",
+            "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+            "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md",
+            "ai4s/programs/dsainet/development_co/prepare.py",
+            "ai4s/programs/dsainet/development_co/analyze.py",
+            "ai4s/programs/dsainet/development_utility/prepare_screen.py",
+            "ai4s/programs/dsainet/development_utility/analyze_screen.py",
+            "ai4s/programs/dsainet/replay_development.py",
+            "ai4s/programs/dsainet/baseline_reuse/verify.py",
+            "ai4s/programs/dsainet/development_recipe/README.md",
+            "ai4s/programs/dsainet/development_recipe/prepare.py",
+            "ai4s/programs/dsainet/development_recipe/schedule_screen.py",
+            "ai4s/programs/dsainet/development_recipe/train_screen.py",
+            "ai4s/programs/dsainet/development_recipe/analyze.py",
+            "ai4s/programs/dsainet/development_recipe/contract_support.py",
+            "ai4s/programs/dsainet/development_utility/source_recipe_binding.py",
+            "ai4s/references/CONFIRMATION_COHORTS.md",
+            "ai4s/prediction_integrity.py"
+          ],
+          "retired_at": "2026-12-13T11:40:44.504316+00:00",
+          "runtime_controller": {
+            "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
+            "version": "3.0"
+          },
+          "status": "RETIRED"
+        },
+        {
+          "activated_at": "2026-12-10T15:21:46.410586+00:00",
+          "activation_authority": "User approved the finalized workflow plan for new work; frozen work retains its exact original binding.",
+          "based_on_chain_id": "dsainet-transaction-v4.4",
+          "chain_id": "dsainet-transaction-v4.5",
+          "compatibility": "PASS",
+          "continuation_policy_version": "evidence_to_design_v1",
+          "evaluation_evidence_version": "1",
+          "implementation_readiness": {
+            "authorization_transition_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "dsainet_l3_v42_binding": {
+              "evidence": "ai4s/programs/dsainet/research/l3_v42_activation_20261201/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "frozen_contract_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "gpu_capacity_acceptance": "NOT_RUN",
+            "prompt_index_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "seed_cap_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "v40_regression": "PASS",
+            "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
+          },
+          "level_1": {
+            "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.2.md",
+            "prompt_id": "MIEEG_AI4S_RESEARCH",
+            "version": "4.2"
+          },
+          "level_2": {
+            "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.3.md",
+            "prompt_id": "MIEEG_AI4S_EXECUTION",
+            "version": "4.3"
+          },
+          "level_3": {
+            "path": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.5.md",
+            "prompt_id": "DSAINET_MI_EEG_PROJECT",
+            "version": "4.5"
+          },
+          "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+          "required_paths": [
+            "ai4s/programs/dsainet/PROGRAM.yaml",
+            "ai4s/programs/dsainet/research/STATE.yaml",
+            "ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml",
+            "docs/notes/DSAINET_BASELINE_EVIDENCE_MAP_2026-08-26.md",
+            "docs/notes/SAFSS_CYCLE_HANDOFF_2026-08-26.md",
+            "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+            "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md",
+            "ai4s/programs/dsainet/development_co/prepare.py",
+            "ai4s/programs/dsainet/development_co/analyze.py",
+            "ai4s/programs/dsainet/development_utility/prepare_screen.py",
+            "ai4s/programs/dsainet/development_utility/analyze_screen.py",
+            "ai4s/programs/dsainet/replay_development.py",
+            "ai4s/programs/dsainet/baseline_reuse/verify.py",
+            "ai4s/programs/dsainet/development_recipe/README.md",
+            "ai4s/programs/dsainet/development_recipe/prepare.py",
+            "ai4s/programs/dsainet/development_recipe/schedule_screen.py",
+            "ai4s/programs/dsainet/development_recipe/train_screen.py",
+            "ai4s/programs/dsainet/development_recipe/analyze.py",
+            "ai4s/programs/dsainet/development_recipe/contract_support.py",
+            "ai4s/programs/dsainet/development_utility/source_recipe_binding.py"
+          ],
+          "retired_at": "2026-12-13T09:53:34.431062+00:00",
+          "runtime_controller": {
+            "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
+            "version": "3.0"
+          },
+          "status": "RETIRED"
+        },
+        {
+          "activated_at": "2026-12-09T16:10:10.329212+00:00",
+          "activation_authority": "User approved the finalized workflow plan for new work; frozen work retains its exact original binding.",
+          "based_on_chain_id": "dsainet-transaction-v4.3",
+          "chain_id": "dsainet-transaction-v4.4",
+          "compatibility": "PASS",
+          "continuation_policy_version": "evidence_to_design_v1",
+          "evaluation_evidence_version": "1",
+          "implementation_readiness": {
+            "authorization_transition_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "dsainet_l3_v42_binding": {
+              "evidence": "ai4s/programs/dsainet/research/l3_v42_activation_20261201/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "frozen_contract_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "gpu_capacity_acceptance": "NOT_RUN",
+            "prompt_index_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "seed_cap_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "v40_regression": "PASS",
+            "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
+          },
+          "level_1": {
+            "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.2.md",
+            "prompt_id": "MIEEG_AI4S_RESEARCH",
+            "version": "4.2"
+          },
+          "level_2": {
+            "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md",
+            "prompt_id": "MIEEG_AI4S_EXECUTION",
+            "version": "4.2"
+          },
+          "level_3": {
+            "path": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.4.md",
+            "prompt_id": "DSAINET_MI_EEG_PROJECT",
+            "version": "4.4"
+          },
+          "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+          "required_paths": [
+            "ai4s/programs/dsainet/PROGRAM.yaml",
+            "ai4s/programs/dsainet/research/STATE.yaml",
+            "ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml",
+            "docs/notes/DSAINET_BASELINE_EVIDENCE_MAP_2026-08-26.md",
+            "docs/notes/SAFSS_CYCLE_HANDOFF_2026-08-26.md",
+            "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+            "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md",
+            "ai4s/programs/dsainet/development_co/prepare.py",
+            "ai4s/programs/dsainet/development_co/analyze.py",
+            "ai4s/programs/dsainet/development_utility/prepare_screen.py",
+            "ai4s/programs/dsainet/development_utility/analyze_screen.py",
+            "ai4s/programs/dsainet/replay_development.py",
+            "ai4s/programs/dsainet/baseline_reuse/verify.py"
+          ],
+          "retired_at": "2026-12-10T15:21:46.410586+00:00",
+          "runtime_controller": {
+            "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
+            "version": "3.0"
+          },
+          "status": "RETIRED"
+        },
         {
           "activated_at": "2026-12-04T17:53:41.163235+00:00",
           "activation_authority": "User authorized shared v4.1 for idle Programs; DSAINet only after closure of the bound replication Run.",
@@ -3951,10 +4456,10 @@
     },
     "mvcnet": {
       "active_chain": {
-        "activated_at": "2026-12-09T16:10:10.329212+00:00",
-        "activation_authority": "User approved the finalized workflow plan for new work; frozen work retains its exact original binding.",
-        "based_on_chain_id": "mvcnet-transaction-v4.4",
-        "chain_id": "mvcnet-transaction-v4.5",
+        "activated_at": "2026-12-13T11:40:44.504316+00:00",
+        "activation_authority": "User authorized second-batch workflow changes for new work only.",
+        "based_on_chain_id": "mvcnet-transaction-v4.6",
+        "chain_id": "mvcnet-transaction-v4.7",
         "compatibility": "PASS",
         "continuation_policy_version": "evidence_to_design_v1",
         "evaluation_evidence_version": "1",
@@ -3992,19 +4497,19 @@
           "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
         },
         "level_1": {
-          "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.2.md",
+          "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
           "prompt_id": "MIEEG_AI4S_RESEARCH",
-          "version": "4.2"
+          "version": "4.3"
         },
         "level_2": {
-          "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md",
+          "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.5.md",
           "prompt_id": "MIEEG_AI4S_EXECUTION",
-          "version": "4.2"
+          "version": "4.5"
         },
         "level_3": {
-          "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
+          "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.7.md",
           "prompt_id": "MVCNET_MI_EEG_PROJECT",
-          "version": "4.5"
+          "version": "4.7"
         },
         "required_contract_schema": "mieeg-ai4s-round-contract-v2",
         "required_paths": [
@@ -4012,7 +4517,19 @@
           "ai4s/programs/mvcnet/research/STATE.yaml",
           "ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml",
           "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
-          "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md"
+          "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md",
+          "ai4s/references/CONFIRMATION_COHORTS.md",
+          "ai4s/prediction_integrity.py",
+          "ai4s/development_review.py",
+          "ai4s/programs/mvcnet/development_utility/prepare.py",
+          "ai4s/programs/mvcnet/development_utility/node.py",
+          "ai4s/programs/mvcnet/development_utility/acceptance.py",
+          "ai4s/programs/mvcnet/development_utility/worker.py",
+          "ai4s/programs/mvcnet/development_utility/training_trace.py",
+          "ai4s/programs/mvcnet/development_utility/capture_commands.py",
+          "ai4s/programs/mvcnet/development_utility/README.md",
+          "ai4s/programs/mvcnet/development_utility/contract_support.py",
+          "ai4s/programs/mvcnet/development_utility/analyze_screen.py"
         ],
         "runtime_controller": {
           "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
@@ -6917,6 +7434,150 @@
       ],
       "retired_chains": [
         {
+          "activated_at": "2026-12-13T09:53:34.431062+00:00",
+          "activation_authority": "User authorized first-batch workflow changes for new work only.",
+          "based_on_chain_id": "mvcnet-transaction-v4.5",
+          "chain_id": "mvcnet-transaction-v4.6",
+          "compatibility": "PASS",
+          "continuation_policy_version": "evidence_to_design_v1",
+          "evaluation_evidence_version": "1",
+          "implementation_readiness": {
+            "authorization_transition_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "frozen_contract_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "gpu_capacity_acceptance": "NOT_RUN",
+            "mvcnet_l3_v41_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/task_evidence_selection_20261119/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "mvcnet_l3_v42_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/l3_v42_activation_20261130/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "mvcnet_l3_v43_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/l3_v43_activation_20261204/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "prompt_index_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "seed_cap_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "v40_regression": "PASS",
+            "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
+          },
+          "level_1": {
+            "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
+            "prompt_id": "MIEEG_AI4S_RESEARCH",
+            "version": "4.3"
+          },
+          "level_2": {
+            "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.4.md",
+            "prompt_id": "MIEEG_AI4S_EXECUTION",
+            "version": "4.4"
+          },
+          "level_3": {
+            "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.6.md",
+            "prompt_id": "MVCNET_MI_EEG_PROJECT",
+            "version": "4.6"
+          },
+          "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+          "required_paths": [
+            "ai4s/programs/mvcnet/PROGRAM.yaml",
+            "ai4s/programs/mvcnet/research/STATE.yaml",
+            "ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml",
+            "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+            "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md",
+            "ai4s/references/CONFIRMATION_COHORTS.md",
+            "ai4s/prediction_integrity.py"
+          ],
+          "retired_at": "2026-12-13T11:40:44.504316+00:00",
+          "runtime_controller": {
+            "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
+            "version": "3.0"
+          },
+          "status": "RETIRED"
+        },
+        {
+          "activated_at": "2026-12-09T16:10:10.329212+00:00",
+          "activation_authority": "User approved the finalized workflow plan for new work; frozen work retains its exact original binding.",
+          "based_on_chain_id": "mvcnet-transaction-v4.4",
+          "chain_id": "mvcnet-transaction-v4.5",
+          "compatibility": "PASS",
+          "continuation_policy_version": "evidence_to_design_v1",
+          "evaluation_evidence_version": "1",
+          "implementation_readiness": {
+            "authorization_transition_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "frozen_contract_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "gpu_capacity_acceptance": "NOT_RUN",
+            "mvcnet_l3_v41_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/task_evidence_selection_20261119/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "mvcnet_l3_v42_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/l3_v42_activation_20261130/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "mvcnet_l3_v43_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/l3_v43_activation_20261204/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "prompt_index_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "seed_cap_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "v40_regression": "PASS",
+            "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
+          },
+          "level_1": {
+            "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.2.md",
+            "prompt_id": "MIEEG_AI4S_RESEARCH",
+            "version": "4.2"
+          },
+          "level_2": {
+            "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md",
+            "prompt_id": "MIEEG_AI4S_EXECUTION",
+            "version": "4.2"
+          },
+          "level_3": {
+            "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md",
+            "prompt_id": "MVCNET_MI_EEG_PROJECT",
+            "version": "4.5"
+          },
+          "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+          "required_paths": [
+            "ai4s/programs/mvcnet/PROGRAM.yaml",
+            "ai4s/programs/mvcnet/research/STATE.yaml",
+            "ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml",
+            "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+            "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md"
+          ],
+          "retired_at": "2026-12-13T09:53:34.431062+00:00",
+          "runtime_controller": {
+            "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
+            "version": "3.0"
+          },
+          "status": "RETIRED"
+        },
+        {
           "activated_at": "2026-12-04T15:52:22.146126+00:00",
           "activation_authority": "User authorized shared v4.1 for idle Programs; DSAINet only after closure of the bound replication Run.",
           "based_on_chain_id": "mvcnet-transaction-v4.3",
@@ -9026,5 +9687,5 @@
     }
   },
   "schema_version": "mieeg-ai4s-prompt-index-v1",
-  "updated_at": "2026-12-09T16:10:10.329212+00:00"
+  "updated_at": "2026-12-13T11:40:44.504316+00:00"
 }

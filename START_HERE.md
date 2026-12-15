@@ -1,8 +1,8 @@
 # lzx-mvcnet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-mvcnet-ai4s-context
-导出时间（UTC）：2026-12-10T11:02:15.681599+00:00
-快照身份：`a8e2b343c3ca3f07d4ed957ec220115980e67540b57fe46aa68af13202392179`
+导出时间（UTC）：2026-12-15T09:52:09.169144+00:00
+快照身份：`ff37f53bc484eba53efac6660df9bde5326a5460dddafa6272bc591b06bf1a0f`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
@@ -17,14 +17,14 @@
 {
   "mvcnet": {
     "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-    "source_sha256": "b4c7a29ccce3c4ce36df2df52fba41d6a74b5ee1f66def96cf4c3474ea87349d",
+    "source_sha256": "7d2382a852b3d18fae5dffb5a4c2219133672a2d6c0ba8fb73e82cc211e4c69a",
     "source_public_url": "https://github.com/oldlady21/lzx-mvcnet-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.yaml",
     "source_in_this_repository": true,
-    "source_updated_at": "2026-12-09T12:18:59.218781+00:00",
+    "source_updated_at": "2026-12-14T18:34:59.700177+00:00",
     "status": "WAITING_REMOTE",
     "paused": false,
     "active_run": {
-      "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+      "round_id": "mvcnet-002-utility-raw-gradient-allocation-v1",
       "dispatch_status": "REMOTE_ACCEPTED"
     },
     "active_operation": null
@@ -56,16 +56,23 @@
 - [ai4s/PROMPT_INDEX.yaml](<ai4s/PROMPT_INDEX.yaml>)
 - [ai4s/README.md](<ai4s/README.md>)
 - [ai4s/programs/mvcnet/PROGRAM.yaml](<ai4s/programs/mvcnet/PROGRAM.yaml>)
-- [ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md](<ai4s/programs/mvcnet/PROJECT_PROMPT_v4.5.md>)
+- [ai4s/programs/mvcnet/PROJECT_PROMPT_v4.7.md](<ai4s/programs/mvcnet/PROJECT_PROMPT_v4.7.md>)
+- [ai4s/programs/mvcnet/development_utility/README.md](<ai4s/programs/mvcnet/development_utility/README.md>)
 - [ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md](<ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md>)
 - [ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml](<ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml>)
 - [ai4s/programs/mvcnet/research/STATE.yaml](<ai4s/programs/mvcnet/research/STATE.yaml>)
 - [ai4s/programs/mvcnet/research/augmentation_readout/repair_resume69_oom_20261018/analysis_20261024/REPORT.md](<ai4s/programs/mvcnet/research/augmentation_readout/repair_resume69_oom_20261018/analysis_20261024/REPORT.md>)
+- [ai4s/programs/mvcnet/research/damvnet_001_20261128/SCIENCE_CLOSEOUT.md](<ai4s/programs/mvcnet/research/damvnet_001_20261128/SCIENCE_CLOSEOUT.md>)
+- [ai4s/programs/mvcnet/research/identity_freeze_20261118/README.md](<ai4s/programs/mvcnet/research/identity_freeze_20261118/README.md>)
+- [ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/DIRECTION_CLOSEOUT.md](<ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/DIRECTION_CLOSEOUT.md>)
 - [ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md](<ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md>)
+- [ai4s/programs/mvcnet/research/mvcnet-acm-r1-screen-lab10-checkrepair2_decision.yaml](<ai4s/programs/mvcnet/research/mvcnet-acm-r1-screen-lab10-checkrepair2_decision.yaml>)
 - [ai4s/programs/mvcnet/research/mvcnet-view-ce-balance-xdataset-development-v1_decision.yaml](<ai4s/programs/mvcnet/research/mvcnet-view-ce-balance-xdataset-development-v1_decision.yaml>)
 - [ai4s/programs/mvcnet/research/mvcnet-xsn-r1-screen-lab10-r1-budget480.yaml](<ai4s/programs/mvcnet/research/mvcnet-xsn-r1-screen-lab10-r1-budget480.yaml>)
 - [ai4s/programs/mvcnet/research/next_auxiliary_20261029/gradient_audit_20261029/REPORT.md](<ai4s/programs/mvcnet/research/next_auxiliary_20261029/gradient_audit_20261029/REPORT.md>)
 - [ai4s/programs/mvcnet/research/next_auxiliary_20261029/research_brief.md](<ai4s/programs/mvcnet/research/next_auxiliary_20261029/research_brief.md>)
+- [ai4s/programs/mvcnet/research/source_pseudotarget_001_004_20261130/PROTOCOL.md](<ai4s/programs/mvcnet/research/source_pseudotarget_001_004_20261130/PROTOCOL.md>)
+- [ai4s/programs/mvcnet/research/source_pseudotarget_001_004_20261130/SCIENCE_CLOSEOUT.md](<ai4s/programs/mvcnet/research/source_pseudotarget_001_004_20261130/SCIENCE_CLOSEOUT.md>)
 - [ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/PRECISE_CLOSURE.json](<ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/PRECISE_CLOSURE.json>)
 - [ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/REPORT.md](<ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/REPORT.md>)
 - [ai4s/programs/mvcnet/research/vbr-r1/research_brief.md](<ai4s/programs/mvcnet/research/vbr-r1/research_brief.md>)
@@ -76,10 +83,11 @@
 - [ai4s/programs/mvcnet/research/xsn-r1/review_20261029/NOVELTY_AND_REBUTTAL.md](<ai4s/programs/mvcnet/research/xsn-r1/review_20261029/NOVELTY_AND_REBUTTAL.md>)
 - [ai4s/prompts/EVALUATION_EVIDENCE.md](<ai4s/prompts/EVALUATION_EVIDENCE.md>)
 - [ai4s/prompts/EXTERNAL_REVIEW.md](<ai4s/prompts/EXTERNAL_REVIEW.md>)
-- [ai4s/prompts/LEVEL1_RESEARCH_v4.2.md](<ai4s/prompts/LEVEL1_RESEARCH_v4.2.md>)
-- [ai4s/prompts/LEVEL2_EXECUTION_v4.2.md](<ai4s/prompts/LEVEL2_EXECUTION_v4.2.md>)
+- [ai4s/prompts/LEVEL1_RESEARCH_v4.3.md](<ai4s/prompts/LEVEL1_RESEARCH_v4.3.md>)
+- [ai4s/prompts/LEVEL2_EXECUTION_v4.5.md](<ai4s/prompts/LEVEL2_EXECUTION_v4.5.md>)
 - [ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md](<ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md>)
 - [ai4s/prompts/TRANSACTION_RUNTIME.md](<ai4s/prompts/TRANSACTION_RUNTIME.md>)
+- [ai4s/references/CONFIRMATION_COHORTS.md](<ai4s/references/CONFIRMATION_COHORTS.md>)
 - [experiments/BNCI2014002_EVALUATION_PROTOCOL.md](<experiments/BNCI2014002_EVALUATION_PROTOCOL.md>)
 - [experiments/UNIFIED_EVALUATION_PROTOCOL.md](<experiments/UNIFIED_EVALUATION_PROTOCOL.md>)
 - [refs/paper-cards/mvcnet/MVCNet-note.md](<refs/paper-cards/mvcnet/MVCNet-note.md>)

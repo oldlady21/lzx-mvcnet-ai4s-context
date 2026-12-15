@@ -30,138 +30,53 @@
     "status": "CLOSED_NO_SIGNAL_EXACT_CONFIGURATION",
     "total_budget_hours": 42
   },
-  "active_round": "mvcnet-raw-ce-radius-002-development-v1",
+  "active_round": "mvcnet-002-utility-raw-gradient-allocation-v1",
   "active_run": {
-    "bundle_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-bundle",
+    "bundle_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-bundle",
     "dispatch_status": "REMOTE_ACCEPTED",
-    "estimated_training_hours": 8.746,
+    "estimated_training_hours": 33.0,
     "execution_mode": "user_managed",
     "executor_id": "lab10",
     "planned_units": 171,
-    "recorded_at": "2026-12-08T17:07:20.383415+00:00",
-    "round_id": "mvcnet-raw-ce-radius-002-development-v1",
-    "run_prefix": "2026-12-09_mvcnet_raw_ce_radius_002_lab10",
+    "recorded_at": "2026-12-14T18:32:51.389987+00:00",
+    "round_id": "mvcnet-002-utility-raw-gradient-allocation-v1",
+    "run_prefix": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10",
     "transaction_operations": [
       {
         "operation": "upload",
-        "recorded_at": "2026-12-08T17:09:35.195464+00:00",
+        "recorded_at": "2026-12-14T18:34:18.502817+00:00",
         "result": {
           "action": "UPLOADED",
-          "contract_file_sha256": "a1f49f56483e1b5a66c979878517bdc2c22b934c676aced9e9dba9d3f2a3b01a",
-          "files": 65,
-          "manifest_sha256": "de36c8528d16109b698f54d5a3355c2d1805d6b02ad73145976a9e2e78654c75",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-          "transport": "verified_tar_stream",
-          "verified": true
+          "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1"
         }
       },
       {
         "operation": "launch",
-        "recorded_at": "2026-12-08T17:10:31.038189+00:00",
+        "recorded_at": "2026-12-14T18:34:25.573593+00:00",
         "result": {
           "action": "SUBMISSION_SENT_NOT_VERIFIED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1"
+          "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1"
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-08T17:10:45.754363+00:00",
+        "recorded_at": "2026-12-14T18:34:59.700177+00:00",
         "result": {
           "action": "WAIT_FOR_RESOURCES",
           "node_id": "qualification",
-          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
           "status": "RUNNING",
           "timing": {
-            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
-            "execution_seconds": 5.333630323410034,
-            "queue_seconds": 6.936496257781982,
+            "contract_sha256": "7b5985f774e1ae5d03583827ff5b65b8e84f476d52b6aef7531e195333ec52a7",
+            "execution_seconds": 3.476447105407715,
+            "queue_seconds": 28.12347173690796,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+            "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
+            "transaction_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-tx",
             "waiting_for_resources": true,
-            "wall_seconds": 12.270126581192017
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2026-12-09T09:17:28.501383+00:00",
-        "result": {
-          "action": "RECONCILE_SAME_NODE",
-          "node_id": "qualification",
-          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-          "status": "FAILED",
-          "timing": {
-            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
-            "execution_seconds": 162.87136697769165,
-            "queue_seconds": 30.24663257598877,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
-            "waiting_for_resources": false,
-            "wall_seconds": 193.11799955368042
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2026-12-09T09:21:51.811068+00:00",
-        "result": {
-          "action": "RECONCILE_SAME_NODE",
-          "node_id": "qualification",
-          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-          "status": "FAILED",
-          "timing": {
-            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
-            "execution_seconds": 173.44566559791565,
-            "queue_seconds": 30.24663257598877,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
-            "waiting_for_resources": false,
-            "wall_seconds": 203.69229817390442
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2026-12-09T09:23:44.513999+00:00",
-        "result": {
-          "action": "WAIT_FOR_RESOURCES",
-          "node_id": "science",
-          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
-            "execution_seconds": 196.12371397018433,
-            "queue_seconds": 49.351163387298584,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
-            "waiting_for_resources": true,
-            "wall_seconds": 245.4748773574829
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2026-12-09T12:18:59.218781+00:00",
-        "result": {
-          "action": "WAIT_FOR_RESOURCES",
-          "node_id": "science",
-          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
-            "execution_seconds": 3345.0448253154755,
-            "queue_seconds": 7415.4690454006195,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
-            "waiting_for_resources": true,
-            "wall_seconds": 10760.513870716095
+            "wall_seconds": 31.599918842315674
           }
         }
       }
@@ -24287,17 +24202,941 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "User commissioned first eligible new MVCNet v4.4 development screen and Lab10 dispatch"
+    },
+    {
+      "campaign_id": "mvcnet-raw-ce-radius-002-20261209",
+      "closed_at": "2026-12-14T18:31:42.494252+00:00",
+      "closing_decision": {
+        "claim_status": "no_paper_claim",
+        "decision": "NO_SIGNAL",
+        "next_training_authorized": false,
+        "raw_ce_radius_analysis": {
+          "P_C_E_auc_gain_pp_descriptive": {
+            "by_seed": {
+              "0": -0.5555555555555556,
+              "4": 0.07936507936507936
+            },
+            "mean": -0.23809523809523808
+          },
+          "P_S0_individual_accuracy_pp": {
+            "0": 3.4375,
+            "1": 7.5,
+            "10": 5.9375,
+            "11": 2.1875,
+            "12": 0.9375,
+            "13": 2.8125,
+            "2": -9.0625,
+            "3": -11.25,
+            "4": -4.0625,
+            "5": -4.6875,
+            "6": -5.9375,
+            "7": -0.9375,
+            "8": 1.5625,
+            "9": 0.3125
+          },
+          "P_S0_phase_class_recall_gain_pp": {
+            "E_foot": {
+              "by_seed": {
+                "0": 4.0476190476190474,
+                "4": 6.190476190476191
+              },
+              "mean": 5.119047619047619
+            },
+            "E_hand": {
+              "by_seed": {
+                "0": -5.9523809523809526,
+                "4": -5.476190476190476
+              },
+              "mean": -5.714285714285714
+            },
+            "T_foot": {
+              "by_seed": {
+                "0": 3.7142857142857144,
+                "4": 6.285714285714286
+              },
+              "mean": 5.0
+            },
+            "T_hand": {
+              "by_seed": {
+                "0": -7.571428571428571,
+                "4": -6.857142857142857
+              },
+              "mean": -7.214285714285714
+            }
+          },
+          "P_accuracy_gain_pp": {
+            "C": {
+              "by_seed": {
+                "0": -3.169642857142857,
+                "4": -1.1607142857142858
+              },
+              "mean": -2.1651785714285716
+            },
+            "S0": {
+              "by_seed": {
+                "0": -1.5625,
+                "4": -0.044642857142857144
+              },
+              "mean": -0.8035714285714286
+            }
+          },
+          "arm_accuracy_pct": {
+            "C": 70.24553571428571,
+            "P": 68.08035714285714,
+            "S0": 68.88392857142857
+          },
+          "check_count": 84,
+          "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+          "fit_count": 84,
+          "fit_seal_sha256": "ccef4ab6157cbcbacaf7f776fafb2893d397a74e0ccb7b89da3a2a0c3d8746cd",
+          "fold_metrics": {
+            "seed0-outer0": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.111111111111114,
+                  "E_foot": 10.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 10.0,
+                  "T_hand": 96.0,
+                  "clean": 53.125
+                },
+                "P": {
+                  "E_auc": 48.55555555555556,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 100.0,
+                  "clean": 49.375
+                },
+                "S0": {
+                  "E_auc": 54.44444444444444,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 98.0,
+                  "clean": 48.75
+                }
+              }
+            },
+            "seed0-outer1": {
+              "arms": {
+                "C": {
+                  "E_auc": 92.88888888888889,
+                  "E_foot": 70.0,
+                  "E_hand": 100.0,
+                  "T_foot": 72.0,
+                  "T_hand": 88.0,
+                  "clean": 81.875
+                },
+                "P": {
+                  "E_auc": 92.44444444444444,
+                  "E_foot": 63.333333333333336,
+                  "E_hand": 100.0,
+                  "T_foot": 68.0,
+                  "T_hand": 96.0,
+                  "clean": 81.875
+                },
+                "S0": {
+                  "E_auc": 61.111111111111114,
+                  "E_foot": 26.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 42.0,
+                  "T_hand": 94.0,
+                  "clean": 65.625
+                }
+              }
+            },
+            "seed0-outer10": {
+              "arms": {
+                "C": {
+                  "E_auc": 79.0,
+                  "E_foot": 20.0,
+                  "E_hand": 100.0,
+                  "T_foot": 70.0,
+                  "T_hand": 90.0,
+                  "clean": 72.5
+                },
+                "P": {
+                  "E_auc": 79.0,
+                  "E_foot": 30.0,
+                  "E_hand": 100.0,
+                  "T_foot": 82.0,
+                  "T_hand": 82.0,
+                  "clean": 75.625
+                },
+                "S0": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 100.0,
+                  "T_foot": 72.0,
+                  "T_hand": 92.0,
+                  "clean": 74.375
+                }
+              }
+            },
+            "seed0-outer11": {
+              "arms": {
+                "C": {
+                  "E_auc": 75.44444444444444,
+                  "E_foot": 63.333333333333336,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 60.0,
+                  "T_hand": 76.0,
+                  "clean": 68.75
+                },
+                "P": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 80.0,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 82.0,
+                  "T_hand": 38.0,
+                  "clean": 64.375
+                },
+                "S0": {
+                  "E_auc": 72.33333333333333,
+                  "E_foot": 66.66666666666667,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 46.0,
+                  "clean": 65.0
+                }
+              }
+            },
+            "seed0-outer12": {
+              "arms": {
+                "C": {
+                  "E_auc": 61.44444444444444,
+                  "E_foot": 60.0,
+                  "E_hand": 50.0,
+                  "T_foot": 54.0,
+                  "T_hand": 58.0,
+                  "clean": 55.625
+                },
+                "P": {
+                  "E_auc": 64.55555555555556,
+                  "E_foot": 80.0,
+                  "E_hand": 50.0,
+                  "T_foot": 54.0,
+                  "T_hand": 58.0,
+                  "clean": 59.375
+                },
+                "S0": {
+                  "E_auc": 61.0,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 62.0,
+                  "T_hand": 50.0,
+                  "clean": 56.875
+                }
+              }
+            },
+            "seed0-outer13": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.77777777777778,
+                  "E_foot": 13.333333333333334,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 16.0,
+                  "T_hand": 76.0,
+                  "clean": 48.75
+                },
+                "P": {
+                  "E_auc": 54.44444444444444,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 90.0,
+                  "T_foot": 24.0,
+                  "T_hand": 68.0,
+                  "clean": 48.75
+                },
+                "S0": {
+                  "E_auc": 50.111111111111114,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 90.0,
+                  "T_foot": 16.0,
+                  "T_hand": 70.0,
+                  "clean": 45.0
+                }
+              }
+            },
+            "seed0-outer2": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 94.0,
+                  "T_hand": 84.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 96.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 46.666666666666664,
+                  "T_foot": 90.0,
+                  "T_hand": 70.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 99.11111111111111,
+                  "E_foot": 100.0,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 86.0,
+                  "T_hand": 88.0,
+                  "clean": 88.75
+                }
+              }
+            },
+            "seed0-outer3": {
+              "arms": {
+                "C": {
+                  "E_auc": 97.66666666666667,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 92.0,
+                  "T_hand": 80.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 97.33333333333333,
+                  "E_foot": 66.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 62.0,
+                  "T_hand": 86.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 97.11111111111111,
+                  "E_foot": 80.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 88.0,
+                  "clean": 86.25
+                }
+              }
+            },
+            "seed0-outer4": {
+              "arms": {
+                "C": {
+                  "E_auc": 82.33333333333333,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 20.0,
+                  "clean": 62.5
+                },
+                "P": {
+                  "E_auc": 76.88888888888889,
+                  "E_foot": 93.33333333333333,
+                  "E_hand": 30.0,
+                  "T_foot": 98.0,
+                  "T_hand": 6.0,
+                  "clean": 55.625
+                },
+                "S0": {
+                  "E_auc": 84.22222222222223,
+                  "E_foot": 90.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 22.0,
+                  "clean": 63.75
+                }
+              }
+            },
+            "seed0-outer5": {
+              "arms": {
+                "C": {
+                  "E_auc": 88.0,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 70.0,
+                  "T_hand": 76.0,
+                  "clean": 76.25
+                },
+                "P": {
+                  "E_auc": 91.55555555555556,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 80.0,
+                  "T_foot": 86.0,
+                  "T_hand": 52.0,
+                  "clean": 73.75
+                },
+                "S0": {
+                  "E_auc": 92.77777777777777,
+                  "E_foot": 70.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 72.0,
+                  "T_hand": 76.0,
+                  "clean": 77.5
+                }
+              }
+            },
+            "seed0-outer6": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 66.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 99.44444444444444,
+                  "E_foot": 100.0,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 48.0,
+                  "clean": 79.375
+                },
+                "S0": {
+                  "E_auc": 99.66666666666667,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 78.0,
+                  "clean": 91.875
+                }
+              }
+            },
+            "seed0-outer7": {
+              "arms": {
+                "C": {
+                  "E_auc": 84.88888888888889,
+                  "E_foot": 60.0,
+                  "E_hand": 90.0,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 59.375
+                },
+                "P": {
+                  "E_auc": 79.0,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 53.125
+                },
+                "S0": {
+                  "E_auc": 77.55555555555556,
+                  "E_foot": 26.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 54.375
+                }
+              }
+            },
+            "seed0-outer8": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 92.0,
+                  "T_hand": 92.0,
+                  "clean": 88.75
+                },
+                "P": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 50.0,
+                  "T_foot": 96.0,
+                  "T_hand": 84.0,
+                  "clean": 84.375
+                },
+                "S0": {
+                  "E_auc": 100.0,
+                  "E_foot": 100.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 92.0,
+                  "clean": 86.875
+                }
+              }
+            },
+            "seed0-outer9": {
+              "arms": {
+                "C": {
+                  "E_auc": 61.55555555555556,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 50.0,
+                  "T_hand": 88.0,
+                  "clean": 62.5
+                },
+                "P": {
+                  "E_auc": 52.666666666666664,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 62.0,
+                  "T_hand": 86.0,
+                  "clean": 65.0
+                },
+                "S0": {
+                  "E_auc": 54.0,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 48.0,
+                  "T_hand": 88.0,
+                  "clean": 61.25
+                }
+              }
+            },
+            "seed4-outer0": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.77777777777778,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 4.0,
+                  "T_hand": 98.0,
+                  "clean": 51.25
+                },
+                "P": {
+                  "E_auc": 51.44444444444444,
+                  "E_foot": 13.333333333333334,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 22.0,
+                  "T_hand": 92.0,
+                  "clean": 55.625
+                },
+                "S0": {
+                  "E_auc": 47.77777777777778,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 100.0,
+                  "clean": 49.375
+                }
+              }
+            },
+            "seed4-outer1": {
+              "arms": {
+                "C": {
+                  "E_auc": 90.33333333333333,
+                  "E_foot": 60.0,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 66.0,
+                  "T_hand": 94.0,
+                  "clean": 78.75
+                },
+                "P": {
+                  "E_auc": 92.22222222222223,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 90.0,
+                  "T_foot": 72.0,
+                  "T_hand": 86.0,
+                  "clean": 80.625
+                },
+                "S0": {
+                  "E_auc": 93.66666666666667,
+                  "E_foot": 70.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 70.0,
+                  "T_hand": 92.0,
+                  "clean": 81.875
+                }
+              }
+            },
+            "seed4-outer10": {
+              "arms": {
+                "C": {
+                  "E_auc": 82.77777777777777,
+                  "E_foot": 56.666666666666664,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 84.0,
+                  "T_hand": 84.0,
+                  "clean": 81.25
+                },
+                "P": {
+                  "E_auc": 81.0,
+                  "E_foot": 46.666666666666664,
+                  "E_hand": 100.0,
+                  "T_foot": 84.0,
+                  "T_hand": 84.0,
+                  "clean": 80.0
+                },
+                "S0": {
+                  "E_auc": 81.44444444444444,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 100.0,
+                  "T_foot": 60.0,
+                  "T_hand": 92.0,
+                  "clean": 69.375
+                }
+              }
+            },
+            "seed4-outer11": {
+              "arms": {
+                "C": {
+                  "E_auc": 74.33333333333333,
+                  "E_foot": 70.0,
+                  "E_hand": 43.333333333333336,
+                  "T_foot": 86.0,
+                  "T_hand": 42.0,
+                  "clean": 61.25
+                },
+                "P": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 80.0,
+                  "E_hand": 56.666666666666664,
+                  "T_foot": 84.0,
+                  "T_hand": 38.0,
+                  "clean": 63.75
+                },
+                "S0": {
+                  "E_auc": 63.22222222222222,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 26.666666666666668,
+                  "T_foot": 92.0,
+                  "T_hand": 28.0,
+                  "clean": 58.75
+                }
+              }
+            },
+            "seed4-outer12": {
+              "arms": {
+                "C": {
+                  "E_auc": 63.0,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 36.666666666666664,
+                  "T_foot": 60.0,
+                  "T_hand": 54.0,
+                  "clean": 58.125
+                },
+                "P": {
+                  "E_auc": 63.111111111111114,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 26.666666666666668,
+                  "T_foot": 70.0,
+                  "T_hand": 48.0,
+                  "clean": 58.125
+                },
+                "S0": {
+                  "E_auc": 63.77777777777778,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 66.0,
+                  "T_hand": 56.0,
+                  "clean": 58.75
+                }
+              }
+            },
+            "seed4-outer13": {
+              "arms": {
+                "C": {
+                  "E_auc": 54.333333333333336,
+                  "E_foot": 10.0,
+                  "E_hand": 90.0,
+                  "T_foot": 16.0,
+                  "T_hand": 70.0,
+                  "clean": 45.625
+                },
+                "P": {
+                  "E_auc": 46.333333333333336,
+                  "E_foot": 20.0,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 32.0,
+                  "T_hand": 64.0,
+                  "clean": 48.125
+                },
+                "S0": {
+                  "E_auc": 51.55555555555556,
+                  "E_foot": 3.3333333333333335,
+                  "E_hand": 100.0,
+                  "T_foot": 6.0,
+                  "T_hand": 80.0,
+                  "clean": 46.25
+                }
+              }
+            },
+            "seed4-outer2": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.33333333333333,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 70.0,
+                  "T_foot": 90.0,
+                  "T_hand": 74.0,
+                  "clean": 82.5
+                },
+                "P": {
+                  "E_auc": 99.33333333333333,
+                  "E_foot": 100.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 98.0,
+                  "T_hand": 56.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 73.33333333333333,
+                  "T_foot": 94.0,
+                  "T_hand": 70.0,
+                  "clean": 83.125
+                }
+              }
+            },
+            "seed4-outer3": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.55555555555556,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 98.0,
+                  "T_hand": 82.0,
+                  "clean": 91.875
+                },
+                "P": {
+                  "E_auc": 97.0,
+                  "E_foot": 100.0,
+                  "E_hand": 50.0,
+                  "T_foot": 100.0,
+                  "T_hand": 58.0,
+                  "clean": 77.5
+                },
+                "S0": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 88.0,
+                  "T_hand": 86.0,
+                  "clean": 90.625
+                }
+              }
+            },
+            "seed4-outer4": {
+              "arms": {
+                "C": {
+                  "E_auc": 81.77777777777777,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 20.0,
+                  "clean": 63.75
+                },
+                "P": {
+                  "E_auc": 83.44444444444444,
+                  "E_foot": 93.33333333333333,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 24.0,
+                  "clean": 65.0
+                },
+                "S0": {
+                  "E_auc": 83.33333333333333,
+                  "E_foot": 80.0,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 26.0,
+                  "clean": 65.0
+                }
+              }
+            },
+            "seed4-outer5": {
+              "arms": {
+                "C": {
+                  "E_auc": 90.44444444444444,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 46.0,
+                  "clean": 70.625
+                },
+                "P": {
+                  "E_auc": 91.88888888888889,
+                  "E_foot": 80.0,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 84.0,
+                  "T_hand": 46.0,
+                  "clean": 71.25
+                },
+                "S0": {
+                  "E_auc": 93.66666666666667,
+                  "E_foot": 73.33333333333333,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 76.0,
+                  "T_hand": 70.0,
+                  "clean": 76.875
+                }
+              }
+            },
+            "seed4-outer6": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.55555555555556,
+                  "E_foot": 100.0,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 70.0,
+                  "clean": 89.375
+                },
+                "P": {
+                  "E_auc": 99.11111111111111,
+                  "E_foot": 100.0,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 76.0,
+                  "clean": 90.0
+                },
+                "S0": {
+                  "E_auc": 99.77777777777777,
+                  "E_foot": 100.0,
+                  "E_hand": 90.0,
+                  "T_foot": 94.0,
+                  "T_hand": 78.0,
+                  "clean": 89.375
+                }
+              }
+            },
+            "seed4-outer7": {
+              "arms": {
+                "C": {
+                  "E_auc": 77.66666666666667,
+                  "E_foot": 50.0,
+                  "E_hand": 80.0,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 56.25
+                },
+                "P": {
+                  "E_auc": 82.44444444444444,
+                  "E_foot": 43.333333333333336,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 56.875
+                },
+                "S0": {
+                  "E_auc": 76.0,
+                  "E_foot": 53.333333333333336,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 57.5
+                }
+              }
+            },
+            "seed4-outer8": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 80.0,
+                  "clean": 79.375
+                },
+                "P": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 82.0,
+                  "clean": 80.0
+                },
+                "S0": {
+                  "E_auc": 100.0,
+                  "E_foot": 100.0,
+                  "E_hand": 20.0,
+                  "T_foot": 94.0,
+                  "T_hand": 72.0,
+                  "clean": 74.375
+                }
+              }
+            },
+            "seed4-outer9": {
+              "arms": {
+                "C": {
+                  "E_auc": 57.55555555555556,
+                  "E_foot": 40.0,
+                  "E_hand": 56.666666666666664,
+                  "T_foot": 80.0,
+                  "T_hand": 80.0,
+                  "clean": 68.125
+                },
+                "P": {
+                  "E_auc": 54.0,
+                  "E_foot": 0.0,
+                  "E_hand": 100.0,
+                  "T_foot": 26.0,
+                  "T_hand": 100.0,
+                  "clean": 58.125
+                },
+                "S0": {
+                  "E_auc": 50.333333333333336,
+                  "E_foot": 0.0,
+                  "E_hand": 100.0,
+                  "T_foot": 38.0,
+                  "T_hand": 98.0,
+                  "clean": 61.25
+                }
+              }
+            }
+          },
+          "gates": {
+            "P_C_accuracy": false,
+            "P_C_each_seed_positive": false,
+            "P_S0_accuracy": false,
+            "P_S0_each_seed_positive": false,
+            "P_S0_individual_harm": false
+          },
+          "intake_proof": {
+            "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+            "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+            "full_payload_local": false,
+            "intake_scope": "analysis_v1",
+            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+            "transfer_bytes": 3427604,
+            "verified": true
+          },
+          "metadata_sha256": "85931e8cc69f2d4864372fd051c89e552dfbfe755cda69b3c7386a467b8b9d1d",
+          "outcome": "NO_SIGNAL",
+          "people_harmed_at_least_10pp": [
+            3
+          ],
+          "people_harmed_at_least_5pp": [
+            2,
+            3,
+            6
+          ],
+          "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "split_indices_sha256": "f3048ebf5ab55093802acb2e007d53c13cdacfc55e1c21468460597c010a2353",
+          "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx"
+        },
+        "reason": "FROZEN_GATES_NOT_PASSED",
+        "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+        "run_action": "STOP"
+      },
+      "closing_round": "mvcnet-raw-ce-radius-002-development-v1",
+      "closing_run": {
+        "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+        "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+        "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+        "transfer_bytes": 3427604,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "Old radial P stopped. Test trialwise versus matched uniform raw backward allocation once under v4.7 on 002, starting with source qualification."
     }
   ],
   "campaign": {
     "allowed_transitions": [
       "SCREEN_NEW"
     ],
-    "authorization_reason": "User commissioned first eligible new MVCNet v4.4 development screen and Lab10 dispatch",
-    "budget_policy": {
-      "exclude_verified_stopped_seconds": true
-    },
-    "campaign_id": "mvcnet-raw-ce-radius-002-20261209",
+    "authorization_reason": "Old radial P stopped. Test trialwise versus matched uniform raw backward allocation once under v4.7 on 002, starting with source qualification.",
+    "campaign_id": "mvcnet-raw-gradient-allocation-20261215",
     "continuation_policy_version": "evidence_to_design_v1",
     "decision_policy": "stop_at_positive",
     "execution_authorization": {
@@ -24311,65 +25150,37 @@
       "allowed_transitions": [
         "SCREEN_NEW"
       ],
-      "authorization_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/AUTHORITY.md",
-      "campaign_id": "mvcnet-raw-ce-radius-002-20261209",
+      "authorization_ref": "ai4s/programs/mvcnet/research/stopnorm_transfer_20261215/AUTHORITY.md",
+      "campaign_id": "mvcnet-raw-gradient-allocation-20261215",
       "executor_id": "lab10",
-      "recorded_at": "2026-12-08T17:06:42.663095+00:00",
+      "recorded_at": "2026-12-14T18:31:53.632733+00:00",
       "research_scope": {
         "allow_new_module": true,
         "allowed_module_ids": [
-          "src.models.ai4s.mvcnet.raw_ce_radius"
+          "src.models.ai4s.mvcnet.raw_gradient_allocation"
         ],
         "allowed_stages": [
           "full"
         ],
         "data_scope_id": "bnci2014002_loso_clean_raw_development",
-        "question_id": "mvcnet-raw-ce-radius-002"
+        "question_id": "mvcnet-raw-gradient-allocation-002"
       },
-      "source_sha256": "1bc96a54c5c699ea17de4a83c13f90bf3ae9444d7a8e3661c3a0eb162c02aaad"
+      "source_sha256": "9658221a4142d08e42559defbba6627ed7daa8208a052adaa854927132a2d8b4"
     },
-    "extensions": [
-      {
-        "additional_hours": 4.0,
-        "authorized_at": "2026-12-09T09:23:24.586933+00:00",
-        "budget_argument_semantics": "night_budget_hours is the new cumulative campaign total, not an increment",
-        "new_max_rounds": 1,
-        "new_night_budget_hours": 14.0,
-        "previous_max_rounds": 1,
-        "previous_night_budget_hours": 10.0,
-        "reason": "2026-12-09 user authorization: cumulative 14h excluding pure queue for original raw CE radius Run only; keep all qualification attempts and original outcome; science unchanged."
-      }
-    ],
-    "governance_chain_id": "mvcnet-transaction-v4.4",
+    "governance_chain_id": "mvcnet-transaction-v4.7",
     "invalid_behavior": "fail_closed_without_advancing",
     "positive_signal_behavior": "pause_for_human_review",
     "purpose": "user-authorized bounded AI4S campaign",
     "queue_accounting": {
-      "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1": {
-        "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
-        "queue_seconds": 7415.4690454006195,
-        "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-        "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx"
+      "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1": {
+        "contract_sha256": "7b5985f774e1ae5d03583827ff5b65b8e84f476d52b6aef7531e195333ec52a7",
+        "queue_seconds": 28.12347173690796,
+        "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
+        "transaction_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-tx"
       }
     },
     "round_decisions": [],
-    "started_at": "2026-12-08T17:06:36.688909+00:00",
-    "stopped_accounting": [
-      {
-        "authorization_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/BUDGET14_RECOVERY.md",
-        "end": 1796808092.9684176,
-        "evidence_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/BUDGET14_RECOVERY.md",
-        "source_run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-        "start": 1796750027.5344243
-      },
-      {
-        "authorization_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/BUDGET14_RECOVERY.md",
-        "end": 1796808185.2798064,
-        "evidence_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/BUDGET14_RECOVERY.md",
-        "source_run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-        "start": 1796808103.5427163
-      }
-    ]
+    "started_at": "2026-12-14T18:31:42.494768+00:00"
   },
   "capacity_rollover_history": [
     {
@@ -52875,6 +53686,1087 @@
           }
         ]
       }
+    },
+    {
+      "decision": {
+        "claim_status": "no_paper_claim",
+        "decision": "NO_SIGNAL",
+        "next_training_authorized": false,
+        "raw_ce_radius_analysis": {
+          "P_C_E_auc_gain_pp_descriptive": {
+            "by_seed": {
+              "0": -0.5555555555555556,
+              "4": 0.07936507936507936
+            },
+            "mean": -0.23809523809523808
+          },
+          "P_S0_individual_accuracy_pp": {
+            "0": 3.4375,
+            "1": 7.5,
+            "10": 5.9375,
+            "11": 2.1875,
+            "12": 0.9375,
+            "13": 2.8125,
+            "2": -9.0625,
+            "3": -11.25,
+            "4": -4.0625,
+            "5": -4.6875,
+            "6": -5.9375,
+            "7": -0.9375,
+            "8": 1.5625,
+            "9": 0.3125
+          },
+          "P_S0_phase_class_recall_gain_pp": {
+            "E_foot": {
+              "by_seed": {
+                "0": 4.0476190476190474,
+                "4": 6.190476190476191
+              },
+              "mean": 5.119047619047619
+            },
+            "E_hand": {
+              "by_seed": {
+                "0": -5.9523809523809526,
+                "4": -5.476190476190476
+              },
+              "mean": -5.714285714285714
+            },
+            "T_foot": {
+              "by_seed": {
+                "0": 3.7142857142857144,
+                "4": 6.285714285714286
+              },
+              "mean": 5.0
+            },
+            "T_hand": {
+              "by_seed": {
+                "0": -7.571428571428571,
+                "4": -6.857142857142857
+              },
+              "mean": -7.214285714285714
+            }
+          },
+          "P_accuracy_gain_pp": {
+            "C": {
+              "by_seed": {
+                "0": -3.169642857142857,
+                "4": -1.1607142857142858
+              },
+              "mean": -2.1651785714285716
+            },
+            "S0": {
+              "by_seed": {
+                "0": -1.5625,
+                "4": -0.044642857142857144
+              },
+              "mean": -0.8035714285714286
+            }
+          },
+          "arm_accuracy_pct": {
+            "C": 70.24553571428571,
+            "P": 68.08035714285714,
+            "S0": 68.88392857142857
+          },
+          "check_count": 84,
+          "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+          "fit_count": 84,
+          "fit_seal_sha256": "ccef4ab6157cbcbacaf7f776fafb2893d397a74e0ccb7b89da3a2a0c3d8746cd",
+          "fold_metrics": {
+            "seed0-outer0": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.111111111111114,
+                  "E_foot": 10.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 10.0,
+                  "T_hand": 96.0,
+                  "clean": 53.125
+                },
+                "P": {
+                  "E_auc": 48.55555555555556,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 100.0,
+                  "clean": 49.375
+                },
+                "S0": {
+                  "E_auc": 54.44444444444444,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 98.0,
+                  "clean": 48.75
+                }
+              }
+            },
+            "seed0-outer1": {
+              "arms": {
+                "C": {
+                  "E_auc": 92.88888888888889,
+                  "E_foot": 70.0,
+                  "E_hand": 100.0,
+                  "T_foot": 72.0,
+                  "T_hand": 88.0,
+                  "clean": 81.875
+                },
+                "P": {
+                  "E_auc": 92.44444444444444,
+                  "E_foot": 63.333333333333336,
+                  "E_hand": 100.0,
+                  "T_foot": 68.0,
+                  "T_hand": 96.0,
+                  "clean": 81.875
+                },
+                "S0": {
+                  "E_auc": 61.111111111111114,
+                  "E_foot": 26.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 42.0,
+                  "T_hand": 94.0,
+                  "clean": 65.625
+                }
+              }
+            },
+            "seed0-outer10": {
+              "arms": {
+                "C": {
+                  "E_auc": 79.0,
+                  "E_foot": 20.0,
+                  "E_hand": 100.0,
+                  "T_foot": 70.0,
+                  "T_hand": 90.0,
+                  "clean": 72.5
+                },
+                "P": {
+                  "E_auc": 79.0,
+                  "E_foot": 30.0,
+                  "E_hand": 100.0,
+                  "T_foot": 82.0,
+                  "T_hand": 82.0,
+                  "clean": 75.625
+                },
+                "S0": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 100.0,
+                  "T_foot": 72.0,
+                  "T_hand": 92.0,
+                  "clean": 74.375
+                }
+              }
+            },
+            "seed0-outer11": {
+              "arms": {
+                "C": {
+                  "E_auc": 75.44444444444444,
+                  "E_foot": 63.333333333333336,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 60.0,
+                  "T_hand": 76.0,
+                  "clean": 68.75
+                },
+                "P": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 80.0,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 82.0,
+                  "T_hand": 38.0,
+                  "clean": 64.375
+                },
+                "S0": {
+                  "E_auc": 72.33333333333333,
+                  "E_foot": 66.66666666666667,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 46.0,
+                  "clean": 65.0
+                }
+              }
+            },
+            "seed0-outer12": {
+              "arms": {
+                "C": {
+                  "E_auc": 61.44444444444444,
+                  "E_foot": 60.0,
+                  "E_hand": 50.0,
+                  "T_foot": 54.0,
+                  "T_hand": 58.0,
+                  "clean": 55.625
+                },
+                "P": {
+                  "E_auc": 64.55555555555556,
+                  "E_foot": 80.0,
+                  "E_hand": 50.0,
+                  "T_foot": 54.0,
+                  "T_hand": 58.0,
+                  "clean": 59.375
+                },
+                "S0": {
+                  "E_auc": 61.0,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 62.0,
+                  "T_hand": 50.0,
+                  "clean": 56.875
+                }
+              }
+            },
+            "seed0-outer13": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.77777777777778,
+                  "E_foot": 13.333333333333334,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 16.0,
+                  "T_hand": 76.0,
+                  "clean": 48.75
+                },
+                "P": {
+                  "E_auc": 54.44444444444444,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 90.0,
+                  "T_foot": 24.0,
+                  "T_hand": 68.0,
+                  "clean": 48.75
+                },
+                "S0": {
+                  "E_auc": 50.111111111111114,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 90.0,
+                  "T_foot": 16.0,
+                  "T_hand": 70.0,
+                  "clean": 45.0
+                }
+              }
+            },
+            "seed0-outer2": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 94.0,
+                  "T_hand": 84.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 96.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 46.666666666666664,
+                  "T_foot": 90.0,
+                  "T_hand": 70.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 99.11111111111111,
+                  "E_foot": 100.0,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 86.0,
+                  "T_hand": 88.0,
+                  "clean": 88.75
+                }
+              }
+            },
+            "seed0-outer3": {
+              "arms": {
+                "C": {
+                  "E_auc": 97.66666666666667,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 92.0,
+                  "T_hand": 80.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 97.33333333333333,
+                  "E_foot": 66.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 62.0,
+                  "T_hand": 86.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 97.11111111111111,
+                  "E_foot": 80.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 88.0,
+                  "clean": 86.25
+                }
+              }
+            },
+            "seed0-outer4": {
+              "arms": {
+                "C": {
+                  "E_auc": 82.33333333333333,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 20.0,
+                  "clean": 62.5
+                },
+                "P": {
+                  "E_auc": 76.88888888888889,
+                  "E_foot": 93.33333333333333,
+                  "E_hand": 30.0,
+                  "T_foot": 98.0,
+                  "T_hand": 6.0,
+                  "clean": 55.625
+                },
+                "S0": {
+                  "E_auc": 84.22222222222223,
+                  "E_foot": 90.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 22.0,
+                  "clean": 63.75
+                }
+              }
+            },
+            "seed0-outer5": {
+              "arms": {
+                "C": {
+                  "E_auc": 88.0,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 70.0,
+                  "T_hand": 76.0,
+                  "clean": 76.25
+                },
+                "P": {
+                  "E_auc": 91.55555555555556,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 80.0,
+                  "T_foot": 86.0,
+                  "T_hand": 52.0,
+                  "clean": 73.75
+                },
+                "S0": {
+                  "E_auc": 92.77777777777777,
+                  "E_foot": 70.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 72.0,
+                  "T_hand": 76.0,
+                  "clean": 77.5
+                }
+              }
+            },
+            "seed0-outer6": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 66.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 99.44444444444444,
+                  "E_foot": 100.0,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 48.0,
+                  "clean": 79.375
+                },
+                "S0": {
+                  "E_auc": 99.66666666666667,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 78.0,
+                  "clean": 91.875
+                }
+              }
+            },
+            "seed0-outer7": {
+              "arms": {
+                "C": {
+                  "E_auc": 84.88888888888889,
+                  "E_foot": 60.0,
+                  "E_hand": 90.0,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 59.375
+                },
+                "P": {
+                  "E_auc": 79.0,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 53.125
+                },
+                "S0": {
+                  "E_auc": 77.55555555555556,
+                  "E_foot": 26.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 54.375
+                }
+              }
+            },
+            "seed0-outer8": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 92.0,
+                  "T_hand": 92.0,
+                  "clean": 88.75
+                },
+                "P": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 50.0,
+                  "T_foot": 96.0,
+                  "T_hand": 84.0,
+                  "clean": 84.375
+                },
+                "S0": {
+                  "E_auc": 100.0,
+                  "E_foot": 100.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 92.0,
+                  "clean": 86.875
+                }
+              }
+            },
+            "seed0-outer9": {
+              "arms": {
+                "C": {
+                  "E_auc": 61.55555555555556,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 50.0,
+                  "T_hand": 88.0,
+                  "clean": 62.5
+                },
+                "P": {
+                  "E_auc": 52.666666666666664,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 62.0,
+                  "T_hand": 86.0,
+                  "clean": 65.0
+                },
+                "S0": {
+                  "E_auc": 54.0,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 48.0,
+                  "T_hand": 88.0,
+                  "clean": 61.25
+                }
+              }
+            },
+            "seed4-outer0": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.77777777777778,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 4.0,
+                  "T_hand": 98.0,
+                  "clean": 51.25
+                },
+                "P": {
+                  "E_auc": 51.44444444444444,
+                  "E_foot": 13.333333333333334,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 22.0,
+                  "T_hand": 92.0,
+                  "clean": 55.625
+                },
+                "S0": {
+                  "E_auc": 47.77777777777778,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 100.0,
+                  "clean": 49.375
+                }
+              }
+            },
+            "seed4-outer1": {
+              "arms": {
+                "C": {
+                  "E_auc": 90.33333333333333,
+                  "E_foot": 60.0,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 66.0,
+                  "T_hand": 94.0,
+                  "clean": 78.75
+                },
+                "P": {
+                  "E_auc": 92.22222222222223,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 90.0,
+                  "T_foot": 72.0,
+                  "T_hand": 86.0,
+                  "clean": 80.625
+                },
+                "S0": {
+                  "E_auc": 93.66666666666667,
+                  "E_foot": 70.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 70.0,
+                  "T_hand": 92.0,
+                  "clean": 81.875
+                }
+              }
+            },
+            "seed4-outer10": {
+              "arms": {
+                "C": {
+                  "E_auc": 82.77777777777777,
+                  "E_foot": 56.666666666666664,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 84.0,
+                  "T_hand": 84.0,
+                  "clean": 81.25
+                },
+                "P": {
+                  "E_auc": 81.0,
+                  "E_foot": 46.666666666666664,
+                  "E_hand": 100.0,
+                  "T_foot": 84.0,
+                  "T_hand": 84.0,
+                  "clean": 80.0
+                },
+                "S0": {
+                  "E_auc": 81.44444444444444,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 100.0,
+                  "T_foot": 60.0,
+                  "T_hand": 92.0,
+                  "clean": 69.375
+                }
+              }
+            },
+            "seed4-outer11": {
+              "arms": {
+                "C": {
+                  "E_auc": 74.33333333333333,
+                  "E_foot": 70.0,
+                  "E_hand": 43.333333333333336,
+                  "T_foot": 86.0,
+                  "T_hand": 42.0,
+                  "clean": 61.25
+                },
+                "P": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 80.0,
+                  "E_hand": 56.666666666666664,
+                  "T_foot": 84.0,
+                  "T_hand": 38.0,
+                  "clean": 63.75
+                },
+                "S0": {
+                  "E_auc": 63.22222222222222,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 26.666666666666668,
+                  "T_foot": 92.0,
+                  "T_hand": 28.0,
+                  "clean": 58.75
+                }
+              }
+            },
+            "seed4-outer12": {
+              "arms": {
+                "C": {
+                  "E_auc": 63.0,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 36.666666666666664,
+                  "T_foot": 60.0,
+                  "T_hand": 54.0,
+                  "clean": 58.125
+                },
+                "P": {
+                  "E_auc": 63.111111111111114,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 26.666666666666668,
+                  "T_foot": 70.0,
+                  "T_hand": 48.0,
+                  "clean": 58.125
+                },
+                "S0": {
+                  "E_auc": 63.77777777777778,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 66.0,
+                  "T_hand": 56.0,
+                  "clean": 58.75
+                }
+              }
+            },
+            "seed4-outer13": {
+              "arms": {
+                "C": {
+                  "E_auc": 54.333333333333336,
+                  "E_foot": 10.0,
+                  "E_hand": 90.0,
+                  "T_foot": 16.0,
+                  "T_hand": 70.0,
+                  "clean": 45.625
+                },
+                "P": {
+                  "E_auc": 46.333333333333336,
+                  "E_foot": 20.0,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 32.0,
+                  "T_hand": 64.0,
+                  "clean": 48.125
+                },
+                "S0": {
+                  "E_auc": 51.55555555555556,
+                  "E_foot": 3.3333333333333335,
+                  "E_hand": 100.0,
+                  "T_foot": 6.0,
+                  "T_hand": 80.0,
+                  "clean": 46.25
+                }
+              }
+            },
+            "seed4-outer2": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.33333333333333,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 70.0,
+                  "T_foot": 90.0,
+                  "T_hand": 74.0,
+                  "clean": 82.5
+                },
+                "P": {
+                  "E_auc": 99.33333333333333,
+                  "E_foot": 100.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 98.0,
+                  "T_hand": 56.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 73.33333333333333,
+                  "T_foot": 94.0,
+                  "T_hand": 70.0,
+                  "clean": 83.125
+                }
+              }
+            },
+            "seed4-outer3": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.55555555555556,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 98.0,
+                  "T_hand": 82.0,
+                  "clean": 91.875
+                },
+                "P": {
+                  "E_auc": 97.0,
+                  "E_foot": 100.0,
+                  "E_hand": 50.0,
+                  "T_foot": 100.0,
+                  "T_hand": 58.0,
+                  "clean": 77.5
+                },
+                "S0": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 88.0,
+                  "T_hand": 86.0,
+                  "clean": 90.625
+                }
+              }
+            },
+            "seed4-outer4": {
+              "arms": {
+                "C": {
+                  "E_auc": 81.77777777777777,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 20.0,
+                  "clean": 63.75
+                },
+                "P": {
+                  "E_auc": 83.44444444444444,
+                  "E_foot": 93.33333333333333,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 24.0,
+                  "clean": 65.0
+                },
+                "S0": {
+                  "E_auc": 83.33333333333333,
+                  "E_foot": 80.0,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 26.0,
+                  "clean": 65.0
+                }
+              }
+            },
+            "seed4-outer5": {
+              "arms": {
+                "C": {
+                  "E_auc": 90.44444444444444,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 46.0,
+                  "clean": 70.625
+                },
+                "P": {
+                  "E_auc": 91.88888888888889,
+                  "E_foot": 80.0,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 84.0,
+                  "T_hand": 46.0,
+                  "clean": 71.25
+                },
+                "S0": {
+                  "E_auc": 93.66666666666667,
+                  "E_foot": 73.33333333333333,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 76.0,
+                  "T_hand": 70.0,
+                  "clean": 76.875
+                }
+              }
+            },
+            "seed4-outer6": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.55555555555556,
+                  "E_foot": 100.0,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 70.0,
+                  "clean": 89.375
+                },
+                "P": {
+                  "E_auc": 99.11111111111111,
+                  "E_foot": 100.0,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 76.0,
+                  "clean": 90.0
+                },
+                "S0": {
+                  "E_auc": 99.77777777777777,
+                  "E_foot": 100.0,
+                  "E_hand": 90.0,
+                  "T_foot": 94.0,
+                  "T_hand": 78.0,
+                  "clean": 89.375
+                }
+              }
+            },
+            "seed4-outer7": {
+              "arms": {
+                "C": {
+                  "E_auc": 77.66666666666667,
+                  "E_foot": 50.0,
+                  "E_hand": 80.0,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 56.25
+                },
+                "P": {
+                  "E_auc": 82.44444444444444,
+                  "E_foot": 43.333333333333336,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 56.875
+                },
+                "S0": {
+                  "E_auc": 76.0,
+                  "E_foot": 53.333333333333336,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 57.5
+                }
+              }
+            },
+            "seed4-outer8": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 80.0,
+                  "clean": 79.375
+                },
+                "P": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 82.0,
+                  "clean": 80.0
+                },
+                "S0": {
+                  "E_auc": 100.0,
+                  "E_foot": 100.0,
+                  "E_hand": 20.0,
+                  "T_foot": 94.0,
+                  "T_hand": 72.0,
+                  "clean": 74.375
+                }
+              }
+            },
+            "seed4-outer9": {
+              "arms": {
+                "C": {
+                  "E_auc": 57.55555555555556,
+                  "E_foot": 40.0,
+                  "E_hand": 56.666666666666664,
+                  "T_foot": 80.0,
+                  "T_hand": 80.0,
+                  "clean": 68.125
+                },
+                "P": {
+                  "E_auc": 54.0,
+                  "E_foot": 0.0,
+                  "E_hand": 100.0,
+                  "T_foot": 26.0,
+                  "T_hand": 100.0,
+                  "clean": 58.125
+                },
+                "S0": {
+                  "E_auc": 50.333333333333336,
+                  "E_foot": 0.0,
+                  "E_hand": 100.0,
+                  "T_foot": 38.0,
+                  "T_hand": 98.0,
+                  "clean": 61.25
+                }
+              }
+            }
+          },
+          "gates": {
+            "P_C_accuracy": false,
+            "P_C_each_seed_positive": false,
+            "P_S0_accuracy": false,
+            "P_S0_each_seed_positive": false,
+            "P_S0_individual_harm": false
+          },
+          "intake_proof": {
+            "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+            "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+            "full_payload_local": false,
+            "intake_scope": "analysis_v1",
+            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+            "transfer_bytes": 3427604,
+            "verified": true
+          },
+          "metadata_sha256": "85931e8cc69f2d4864372fd051c89e552dfbfe755cda69b3c7386a467b8b9d1d",
+          "outcome": "NO_SIGNAL",
+          "people_harmed_at_least_10pp": [
+            3
+          ],
+          "people_harmed_at_least_5pp": [
+            2,
+            3,
+            6
+          ],
+          "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "split_indices_sha256": "f3048ebf5ab55093802acb2e007d53c13cdacfc55e1c21468460597c010a2353",
+          "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx"
+        },
+        "reason": "FROZEN_GATES_NOT_PASSED",
+        "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+        "run_action": "STOP"
+      },
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-raw-ce-radius-002-development-v1",
+      "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+      "run": {
+        "bundle_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 8.746,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 171,
+        "recorded_at": "2026-12-08T17:07:20.383415+00:00",
+        "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+        "run_prefix": "2026-12-09_mvcnet_raw_ce_radius_002_lab10",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-08T17:09:35.195464+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "contract_file_sha256": "a1f49f56483e1b5a66c979878517bdc2c22b934c676aced9e9dba9d3f2a3b01a",
+              "files": 65,
+              "manifest_sha256": "de36c8528d16109b698f54d5a3355c2d1805d6b02ad73145976a9e2e78654c75",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+              "transport": "verified_tar_stream",
+              "verified": true
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-08T17:10:31.038189+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-08T17:10:45.754363+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "qualification",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+                "execution_seconds": 5.333630323410034,
+                "queue_seconds": 6.936496257781982,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+                "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 12.270126581192017
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-09T09:17:28.501383+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "qualification",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+                "execution_seconds": 162.87136697769165,
+                "queue_seconds": 30.24663257598877,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+                "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 193.11799955368042
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-09T09:21:51.811068+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "qualification",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+                "execution_seconds": 173.44566559791565,
+                "queue_seconds": 30.24663257598877,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+                "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 203.69229817390442
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-09T09:23:44.513999+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "science",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+                "execution_seconds": 196.12371397018433,
+                "queue_seconds": 49.351163387298584,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+                "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 245.4748773574829
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-09T12:18:59.218781+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "science",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+                "execution_seconds": 3345.0448253154755,
+                "queue_seconds": 7415.4690454006195,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+                "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 10760.513870716095
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-14T18:12:19.971181+00:00",
+            "result": {
+              "action": "FETCH_VERIFY_INTAKE",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
+              "timing": {
+                "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+                "execution_seconds": 69489.57223939896,
+                "queue_seconds": 386803.60136318207,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+                "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 456293.173602581
+              }
+            }
+          },
+          {
+            "operation": "fetch",
+            "recorded_at": "2026-12-14T18:15:43.948345+00:00",
+            "result": {
+              "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+              "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+              "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+              "full_payload_local": false,
+              "intake_scope": "analysis_v1",
+              "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+              "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+              "transfer_bytes": 3427604,
+              "verified": true
+            }
+          }
+        ]
+      }
     }
   ],
   "continuation_history": [
@@ -54774,98 +56666,100 @@
   ],
   "last_decision": {
     "claim_status": "no_paper_claim",
-    "cross_band_readout_analysis": {
+    "decision": "NO_SIGNAL",
+    "next_training_authorized": false,
+    "raw_ce_radius_analysis": {
       "P_C_E_auc_gain_pp_descriptive": {
         "by_seed": {
-          "0": 1.4285714285714286,
-          "4": 0.21428571428571427
+          "0": -0.5555555555555556,
+          "4": 0.07936507936507936
         },
-        "mean": 0.8214285714285714
+        "mean": -0.23809523809523808
       },
       "P_S0_individual_accuracy_pp": {
-        "0": 0.0,
-        "1": -0.9375,
-        "10": -2.5,
-        "11": 1.25,
-        "12": -2.5,
-        "13": 1.5625,
-        "2": -2.5,
-        "3": -10.0,
-        "4": -0.3125,
-        "5": -2.8125,
-        "6": 0.625,
-        "7": 0.625,
-        "8": 0.3125,
-        "9": 3.125
+        "0": 3.4375,
+        "1": 7.5,
+        "10": 5.9375,
+        "11": 2.1875,
+        "12": 0.9375,
+        "13": 2.8125,
+        "2": -9.0625,
+        "3": -11.25,
+        "4": -4.0625,
+        "5": -4.6875,
+        "6": -5.9375,
+        "7": -0.9375,
+        "8": 1.5625,
+        "9": 0.3125
       },
       "P_S0_phase_class_recall_gain_pp": {
         "E_foot": {
           "by_seed": {
-            "0": -3.3333333333333335,
-            "4": 1.1904761904761905
+            "0": 4.0476190476190474,
+            "4": 6.190476190476191
           },
-          "mean": -1.0714285714285714
+          "mean": 5.119047619047619
         },
         "E_hand": {
           "by_seed": {
-            "0": 1.4285714285714286,
-            "4": -2.142857142857143
+            "0": -5.9523809523809526,
+            "4": -5.476190476190476
           },
-          "mean": -0.35714285714285715
+          "mean": -5.714285714285714
         },
         "T_foot": {
           "by_seed": {
-            "0": -3.4285714285714284,
-            "4": 2.0
+            "0": 3.7142857142857144,
+            "4": 6.285714285714286
           },
-          "mean": -0.7142857142857143
+          "mean": 5.0
         },
         "T_hand": {
           "by_seed": {
-            "0": -0.14285714285714285,
-            "4": -3.142857142857143
+            "0": -7.571428571428571,
+            "4": -6.857142857142857
           },
-          "mean": -1.6428571428571428
+          "mean": -7.214285714285714
         }
       },
       "P_accuracy_gain_pp": {
         "C": {
           "by_seed": {
-            "0": -0.5357142857142857,
-            "4": -1.2053571428571428
+            "0": -3.169642857142857,
+            "4": -1.1607142857142858
           },
-          "mean": -0.8705357142857143
+          "mean": -2.1651785714285716
         },
         "S0": {
           "by_seed": {
-            "0": -1.4732142857142858,
-            "4": -0.5357142857142857
+            "0": -1.5625,
+            "4": -0.044642857142857144
           },
-          "mean": -1.0044642857142858
+          "mean": -0.8035714285714286
         }
       },
       "arm_accuracy_pct": {
-        "C": 69.35267857142857,
-        "P": 68.48214285714286,
-        "S0": 69.48660714285714
+        "C": 70.24553571428571,
+        "P": 68.08035714285714,
+        "S0": 68.88392857142857
       },
       "check_count": 84,
-      "contract_sha256": "93b94c0a3eb0fa57164e3706c9e0a1ba889e7b901169b8806304cd327eed2597",
+      "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
       "fit_count": 84,
-      "fit_seal_sha256": "c5adc834b8d90190bc30ffb2f479989d72531e723f791c79997b718d51a93a6a",
+      "fit_seal_sha256": "ccef4ab6157cbcbacaf7f776fafb2893d397a74e0ccb7b89da3a2a0c3d8746cd",
       "fold_metrics": {
         "seed0-outer0": {
           "arms": {
             "C": {
-              "E_auc": 50.888888888888886,
-              "E_foot": 0.0,
+              "E_auc": 49.111111111111114,
+              "E_foot": 10.0,
               "E_hand": 96.66666666666667,
-              "T_foot": 0.0,
-              "T_hand": 100.0,
-              "clean": 49.375
+              "T_foot": 10.0,
+              "T_hand": 96.0,
+              "clean": 53.125
             },
             "P": {
-              "E_auc": 50.0,
+              "E_auc": 48.55555555555556,
               "E_foot": 0.0,
               "E_hand": 96.66666666666667,
               "T_foot": 0.0,
@@ -54885,48 +56779,48 @@
         "seed0-outer1": {
           "arms": {
             "C": {
-              "E_auc": 96.0,
-              "E_foot": 83.33333333333333,
-              "E_hand": 96.66666666666667,
+              "E_auc": 92.88888888888889,
+              "E_foot": 70.0,
+              "E_hand": 100.0,
               "T_foot": 72.0,
-              "T_hand": 86.0,
-              "clean": 83.125
+              "T_hand": 88.0,
+              "clean": 81.875
             },
             "P": {
-              "E_auc": 93.66666666666667,
-              "E_foot": 76.66666666666667,
-              "E_hand": 93.33333333333333,
-              "T_foot": 72.0,
-              "T_hand": 90.0,
-              "clean": 82.5
-            },
-            "S0": {
-              "E_auc": 94.22222222222223,
+              "E_auc": 92.44444444444444,
               "E_foot": 63.333333333333336,
               "E_hand": 100.0,
               "T_foot": 68.0,
               "T_hand": 96.0,
               "clean": 81.875
+            },
+            "S0": {
+              "E_auc": 61.111111111111114,
+              "E_foot": 26.666666666666668,
+              "E_hand": 96.66666666666667,
+              "T_foot": 42.0,
+              "T_hand": 94.0,
+              "clean": 65.625
             }
           }
         },
         "seed0-outer10": {
           "arms": {
             "C": {
-              "E_auc": 68.11111111111111,
-              "E_foot": 10.0,
+              "E_auc": 79.0,
+              "E_foot": 20.0,
               "E_hand": 100.0,
-              "T_foot": 62.0,
-              "T_hand": 92.0,
-              "clean": 68.75
+              "T_foot": 70.0,
+              "T_hand": 90.0,
+              "clean": 72.5
             },
             "P": {
-              "E_auc": 79.22222222222223,
-              "E_foot": 13.333333333333334,
+              "E_auc": 79.0,
+              "E_foot": 30.0,
               "E_hand": 100.0,
-              "T_foot": 62.0,
-              "T_hand": 92.0,
-              "clean": 69.375
+              "T_foot": 82.0,
+              "T_hand": 82.0,
+              "clean": 75.625
             },
             "S0": {
               "E_auc": 79.22222222222223,
@@ -54941,20 +56835,20 @@
         "seed0-outer11": {
           "arms": {
             "C": {
-              "E_auc": 73.33333333333333,
-              "E_foot": 66.66666666666667,
-              "E_hand": 53.333333333333336,
-              "T_foot": 80.0,
-              "T_hand": 52.0,
-              "clean": 63.75
+              "E_auc": 75.44444444444444,
+              "E_foot": 63.333333333333336,
+              "E_hand": 76.66666666666667,
+              "T_foot": 60.0,
+              "T_hand": 76.0,
+              "clean": 68.75
             },
             "P": {
-              "E_auc": 75.11111111111111,
-              "E_foot": 73.33333333333333,
-              "E_hand": 73.33333333333333,
-              "T_foot": 76.0,
-              "T_hand": 48.0,
-              "clean": 66.25
+              "E_auc": 79.22222222222223,
+              "E_foot": 80.0,
+              "E_hand": 63.333333333333336,
+              "T_foot": 82.0,
+              "T_hand": 38.0,
+              "clean": 64.375
             },
             "S0": {
               "E_auc": 72.33333333333333,
@@ -54969,20 +56863,20 @@
         "seed0-outer12": {
           "arms": {
             "C": {
-              "E_auc": 62.111111111111114,
-              "E_foot": 86.66666666666667,
-              "E_hand": 30.0,
-              "T_foot": 68.0,
-              "T_hand": 42.0,
-              "clean": 56.25
+              "E_auc": 61.44444444444444,
+              "E_foot": 60.0,
+              "E_hand": 50.0,
+              "T_foot": 54.0,
+              "T_hand": 58.0,
+              "clean": 55.625
             },
             "P": {
-              "E_auc": 63.111111111111114,
-              "E_foot": 76.66666666666667,
-              "E_hand": 36.666666666666664,
-              "T_foot": 56.0,
-              "T_hand": 52.0,
-              "clean": 55.0
+              "E_auc": 64.55555555555556,
+              "E_foot": 80.0,
+              "E_hand": 50.0,
+              "T_foot": 54.0,
+              "T_hand": 58.0,
+              "clean": 59.375
             },
             "S0": {
               "E_auc": 61.0,
@@ -54997,20 +56891,20 @@
         "seed0-outer13": {
           "arms": {
             "C": {
-              "E_auc": 52.77777777777778,
-              "E_foot": 20.0,
-              "E_hand": 83.33333333333333,
-              "T_foot": 28.0,
-              "T_hand": 64.0,
-              "clean": 48.125
+              "E_auc": 49.77777777777778,
+              "E_foot": 13.333333333333334,
+              "E_hand": 93.33333333333333,
+              "T_foot": 16.0,
+              "T_hand": 76.0,
+              "clean": 48.75
             },
             "P": {
-              "E_auc": 54.333333333333336,
-              "E_foot": 3.3333333333333335,
-              "E_hand": 96.66666666666667,
-              "T_foot": 10.0,
-              "T_hand": 76.0,
-              "clean": 45.625
+              "E_auc": 54.44444444444444,
+              "E_foot": 16.666666666666668,
+              "E_hand": 90.0,
+              "T_foot": 24.0,
+              "T_hand": 68.0,
+              "clean": 48.75
             },
             "S0": {
               "E_auc": 50.111111111111114,
@@ -55025,20 +56919,20 @@
         "seed0-outer2": {
           "arms": {
             "C": {
-              "E_auc": 99.66666666666667,
-              "E_foot": 100.0,
-              "E_hand": 43.333333333333336,
-              "T_foot": 96.0,
-              "T_hand": 68.0,
-              "clean": 78.125
+              "E_auc": 98.77777777777777,
+              "E_foot": 96.66666666666667,
+              "E_hand": 66.66666666666667,
+              "T_foot": 94.0,
+              "T_hand": 84.0,
+              "clean": 86.25
             },
             "P": {
-              "E_auc": 98.66666666666667,
-              "E_foot": 100.0,
-              "E_hand": 63.333333333333336,
-              "T_foot": 96.0,
-              "T_hand": 82.0,
-              "clean": 86.25
+              "E_auc": 96.77777777777777,
+              "E_foot": 96.66666666666667,
+              "E_hand": 46.666666666666664,
+              "T_foot": 90.0,
+              "T_hand": 70.0,
+              "clean": 76.875
             },
             "S0": {
               "E_auc": 99.11111111111111,
@@ -55053,20 +56947,20 @@
         "seed0-outer3": {
           "arms": {
             "C": {
-              "E_auc": 91.11111111111111,
-              "E_foot": 73.33333333333333,
-              "E_hand": 93.33333333333333,
-              "T_foot": 76.0,
+              "E_auc": 97.66666666666667,
+              "E_foot": 76.66666666666667,
+              "E_hand": 96.66666666666667,
+              "T_foot": 92.0,
               "T_hand": 80.0,
-              "clean": 80.0
+              "clean": 86.25
             },
             "P": {
-              "E_auc": 97.11111111111111,
-              "E_foot": 60.0,
-              "E_hand": 100.0,
-              "T_foot": 48.0,
-              "T_hand": 90.0,
-              "clean": 73.125
+              "E_auc": 97.33333333333333,
+              "E_foot": 66.66666666666667,
+              "E_hand": 96.66666666666667,
+              "T_foot": 62.0,
+              "T_hand": 86.0,
+              "clean": 76.875
             },
             "S0": {
               "E_auc": 97.11111111111111,
@@ -55081,20 +56975,20 @@
         "seed0-outer4": {
           "arms": {
             "C": {
-              "E_auc": 82.88888888888889,
-              "E_foot": 76.66666666666667,
-              "E_hand": 60.0,
+              "E_auc": 82.33333333333333,
+              "E_foot": 86.66666666666667,
+              "E_hand": 53.333333333333336,
               "T_foot": 96.0,
-              "T_hand": 26.0,
-              "clean": 63.75
+              "T_hand": 20.0,
+              "clean": 62.5
             },
             "P": {
-              "E_auc": 83.11111111111111,
-              "E_foot": 76.66666666666667,
-              "E_hand": 63.333333333333336,
-              "T_foot": 96.0,
-              "T_hand": 22.0,
-              "clean": 63.125
+              "E_auc": 76.88888888888889,
+              "E_foot": 93.33333333333333,
+              "E_hand": 30.0,
+              "T_foot": 98.0,
+              "T_hand": 6.0,
+              "clean": 55.625
             },
             "S0": {
               "E_auc": 84.22222222222223,
@@ -55109,20 +57003,20 @@
         "seed0-outer5": {
           "arms": {
             "C": {
-              "E_auc": 92.33333333333333,
-              "E_foot": 80.0,
+              "E_auc": 88.0,
+              "E_foot": 76.66666666666667,
               "E_hand": 86.66666666666667,
-              "T_foot": 82.0,
-              "T_hand": 68.0,
-              "clean": 78.125
+              "T_foot": 70.0,
+              "T_hand": 76.0,
+              "clean": 76.25
             },
             "P": {
-              "E_auc": 90.66666666666667,
-              "E_foot": 66.66666666666667,
-              "E_hand": 96.66666666666667,
-              "T_foot": 70.0,
-              "T_hand": 78.0,
-              "clean": 76.875
+              "E_auc": 91.55555555555556,
+              "E_foot": 83.33333333333333,
+              "E_hand": 80.0,
+              "T_foot": 86.0,
+              "T_hand": 52.0,
+              "clean": 73.75
             },
             "S0": {
               "E_auc": 92.77777777777777,
@@ -55137,20 +57031,20 @@
         "seed0-outer6": {
           "arms": {
             "C": {
-              "E_auc": 100.0,
+              "E_auc": 98.77777777777777,
               "E_foot": 96.66666666666667,
-              "E_hand": 100.0,
-              "T_foot": 98.0,
-              "T_hand": 76.0,
-              "clean": 91.25
+              "E_hand": 86.66666666666667,
+              "T_foot": 100.0,
+              "T_hand": 66.0,
+              "clean": 86.25
             },
             "P": {
-              "E_auc": 100.0,
+              "E_auc": 99.44444444444444,
               "E_foot": 100.0,
-              "E_hand": 100.0,
+              "E_hand": 76.66666666666667,
               "T_foot": 100.0,
-              "T_hand": 78.0,
-              "clean": 93.125
+              "T_hand": 48.0,
+              "clean": 79.375
             },
             "S0": {
               "E_auc": 99.66666666666667,
@@ -55165,20 +57059,20 @@
         "seed0-outer7": {
           "arms": {
             "C": {
-              "E_auc": 82.77777777777777,
-              "E_foot": 66.66666666666667,
-              "E_hand": 83.33333333333333,
+              "E_auc": 84.88888888888889,
+              "E_foot": 60.0,
+              "E_hand": 90.0,
               "T_foot": 100.0,
               "T_hand": 0.0,
               "clean": 59.375
             },
             "P": {
-              "E_auc": 83.77777777777777,
-              "E_foot": 33.333333333333336,
+              "E_auc": 79.0,
+              "E_foot": 16.666666666666668,
               "E_hand": 96.66666666666667,
               "T_foot": 100.0,
               "T_hand": 2.0,
-              "clean": 56.25
+              "clean": 53.125
             },
             "S0": {
               "E_auc": 77.55555555555556,
@@ -55193,20 +57087,20 @@
         "seed0-outer8": {
           "arms": {
             "C": {
-              "E_auc": 100.0,
+              "E_auc": 99.88888888888889,
               "E_foot": 100.0,
-              "E_hand": 53.333333333333336,
+              "E_hand": 66.66666666666667,
               "T_foot": 92.0,
-              "T_hand": 86.0,
-              "clean": 84.375
+              "T_hand": 92.0,
+              "clean": 88.75
             },
             "P": {
-              "E_auc": 100.0,
+              "E_auc": 99.88888888888889,
               "E_foot": 100.0,
-              "E_hand": 46.666666666666664,
-              "T_foot": 94.0,
-              "T_hand": 82.0,
-              "clean": 82.5
+              "E_hand": 50.0,
+              "T_foot": 96.0,
+              "T_hand": 84.0,
+              "clean": 84.375
             },
             "S0": {
               "E_auc": 100.0,
@@ -55221,20 +57115,20 @@
         "seed0-outer9": {
           "arms": {
             "C": {
-              "E_auc": 53.111111111111114,
-              "E_foot": 20.0,
-              "E_hand": 93.33333333333333,
-              "T_foot": 52.0,
-              "T_hand": 88.0,
-              "clean": 65.0
-            },
-            "P": {
-              "E_auc": 56.333333333333336,
-              "E_foot": 3.3333333333333335,
+              "E_auc": 61.55555555555556,
+              "E_foot": 6.666666666666667,
               "E_hand": 96.66666666666667,
               "T_foot": 50.0,
-              "T_hand": 90.0,
+              "T_hand": 88.0,
               "clean": 62.5
+            },
+            "P": {
+              "E_auc": 52.666666666666664,
+              "E_foot": 23.333333333333332,
+              "E_hand": 76.66666666666667,
+              "T_foot": 62.0,
+              "T_hand": 86.0,
+              "clean": 65.0
             },
             "S0": {
               "E_auc": 54.0,
@@ -55249,20 +57143,20 @@
         "seed4-outer0": {
           "arms": {
             "C": {
-              "E_auc": 51.888888888888886,
-              "E_foot": 10.0,
+              "E_auc": 49.77777777777778,
+              "E_foot": 6.666666666666667,
               "E_hand": 96.66666666666667,
               "T_foot": 4.0,
-              "T_hand": 96.0,
+              "T_hand": 98.0,
               "clean": 51.25
             },
             "P": {
-              "E_auc": 48.77777777777778,
-              "E_foot": 0.0,
-              "E_hand": 96.66666666666667,
-              "T_foot": 0.0,
-              "T_hand": 98.0,
-              "clean": 48.75
+              "E_auc": 51.44444444444444,
+              "E_foot": 13.333333333333334,
+              "E_hand": 93.33333333333333,
+              "T_foot": 22.0,
+              "T_hand": 92.0,
+              "clean": 55.625
             },
             "S0": {
               "E_auc": 47.77777777777778,
@@ -55277,48 +57171,48 @@
         "seed4-outer1": {
           "arms": {
             "C": {
-              "E_auc": 96.33333333333333,
-              "E_foot": 90.0,
-              "E_hand": 83.33333333333333,
-              "T_foot": 74.0,
-              "T_hand": 80.0,
-              "clean": 80.625
+              "E_auc": 90.33333333333333,
+              "E_foot": 60.0,
+              "E_hand": 93.33333333333333,
+              "T_foot": 66.0,
+              "T_hand": 94.0,
+              "clean": 78.75
             },
             "P": {
-              "E_auc": 93.77777777777777,
-              "E_foot": 86.66666666666667,
-              "E_hand": 86.66666666666667,
+              "E_auc": 92.22222222222223,
+              "E_foot": 76.66666666666667,
+              "E_hand": 90.0,
               "T_foot": 72.0,
-              "T_hand": 80.0,
-              "clean": 80.0
+              "T_hand": 86.0,
+              "clean": 80.625
             },
             "S0": {
-              "E_auc": 90.33333333333333,
+              "E_auc": 93.66666666666667,
               "E_foot": 70.0,
               "E_hand": 96.66666666666667,
-              "T_foot": 68.0,
-              "T_hand": 96.0,
-              "clean": 82.5
+              "T_foot": 70.0,
+              "T_hand": 92.0,
+              "clean": 81.875
             }
           }
         },
         "seed4-outer10": {
           "arms": {
             "C": {
-              "E_auc": 71.66666666666667,
-              "E_foot": 20.0,
-              "E_hand": 100.0,
-              "T_foot": 70.0,
-              "T_hand": 92.0,
-              "clean": 73.125
+              "E_auc": 82.77777777777777,
+              "E_foot": 56.666666666666664,
+              "E_hand": 96.66666666666667,
+              "T_foot": 84.0,
+              "T_hand": 84.0,
+              "clean": 81.25
             },
             "P": {
-              "E_auc": 69.88888888888889,
-              "E_foot": 13.333333333333334,
+              "E_auc": 81.0,
+              "E_foot": 46.666666666666664,
               "E_hand": 100.0,
-              "T_foot": 60.0,
-              "T_hand": 94.0,
-              "clean": 69.375
+              "T_foot": 84.0,
+              "T_hand": 84.0,
+              "clean": 80.0
             },
             "S0": {
               "E_auc": 81.44444444444444,
@@ -55333,20 +57227,20 @@
         "seed4-outer11": {
           "arms": {
             "C": {
-              "E_auc": 76.66666666666667,
-              "E_foot": 83.33333333333333,
-              "E_hand": 50.0,
-              "T_foot": 90.0,
-              "T_hand": 36.0,
-              "clean": 64.375
+              "E_auc": 74.33333333333333,
+              "E_foot": 70.0,
+              "E_hand": 43.333333333333336,
+              "T_foot": 86.0,
+              "T_hand": 42.0,
+              "clean": 61.25
             },
             "P": {
-              "E_auc": 74.88888888888889,
-              "E_foot": 90.0,
-              "E_hand": 46.666666666666664,
-              "T_foot": 88.0,
-              "T_hand": 22.0,
-              "clean": 60.0
+              "E_auc": 79.22222222222223,
+              "E_foot": 80.0,
+              "E_hand": 56.666666666666664,
+              "T_foot": 84.0,
+              "T_hand": 38.0,
+              "clean": 63.75
             },
             "S0": {
               "E_auc": 63.22222222222222,
@@ -55361,20 +57255,20 @@
         "seed4-outer12": {
           "arms": {
             "C": {
-              "E_auc": 63.888888888888886,
-              "E_foot": 86.66666666666667,
-              "E_hand": 23.333333333333332,
-              "T_foot": 66.0,
-              "T_hand": 48.0,
-              "clean": 56.25
+              "E_auc": 63.0,
+              "E_foot": 83.33333333333333,
+              "E_hand": 36.666666666666664,
+              "T_foot": 60.0,
+              "T_hand": 54.0,
+              "clean": 58.125
             },
             "P": {
-              "E_auc": 65.77777777777777,
-              "E_foot": 90.0,
-              "E_hand": 16.666666666666668,
-              "T_foot": 68.0,
-              "T_hand": 46.0,
-              "clean": 55.625
+              "E_auc": 63.111111111111114,
+              "E_foot": 86.66666666666667,
+              "E_hand": 26.666666666666668,
+              "T_foot": 70.0,
+              "T_hand": 48.0,
+              "clean": 58.125
             },
             "S0": {
               "E_auc": 63.77777777777778,
@@ -55389,20 +57283,20 @@
         "seed4-outer13": {
           "arms": {
             "C": {
-              "E_auc": 47.333333333333336,
-              "E_foot": 3.3333333333333335,
-              "E_hand": 93.33333333333333,
-              "T_foot": 6.0,
-              "T_hand": 82.0,
+              "E_auc": 54.333333333333336,
+              "E_foot": 10.0,
+              "E_hand": 90.0,
+              "T_foot": 16.0,
+              "T_hand": 70.0,
               "clean": 45.625
             },
             "P": {
-              "E_auc": 54.111111111111114,
-              "E_foot": 0.0,
-              "E_hand": 100.0,
-              "T_foot": 2.0,
-              "T_hand": 94.0,
-              "clean": 48.75
+              "E_auc": 46.333333333333336,
+              "E_foot": 20.0,
+              "E_hand": 76.66666666666667,
+              "T_foot": 32.0,
+              "T_hand": 64.0,
+              "clean": 48.125
             },
             "S0": {
               "E_auc": 51.55555555555556,
@@ -55417,20 +57311,20 @@
         "seed4-outer2": {
           "arms": {
             "C": {
-              "E_auc": 99.55555555555556,
-              "E_foot": 100.0,
-              "E_hand": 50.0,
-              "T_foot": 96.0,
-              "T_hand": 66.0,
-              "clean": 78.75
+              "E_auc": 98.33333333333333,
+              "E_foot": 96.66666666666667,
+              "E_hand": 70.0,
+              "T_foot": 90.0,
+              "T_hand": 74.0,
+              "clean": 82.5
             },
             "P": {
-              "E_auc": 97.11111111111111,
-              "E_foot": 96.66666666666667,
-              "E_hand": 63.333333333333336,
-              "T_foot": 92.0,
-              "T_hand": 70.0,
-              "clean": 80.625
+              "E_auc": 99.33333333333333,
+              "E_foot": 100.0,
+              "E_hand": 53.333333333333336,
+              "T_foot": 98.0,
+              "T_hand": 56.0,
+              "clean": 76.875
             },
             "S0": {
               "E_auc": 98.77777777777777,
@@ -55445,20 +57339,20 @@
         "seed4-outer3": {
           "arms": {
             "C": {
-              "E_auc": 96.66666666666667,
-              "E_foot": 83.33333333333333,
-              "E_hand": 100.0,
-              "T_foot": 84.0,
-              "T_hand": 84.0,
-              "clean": 86.875
+              "E_auc": 99.55555555555556,
+              "E_foot": 96.66666666666667,
+              "E_hand": 93.33333333333333,
+              "T_foot": 98.0,
+              "T_hand": 82.0,
+              "clean": 91.875
             },
             "P": {
-              "E_auc": 96.22222222222223,
-              "E_foot": 80.0,
-              "E_hand": 96.66666666666667,
-              "T_foot": 80.0,
-              "T_hand": 82.0,
-              "clean": 83.75
+              "E_auc": 97.0,
+              "E_foot": 100.0,
+              "E_hand": 50.0,
+              "T_foot": 100.0,
+              "T_hand": 58.0,
+              "clean": 77.5
             },
             "S0": {
               "E_auc": 99.88888888888889,
@@ -55473,19 +57367,19 @@
         "seed4-outer4": {
           "arms": {
             "C": {
-              "E_auc": 83.88888888888889,
+              "E_auc": 81.77777777777777,
               "E_foot": 86.66666666666667,
-              "E_hand": 53.333333333333336,
-              "T_foot": 96.0,
-              "T_hand": 26.0,
-              "clean": 64.375
+              "E_hand": 63.333333333333336,
+              "T_foot": 94.0,
+              "T_hand": 20.0,
+              "clean": 63.75
             },
             "P": {
-              "E_auc": 82.0,
-              "E_foot": 86.66666666666667,
-              "E_hand": 50.0,
-              "T_foot": 98.0,
-              "T_hand": 28.0,
+              "E_auc": 83.44444444444444,
+              "E_foot": 93.33333333333333,
+              "E_hand": 53.333333333333336,
+              "T_foot": 96.0,
+              "T_hand": 24.0,
               "clean": 65.0
             },
             "S0": {
@@ -55501,20 +57395,20 @@
         "seed4-outer5": {
           "arms": {
             "C": {
-              "E_auc": 93.22222222222223,
-              "E_foot": 73.33333333333333,
-              "E_hand": 90.0,
-              "T_foot": 80.0,
-              "T_hand": 64.0,
-              "clean": 75.625
+              "E_auc": 90.44444444444444,
+              "E_foot": 76.66666666666667,
+              "E_hand": 86.66666666666667,
+              "T_foot": 82.0,
+              "T_hand": 46.0,
+              "clean": 70.625
             },
             "P": {
-              "E_auc": 92.66666666666667,
-              "E_foot": 93.33333333333333,
-              "E_hand": 73.33333333333333,
-              "T_foot": 90.0,
-              "T_hand": 40.0,
-              "clean": 71.875
+              "E_auc": 91.88888888888889,
+              "E_foot": 80.0,
+              "E_hand": 83.33333333333333,
+              "T_foot": 84.0,
+              "T_hand": 46.0,
+              "clean": 71.25
             },
             "S0": {
               "E_auc": 93.66666666666667,
@@ -55529,20 +57423,20 @@
         "seed4-outer6": {
           "arms": {
             "C": {
-              "E_auc": 100.0,
+              "E_auc": 99.55555555555556,
               "E_foot": 100.0,
               "E_hand": 93.33333333333333,
-              "T_foot": 98.0,
+              "T_foot": 100.0,
               "T_hand": 70.0,
-              "clean": 88.75
+              "clean": 89.375
             },
             "P": {
-              "E_auc": 100.0,
+              "E_auc": 99.11111111111111,
               "E_foot": 100.0,
               "E_hand": 86.66666666666667,
               "T_foot": 100.0,
-              "T_hand": 74.0,
-              "clean": 89.375
+              "T_hand": 76.0,
+              "clean": 90.0
             },
             "S0": {
               "E_auc": 99.77777777777777,
@@ -55557,19 +57451,19 @@
         "seed4-outer7": {
           "arms": {
             "C": {
-              "E_auc": 81.55555555555556,
-              "E_foot": 20.0,
-              "E_hand": 96.66666666666667,
-              "T_foot": 98.0,
-              "T_hand": 8.0,
-              "clean": 55.0
+              "E_auc": 77.66666666666667,
+              "E_foot": 50.0,
+              "E_hand": 80.0,
+              "T_foot": 100.0,
+              "T_hand": 2.0,
+              "clean": 56.25
             },
             "P": {
-              "E_auc": 89.11111111111111,
-              "E_foot": 26.666666666666668,
-              "E_hand": 96.66666666666667,
+              "E_auc": 82.44444444444444,
+              "E_foot": 43.333333333333336,
+              "E_hand": 93.33333333333333,
               "T_foot": 100.0,
-              "T_hand": 8.0,
+              "T_hand": 0.0,
               "clean": 56.875
             },
             "S0": {
@@ -55585,20 +57479,20 @@
         "seed4-outer8": {
           "arms": {
             "C": {
-              "E_auc": 100.0,
-              "E_foot": 100.0,
-              "E_hand": 70.0,
-              "T_foot": 92.0,
-              "T_hand": 92.0,
-              "clean": 89.375
-            },
-            "P": {
-              "E_auc": 100.0,
+              "E_auc": 99.88888888888889,
               "E_foot": 100.0,
               "E_hand": 33.333333333333336,
               "T_foot": 94.0,
               "T_hand": 80.0,
               "clean": 79.375
+            },
+            "P": {
+              "E_auc": 99.88888888888889,
+              "E_foot": 100.0,
+              "E_hand": 33.333333333333336,
+              "T_foot": 94.0,
+              "T_hand": 82.0,
+              "clean": 80.0
             },
             "S0": {
               "E_auc": 100.0,
@@ -55613,20 +57507,20 @@
         "seed4-outer9": {
           "arms": {
             "C": {
-              "E_auc": 48.44444444444444,
-              "E_foot": 0.0,
-              "E_hand": 100.0,
-              "T_foot": 44.0,
-              "T_hand": 96.0,
-              "clean": 62.5
+              "E_auc": 57.55555555555556,
+              "E_foot": 40.0,
+              "E_hand": 56.666666666666664,
+              "T_foot": 80.0,
+              "T_hand": 80.0,
+              "clean": 68.125
             },
             "P": {
-              "E_auc": 49.77777777777778,
-              "E_foot": 6.666666666666667,
-              "E_hand": 96.66666666666667,
-              "T_foot": 56.0,
-              "T_hand": 94.0,
-              "clean": 66.25
+              "E_auc": 54.0,
+              "E_foot": 0.0,
+              "E_hand": 100.0,
+              "T_foot": 26.0,
+              "T_hand": 100.0,
+              "clean": 58.125
             },
             "S0": {
               "E_auc": 50.333333333333336,
@@ -55647,14 +57541,14 @@
         "P_S0_individual_harm": false
       },
       "intake_proof": {
-        "analysis_receipt_sha256": "103969e9afb289c5657b0e9877a378173ff42cb563b522e055be3a74fa54cdb2",
-        "artifact_manifest_sha256": "ebc5e2e2a2d1658ca4a1a0074c7779c382f4a239ee467d1cb05cc7e3d3d6c8f3",
-        "contract_sha256": "93b94c0a3eb0fa57164e3706c9e0a1ba889e7b901169b8806304cd327eed2597",
+        "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+        "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+        "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
         "full_payload_local": false,
         "intake_scope": "analysis_v1",
-        "run_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1",
-        "transaction_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-tx",
-        "transfer_bytes": 2617557,
+        "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+        "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+        "transfer_bytes": 3427604,
         "verified": true
       },
       "metadata_sha256": "85931e8cc69f2d4864372fd051c89e552dfbfe755cda69b3c7386a467b8b9d1d",
@@ -55663,17 +57557,17 @@
         3
       ],
       "people_harmed_at_least_5pp": [
-        3
+        2,
+        3,
+        6
       ],
-      "round_id": "mvcnet-cross-band-conditional-readout-002-development-v1",
-      "run_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1",
+      "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+      "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
       "split_indices_sha256": "f3048ebf5ab55093802acb2e007d53c13cdacfc55e1c21468460597c010a2353",
-      "transaction_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-tx"
+      "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx"
     },
-    "decision": "NO_SIGNAL",
-    "next_training_authorized": false,
     "reason": "FROZEN_GATES_NOT_PASSED",
-    "round_id": "mvcnet-cross-band-conditional-readout-002-development-v1",
+    "round_id": "mvcnet-raw-ce-radius-002-development-v1",
     "run_action": "STOP"
   },
   "last_remote_verified_analysis": {
@@ -55696,22 +57590,22 @@
     "verified_at": "2026-10-23T18:51:33.808954+00:00"
   },
   "last_round_evidence": {
-    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-cross-band-conditional-readout-002-development-v1_decision.yaml",
-    "evidence_id": "AI4S-MVCNET-mvcnet-cross-band-conditional-readout-002-development-v1",
+    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1_decision.yaml",
+    "evidence_id": "AI4S-MVCNET-mvcnet-raw-ce-radius-002-development-v1",
     "role": "exact_negative_boundary"
   },
   "last_run_reconciliation": "ai4s/programs/mvcnet/research/acm-r1/factorial/CONTROLLER_RECONCILIATION_20261116.json",
   "last_verified_intake": {
-    "analysis_receipt_sha256": "103969e9afb289c5657b0e9877a378173ff42cb563b522e055be3a74fa54cdb2",
-    "artifact_manifest_sha256": "ebc5e2e2a2d1658ca4a1a0074c7779c382f4a239ee467d1cb05cc7e3d3d6c8f3",
-    "contract_sha256": "93b94c0a3eb0fa57164e3706c9e0a1ba889e7b901169b8806304cd327eed2597",
+    "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+    "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+    "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
     "full_payload_local": false,
-    "intake_path": "results/logs/remote/2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1",
+    "intake_path": "results/logs/remote/2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
     "intake_scope": "analysis_v1",
-    "run_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1",
+    "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
     "run_status": "complete",
-    "transaction_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-tx",
-    "transfer_bytes": 2617557,
+    "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+    "transfer_bytes": 3427604,
     "verified": true,
     "verified_at": null
   },
@@ -56956,10 +58850,10 @@
     "continue_after_positive": false,
     "max_rounds": 1,
     "monitor": "blocking",
-    "night_budget_hours": 14.0,
+    "night_budget_hours": 37.0,
     "queue_time_policy": "exclude_resource_wait",
     "round_index": 0,
-    "started_at": "2026-12-08T17:06:36.688909+00:00"
+    "started_at": "2026-12-14T18:31:42.494768+00:00"
   },
   "schema_version": "mieeg-ai4s-state-v1",
   "source_recovery_history": [
@@ -57318,12 +59212,12 @@
     }
   ],
   "status": "WAITING_REMOTE",
-  "updated_at": "2026-12-09T12:18:59.218781+00:00",
+  "updated_at": "2026-12-14T18:34:59.700177+00:00",
   "v3_follow_up": {
-    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-cross-band-conditional-readout-002-development-v1_decision.yaml",
-    "evidence_id": "AI4S-MVCNET-mvcnet-cross-band-conditional-readout-002-development-v1",
+    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1_decision.yaml",
+    "evidence_id": "AI4S-MVCNET-mvcnet-raw-ce-radius-002-development-v1",
     "next_design": null,
-    "reason": "mvcnet_cross_band_conditional_readout_002_single_development_round"
+    "reason": "mvcnet_raw_ce_radius_002_single_development_round"
   },
   "vbr_r1_repair1_recovery": {
     "authorization_ref": "ai4s/programs/mvcnet/research/vbr-r1/execution/REPAIR1_AUTHORIZATION.json",
