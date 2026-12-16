@@ -6,7 +6,7 @@
     "不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。",
     "不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。"
   ],
-  "exported_at": "2026-12-16T14:14:27.093535+00:00",
+  "exported_at": "2026-12-16T14:51:01.310983+00:00",
   "files": [
     {
       "bytes": 12158,
@@ -138,12 +138,12 @@
       "source_sha256": "418034ac287d5381340c652a6c28ace542c9cb2cc6e52fd1eb6c78c89648805c"
     },
     {
-      "bytes": 20071,
+      "bytes": 20698,
       "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.7.md",
-      "public_git_blob_sha1": "61c11b8f38597c1ce97f82d32d02e1cf3d8d6c6b",
-      "public_sha256": "0b2ad213a38b63bafe8d5b097fd54babb0b00dff3c34f1190ccc6f4106fad431",
+      "public_git_blob_sha1": "7b808d37458123390273a7056ce2d95de941551a",
+      "public_sha256": "65091404823980abaf0f7159da6839e533f159b53396136f8d2859673e49e737",
       "redactions": {},
-      "source_sha256": "0b2ad213a38b63bafe8d5b097fd54babb0b00dff3c34f1190ccc6f4106fad431"
+      "source_sha256": "65091404823980abaf0f7159da6839e533f159b53396136f8d2859673e49e737"
     },
     {
       "bytes": 3565,
@@ -154,12 +154,12 @@
       "source_sha256": "9d261b1e03a3c97e19a3d843bbdbc06162f2e05a066f9f19c28fb8843f48bda6"
     },
     {
-      "bytes": 21787,
+      "bytes": 22460,
       "path": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
-      "public_git_blob_sha1": "563e7d001898b6e464bdd8c61e3efbfc58c8a016",
-      "public_sha256": "428004f33e3c64f9618121202812fb342a5b537f6f4fe457f173082d4079239e",
+      "public_git_blob_sha1": "ed355664778373143bebf77f6adb2e0713de14db",
+      "public_sha256": "1e9838c3d2739d54f901e0a542e5a438993bd4e3cdbbe0b89ff6774ee2ed305b",
       "redactions": {},
-      "source_sha256": "428004f33e3c64f9618121202812fb342a5b537f6f4fe457f173082d4079239e"
+      "source_sha256": "1e9838c3d2739d54f901e0a542e5a438993bd4e3cdbbe0b89ff6774ee2ed305b"
     },
     {
       "bytes": 401479,
@@ -376,14 +376,14 @@
       "source_sha256": "68e78aced5a8afad0a0d19d8c340c189a1543502522eedb8c08499a75d4c71a6"
     },
     {
-      "bytes": 9414,
+      "bytes": 10480,
       "path": "ai4s/prompts/EXTERNAL_REVIEW.md",
-      "public_git_blob_sha1": "30f7a99f93e5fd519d2274cc1a5a374a72734331",
-      "public_sha256": "c88494d191abbacdf8bca8437148a52248d288efb8a72e53d918c5e8586d938c",
+      "public_git_blob_sha1": "d225c5553ed1342233bd34c887c92fbd66c3ff18",
+      "public_sha256": "5d0e28d2c0ba2d8515d487fafffbc86e155fef5384eccb3ec4df8109e7b1c9d3",
       "redactions": {
         "windows_path": 1
       },
-      "source_sha256": "2dc314159d3540b31457619d811fab3efd9c20430468ae6058fea11e3107fd36"
+      "source_sha256": "a46a00f892359977e596ac30d5ae6da025d2e08179ac80b60d4bad89ea9a53ac"
     },
     {
       "bytes": 9481,
@@ -426,12 +426,12 @@
       "source_sha256": "f301e16876ecae9b10639cddb2deca225c229b0e324dca017055ca2fd49a73cf"
     },
     {
-      "bytes": 10703,
+      "bytes": 11334,
       "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
-      "public_git_blob_sha1": "f0c493f1e32cdc7cb2a505888efa7986525ea593",
-      "public_sha256": "32f72a3e878319006e6c2e64df56a930eac3daa9f11d6bace1769a854d2b051f",
+      "public_git_blob_sha1": "8394c29decd97c9879ba1994b8dafd35a40cf9e2",
+      "public_sha256": "3f93472b8ade4883c69e452af5e6a590c88d13440414928fab738e9a06f0566a",
       "redactions": {},
-      "source_sha256": "32f72a3e878319006e6c2e64df56a930eac3daa9f11d6bace1769a854d2b051f"
+      "source_sha256": "3f93472b8ade4883c69e452af5e6a590c88d13440414928fab738e9a06f0566a"
     },
     {
       "bytes": 23489,
@@ -474,12 +474,12 @@
       "source_sha256": "4a910843ca581337ac0fe74b50a29811de7bc304e8399d03e2f4f0842c7c0ddc"
     },
     {
-      "bytes": 44954,
+      "bytes": 47967,
       "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.5.md",
-      "public_git_blob_sha1": "70cfb7396716b2fddc903655cad29b2a875e91d2",
-      "public_sha256": "37a371d898aadcac2f77821c5ddd31ade9b139b675d8a47fb68e0798c65f8ba6",
+      "public_git_blob_sha1": "451979f3dd6b4b3e45214d8c07814f94b18c3c91",
+      "public_sha256": "709aa649fec1fa7a44b550cfdf522146945362af99b9eddd5618975d65d70c31",
       "redactions": {},
-      "source_sha256": "37a371d898aadcac2f77821c5ddd31ade9b139b675d8a47fb68e0798c65f8ba6"
+      "source_sha256": "709aa649fec1fa7a44b550cfdf522146945362af99b9eddd5618975d65d70c31"
     },
     {
       "bytes": 13130,
@@ -604,7 +604,7 @@
     "ai4s/prompts/LEVEL2_EXECUTION_v4.1.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md"
   ],
-  "snapshot_id": "a768368efd3a2f39d6fa97af0c5661f20498b7eaa855c7e45b43cc6f63d20169",
+  "snapshot_id": "1ada2702f3e564d8966435d5c45aa204f2eb40bd85be260c21e346de2159083e",
   "unpublished_references": [
     {
       "from": "AGENTS.md",
