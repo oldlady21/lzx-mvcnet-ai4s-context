@@ -6,7 +6,7 @@
     "不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。",
     "不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。"
   ],
-  "exported_at": "2026-12-15T09:52:09.169144+00:00",
+  "exported_at": "2026-12-16T14:14:27.093535+00:00",
   "files": [
     {
       "bytes": 12158,
@@ -154,35 +154,35 @@
       "source_sha256": "9d261b1e03a3c97e19a3d843bbdbc06162f2e05a066f9f19c28fb8843f48bda6"
     },
     {
-      "bytes": 21251,
+      "bytes": 21787,
       "path": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
-      "public_git_blob_sha1": "4224ef5466232c270455090d7c3b3494cc2d519c",
-      "public_sha256": "54a422fd19bec883cde7466337f6a971e09f933d4898eabedda79b53cb540c1c",
+      "public_git_blob_sha1": "563e7d001898b6e464bdd8c61e3efbfc58c8a016",
+      "public_sha256": "428004f33e3c64f9618121202812fb342a5b537f6f4fe457f173082d4079239e",
       "redactions": {},
-      "source_sha256": "54a422fd19bec883cde7466337f6a971e09f933d4898eabedda79b53cb540c1c"
+      "source_sha256": "428004f33e3c64f9618121202812fb342a5b537f6f4fe457f173082d4079239e"
     },
     {
-      "bytes": 398970,
+      "bytes": 401479,
       "path": "ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml",
-      "public_git_blob_sha1": "70e4c20c113526e80e5d1f89e0c999a6b0f0f143",
-      "public_sha256": "9543a37cc1eebd923b37ade197bf88599f5611e45471f8a753a7cbe0fd4f35ea",
+      "public_git_blob_sha1": "099c31df7ec9e79ddbfd66f87f2e376779813515",
+      "public_sha256": "f6b9cac89e7e123dcd7f3b78d543753ef25ced6bc65b1eb07eda75bb9c5e9b50",
       "redactions": {
         "machine_field": 26
       },
-      "source_sha256": "40a7fa2d2f01f29a7743374af7ead26991875baa642a305813169c1e6926773c"
+      "source_sha256": "e495a05c0ef0eb33ff2bf1ea6b4c9b37315ffa269ff1eb5712e9f8a74830d97b"
     },
     {
-      "bytes": 2187821,
+      "bytes": 2898534,
       "path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "public_git_blob_sha1": "b9e77fa771648ce5ccb9cce54fdea2ebfb7a5ef3",
-      "public_sha256": "41dbff66331b14f8e7d321b150b59c9b546157f43ca552e54956428d46fdc2fc",
+      "public_git_blob_sha1": "e7d847f5f48e6cee4abbd4c44a236a2367518c02",
+      "public_sha256": "e0278cb0163d91312675b811a50fd38bad7f9746f96490e8721f454288a88283",
       "redactions": {
         "host_alias": 18,
-        "machine_field": 130,
+        "machine_field": 132,
         "unix_home_path": 2,
         "workspace_prefix": 2
       },
-      "source_sha256": "7d2382a852b3d18fae5dffb5a4c2219133672a2d6c0ba8fb73e82cc211e4c69a"
+      "source_sha256": "864741de97a09b4ad9d9be15820ce53589714e351677a4d8e503dd91cc4d912d"
     },
     {
       "bytes": 4467,
@@ -571,17 +571,14 @@
   "observed_local_state": {
     "mvcnet": {
       "active_operation": null,
-      "active_run": {
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "round_id": "mvcnet-002-utility-raw-gradient-allocation-v1"
-      },
-      "paused": false,
+      "active_run": null,
+      "paused": true,
       "source_in_this_repository": true,
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
       "source_public_url": "https://github.com/oldlady21/lzx-mvcnet-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_sha256": "7d2382a852b3d18fae5dffb5a4c2219133672a2d6c0ba8fb73e82cc211e4c69a",
-      "source_updated_at": "2026-12-14T18:34:59.700177+00:00",
-      "status": "WAITING_REMOTE"
+      "source_sha256": "864741de97a09b4ad9d9be15820ce53589714e351677a4d8e503dd91cc4d912d",
+      "source_updated_at": "2026-12-16T14:03:58.569908+00:00",
+      "status": "COMPLETE_MAX_ROUNDS"
     }
   },
   "policy_version": "public-documents-v1",
@@ -607,7 +604,7 @@
     "ai4s/prompts/LEVEL2_EXECUTION_v4.1.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md"
   ],
-  "snapshot_id": "ff37f53bc484eba53efac6660df9bde5326a5460dddafa6272bc591b06bf1a0f",
+  "snapshot_id": "a768368efd3a2f39d6fa97af0c5661f20498b7eaa855c7e45b43cc6f63d20169",
   "unpublished_references": [
     {
       "from": "AGENTS.md",
@@ -2844,6 +2841,10 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING_before_20261208.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/allocation_transfer_20261216/CLOSEOUT.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",

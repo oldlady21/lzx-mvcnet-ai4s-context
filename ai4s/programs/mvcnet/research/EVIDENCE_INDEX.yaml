@@ -363,6 +363,22 @@
   ],
   "imports": [
     {
+      "adapter_probe": "ai4s/programs/mvcnet/research/allocation_transfer_20261216/adapter_probe.json",
+      "adapter_probe_sha256": "7e0820ea9c44e4974813e93647831ce7f414175189cb358bfb121f430269f551",
+      "claim_release": false,
+      "evidence_id": "MVCNET-S0-ALLOCATION-TRANSFER-20261216",
+      "governance_chain_id": "mvcnet-transaction-v4.7",
+      "new_mvcnet_fits": 0,
+      "report": "ai4s/programs/mvcnet/research/allocation_transfer_20261216/LOCAL_DECISION.md",
+      "report_sha256": "2751f03928d019769ce4c09817f0a985d1ee183c6d9a3b9de84f1129706cca1f",
+      "role": "frozen_method_cross_task_source_probe_001_zhou",
+      "source_evidence_ids": [
+        "AI4S-MVCNET-mvcnet-002-utility-raw-gradient-allocation-v1",
+        "AI4S-MVCNET-mvcnet-view-ce-balance-xdataset-development-v1"
+      ],
+      "status": "SOURCE_QUALIFIED"
+    },
+    {
       "adapter_probe": "ai4s/programs/mvcnet/research/stopnorm_transfer_20261215/ADAPTER_PROBE.json",
       "adapter_probe_sha256": "445dded1a440a2346b8a473eb96cb77c12c57dec16ea022d8185e5ece4496715",
       "claim_release": false,
@@ -6921,6 +6937,35 @@
       "round_contract": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1.yaml",
       "round_id": "mvcnet-raw-ce-radius-002-development-v1",
       "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-002-utility-raw-gradient-allocation-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-002-utility-raw-gradient-allocation-v1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "See frozen decision record.",
+      "prohibited_follow_up": "exact_candidate_rescue_or_recombination_under_the_frozen_contract",
+      "role": "exact_negative_boundary",
+      "round_contract": "ai4s/programs/mvcnet/research/mvcnet-002-utility-raw-gradient-allocation-v1.yaml",
+      "round_id": "mvcnet-002-utility-raw-gradient-allocation-v1",
+      "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "SCREEN_POSITIVE",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-allocation-transfer-001-zhou-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-allocation-transfer-001-zhou-v1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "See frozen decision record.",
+      "role": "ai4s_screen_support",
+      "round_contract": "ai4s/programs/mvcnet/research/mvcnet-allocation-transfer-001-zhou-v1.yaml",
+      "round_id": "mvcnet-allocation-transfer-001-zhou-v1",
+      "run_id": "2026-12-16_mvcnet_allocation_transfer_lab10-full-w1"
     }
   ],
   "schema_version": "mieeg-ai4s-evidence-index-v1",
