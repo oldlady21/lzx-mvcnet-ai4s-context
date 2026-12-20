@@ -7067,6 +7067,35 @@
       "round_contract": "ai4s/programs/mvcnet/research/mvcnet-002-utility-auxiliary-removal-v1-r2.yaml",
       "round_id": "mvcnet-002-utility-auxiliary-removal-v1-r2",
       "run_id": "2026-12-18_mvcnet_auxiliary_removal_002_r2_lab10-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "TIMING_REVIEW",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-view-supervision-001-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-view-supervision-001-v1",
+      "executor_id": "lab10",
+      "follow_up_status": "timing_unresolved_no_automatic_promotion_or_retry",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "001 accuracy and peak memory safeguards passed. Timing unresolved. Interpret both mechanism contrasts separately.",
+      "role": "diagnostic_observation",
+      "round_contract": "ai4s/programs/mvcnet/research/mvcnet-view-supervision-001-v1.yaml",
+      "round_id": "mvcnet-view-supervision-001-v1",
+      "run_id": "2026-12-19_mvcnet_view_supervision_001_lab10-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-raw-supervision-001-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-raw-supervision-001-v1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "See frozen decision record.",
+      "prohibited_follow_up": "exact_candidate_rescue_or_recombination_under_the_frozen_contract",
+      "role": "exact_negative_boundary",
+      "round_contract": "ai4s/programs/mvcnet/research/mvcnet-raw-supervision-001-v1.yaml",
+      "round_id": "mvcnet-raw-supervision-001-v1",
+      "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1"
     }
   ],
   "schema_version": "mieeg-ai4s-evidence-index-v1",

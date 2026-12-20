@@ -32,13 +32,22 @@ MVCNet 与 DSAINet 的新委托按[选题、验证与串行续接规则](../READ
 
 **正式文献库已启用按需检索。** 构思新方向、寻找机制近邻或选择关键对照时，主 Agent 自主判断外部证据能否改变当前取舍，可直接查询 [refs/papers 正式库](https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/refs/papers/_index/PUBLIC_SEARCH.md)。已有 Program 证据、精读卡或上轮已核实的定位足够时直接推进，无需逐轮检索或记录跳过理由。
 
+**新构思怎样使用文献**
+
+仅在活动 L2 已触发、尚未绑定旧设计的新构思或选题复核中使用下列方法。现有 campaign、研究、Run、operation、冻结续接和结果验收沿原记录进行，已选候选无需重做。沿用 L2 的直接推进、复用和停止例外。以下检索不增加外审、实验或审批门。详见[构思示例与适用条件](../references/LITERATURE_IDEATION.md)。
+
+1. **先提问题。** 保留真实输入、训练和部署限制，写清要区分的解释，第一轮暂去基模名、指定算子和上轮推荐答案。选题复核时指出一个一直被保留的前提，例如“两路必须交互”。决定保留还是放开它需要什么观察？既有正信号要保护，不能为了换路线而放弃有价值的验证。
+2. **按解释检索。** 先用 `explore --problem`，按缺口考虑直接近邻、其他路线、跨领域类比、反例和强简单对照。用具体术语表达每个视角，不能把同一个问题复制五次。仅命中宽泛词、结果集中或零命中时，换成可观测量、输入与算子再查；仍无依据就保留缺口。收到协议或消融问题时使用下表的专用入口。已有定位足够时不重查。
+3. **回到宿主。** 以 `inspect-mechanism` 和原文核查实际干预、比较、数据角色与限制。把论文事实、迁移设想和本地证据分开。将能改变取舍的事实及反例、可检验预测、关键对照与旧案边界交给构思阶段。论文名、被引量、算子数与召回条数不作候选排序依据。多篇论文若依赖同一信息路径、给出相同预测且由同一对照判别，就合并该解释。候选仍相似时，比较保留前提的最强简单方案和放开前提后能产生不同预测的方案，必要时收束。
+4. **只留决定。** 文献改变选择时在原 brief 留一两句，保留关键查询、论文 ID、版本/页表、改变了什么判断及哪项比较会使其撤回。复用旧依据可直接回链。引用基模、沿用本地代码和重新借鉴机制分别说明，不能按论文出现次数惩罚基模或强参照。多路命中、卡片和同一论文各版本共用一个来源。检索失败沿原总账和 PDF 继续，不能把未覆盖写成无先例。
+
 各 Program 在构思、核对协议或设计对照时，按当前待决问题选用相应入口，可单独使用其中一项。
 
 | 需要作出的判断 | 优先使用的入口 | 核对重点 |
 |---|---|---|
 | 原论文结果能否与本轮协议比较？ | 用 `query-facts` 按数据集、划分和目标被试数据用途筛选协议事实。 | 沿字段的原文定位核对训练、选模和测试分别用了哪些人、会话或试次，再决定比较范围。 |
 | 已发表的消融能否排除当前的简单解释？ | 用 `search-text` 查已解析论文的实验章节。已知论文时用 `--paper` 限定，定位消融表时加 `--tables-only`。 | 对照表头、脚注与方法段，查清移除了什么、两臂保留哪些输入、参数或训练机会。 |
-| 新机制与哪种已有方法最接近，哪项对照能区分它们？ | 用 `search` 以干预位置、算子或预测查询正式总账。需要核实具体结构时，用 `search-text` 定位方法段；需要追踪来源时再查 `citations`。 | 比较实际信息路径与可观察预测，区分论文已验证的效果和向本 Program 迁移的假设。 |
+| 新机制与哪种已有方法最接近，哪项对照能区分它们？ | 开放问题用 `explore`，已知定位用 `search`；用 `inspect-mechanism` 查看适用条件、消融和不同证据。按需用 `search-text` 定位方法段或用 `citations` 追踪来源。 | 比较实际信息路径与可观察预测，区分论文已验证的效果和向本 Program 迁移的假设。 |
 
 只有核实的文献事实确实改变了设计、对照或其适用范围时，才在现有 brief 留一句依据。例如：“[论文 ID、版本或路径，页码或表号] 的两臂同时改变了输入和融合位置，因此本轮固定输入，只比较融合位置。”已有证据足够时直接推进。
 
@@ -46,6 +55,8 @@ MVCNet 与 DSAINet 的新委托按[选题、验证与串行续接规则](../READ
 
 ```powershell
 $researchPython = '[REDACTED_MACHINE]'
+& $researchPython -B -X utf8 ai4s/references/paper_library.py explore --problem '粗时间定位和细时间读数是否应分开处理' --near '多尺度 注意力' --alternative '小波 状态空间' --simple '多尺度 池化' --brief --limit 8
+& $researchPython -B -X utf8 ai4s/references/paper_library.py inspect-mechanism wavessm
 & $researchPython -X utf8 ai4s/references/paper_library.py search '梯度 多损失' --limit 3
 & $researchPython -X utf8 ai4s/references/lab_literature_lookup.py 'global local decoupling'
 & $researchPython -X utf8 ai4s/references/lab_literature_lookup.py 'ablation gated memory' --paper '06-ai-methods/01-architecture-theory/03_2026_CVPR_局部卷积与全局记忆解耦.pdf'

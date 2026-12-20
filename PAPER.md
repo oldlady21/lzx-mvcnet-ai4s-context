@@ -9,7 +9,7 @@
 | 研究线 | 当前定位 |
 | --- | --- |
 | DSAINet | 论文首选主线。研究如何组织脑电信号中的空间与时间尺度信息，使判别线索在目标解码条件下可用。以规范 DSAINet 为参照，允许重新设计编码与整体信息流。 |
-| MVCNet | 保留为第一优先级。研究多视图训练形成的类别线索何时能被实际 raw 推理路径利用。VCN-P1 在限定范围内提供支架，完整方法效用与 S0 上的增量分别判断。[VCN-P1 已验证范围](ai4s/archive/programs/mvcnet/research/VCN_P1_ANCHOR.md) |
+| MVCNet | 保留为第一优先级。按建设性方法论文组织，借鉴 MVCNet 的多视图思路，研究在未见被试的单试次解码中如何共享类别判别能力、处理各视图差异。明确沿用的结构与新增设计。VCN-P1 在限定范围内提供支架，完整方法效用与 S0 上的增量分别判断。[VCN-P1 已验证范围](ai4s/archive/programs/mvcnet/research/VCN_P1_ANCHOR.md) · [设计依据与反证](ai4s/_work/mvcnet_auxiliary_followup_20261219/REPORT.md#从应用条件推导方法) |
 | DBConformer、SST-DPN、OTA | 并行探索各自的结构问题。有实质性改进时按对应证据评估论文价值。其余结果在能改变 DSAINet 的假设、对照或设计取舍时作为输入。DBConformer 仍提供统一设置下的历史匹配基线。 |
 
 DSAINet 与 MVCNet 的长期方向由各自的活动 L3 维护。当轮干预、比较、数据角色和去留按研究简报与冻结记录判断。顶层定位反映当前研究投入，最终论文采用哪个方法由结果决定。 [Prompt Index](ai4s/PROMPT_INDEX.yaml)

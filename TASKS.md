@@ -9,7 +9,7 @@
 | 研究线 | 当前要跟进的工作 |
 | --- | --- |
 | DSAINet | 由研究会话按活动链重新选题，依候选拟议贡献决定参照、应用条件和首轮协议。运行与已验收判断见 [DSAINet State](ai4s/programs/dsainet/research/STATE.yaml)。 |
-| MVCNet | raw/flip 四库开发复核已收尾。001 保留原开发正信号，004、002、Zhou 均未过等权增量门，登记 NO_SIGNAL。 [MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
+| MVCNet | 从单次 raw 解码需要出发选择完整方法。先判断哪些视图处理与训练信号值得保留。[MVCNet 方法设计](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断)。既有配比结果另计。raw/flip 四库开发复核已收尾。001 保留原开发正信号，004、002、Zhou 均未过等权增量门，登记 NO_SIGNAL。 [MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
 | 其他 Program | 按各自授权并行探索。给已有结果登记去留，取出能帮助 DSAINet 区分解释或选择对照的证据。 [Program 入口](README.md#ai4s-program-与研究入口) |
 
 SMANet Sinc 比较的本地验收已完成，原外审按历史绑定保留待结。 [外审记录](experiments/records/smanet/2026-09-22_sinc_gain_comparison/EXPERIMENT_AUDIT.json)
