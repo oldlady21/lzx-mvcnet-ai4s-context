@@ -6,7 +6,7 @@
     "不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。",
     "不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。"
   ],
-  "exported_at": "2026-12-20T09:30:39.763100+00:00",
+  "exported_at": "2026-12-21T12:36:49.970221+00:00",
   "files": [
     {
       "bytes": 12158,
@@ -154,35 +154,35 @@
       "source_sha256": "9c248a09c9db4fc8fb9b1fe210a66f94bff67e6c5102aacf3f6174b04e459e84"
     },
     {
-      "bytes": 29055,
+      "bytes": 30417,
       "path": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
-      "public_git_blob_sha1": "cb4f86f6fc9147244f28bebb5b46a23254a684a4",
-      "public_sha256": "6e204620ac84ffb0c416ce4572573e6930832d675dcfeb1a15d57297ebe6b568",
+      "public_git_blob_sha1": "62dd5cfc60b29c0fec49a844455f8c93dda8f653",
+      "public_sha256": "76b30a4c247392b857b4320d7f9a8d069418c5d20dd2af44c031baf692cef829",
       "redactions": {},
-      "source_sha256": "6e204620ac84ffb0c416ce4572573e6930832d675dcfeb1a15d57297ebe6b568"
+      "source_sha256": "76b30a4c247392b857b4320d7f9a8d069418c5d20dd2af44c031baf692cef829"
     },
     {
-      "bytes": 409165,
+      "bytes": 410852,
       "path": "ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml",
-      "public_git_blob_sha1": "400d8856b22ce99c9bf613baad202d50edfa9123",
-      "public_sha256": "5728806cea4aaa29e1ca2c127f0217f8a43e03cc1e851e5d6c03f5d14debea53",
+      "public_git_blob_sha1": "946bcee9adad7de8f0b47b6483ee9e3ce91d4be8",
+      "public_sha256": "ffb915c21209a8798691d865f45e888090da3f63680d09a4754b7e0fa0181836",
       "redactions": {
         "machine_field": 26
       },
-      "source_sha256": "5c974ab23a910f0a27de95c6bb2756110c96a62ff13c9edec343f74aed6b681c"
+      "source_sha256": "ff5c550a0efd12022acce09464d9c4a3911d89499ef5cecccfdcc16516dc9932"
     },
     {
-      "bytes": 6076341,
+      "bytes": 10101572,
       "path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "public_git_blob_sha1": "75a70d5c8927f0996c61bfa7d38108f03c951d75",
-      "public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
+      "public_git_blob_sha1": "ebf7e729db84600a2ee638f0b983be5685039c17",
+      "public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
       "redactions": {
         "host_alias": 18,
-        "machine_field": 148,
+        "machine_field": 152,
         "unix_home_path": 2,
         "workspace_prefix": 2
       },
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
       "bytes": 4467,
@@ -573,14 +573,14 @@
       "active_operation": null,
       "active_run": {
         "dispatch_status": "REMOTE_ACCEPTED",
-        "round_id": "mvcnet-decision-supervision-001-v1"
+        "round_id": "mvcnet-factorial-supervision-001-v1"
       },
       "paused": false,
       "source_in_this_repository": true,
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
       "source_public_url": "https://github.com/oldlady21/lzx-mvcnet-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff",
-      "source_updated_at": "2026-12-20T07:19:47.843400+00:00",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b",
+      "source_updated_at": "2026-12-21T10:39:24.870534+00:00",
       "status": "WAITING_REMOTE"
     }
   },
@@ -607,7 +607,7 @@
     "ai4s/prompts/LEVEL2_EXECUTION_v4.1.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md"
   ],
-  "snapshot_id": "79bf016219eeea5568473805951975160143f610b9d27ef9aa3d8949a5c35058",
+  "snapshot_id": "c66dd33494cd327710447fa15268371c445fdca681bc67ca12088f2ff0a6eeb7",
   "unpublished_references": [
     {
       "from": "AGENTS.md",
@@ -2831,6 +2831,10 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_qw_review_20261221/REPORT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/_work/mvcnet_reliability_20261213/REPORT.md"
     },
     {
@@ -2903,6 +2907,10 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/decision_supervision_001_20261220/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/development_v43_20261204/P8_SOURCE_CLOSEOUT.md"
     },
     {
@@ -2920,6 +2928,10 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/joint_band_csp_002_20261205/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mixture_supervision_001_20261220/CLOSEOUT.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
