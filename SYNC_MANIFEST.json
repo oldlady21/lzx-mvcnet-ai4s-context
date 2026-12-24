@@ -6,7 +6,7 @@
     "不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。",
     "不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。"
   ],
-  "exported_at": "2026-12-22T09:36:01.953027+00:00",
+  "exported_at": "2026-12-24T09:01:51.390590+00:00",
   "files": [
     {
       "bytes": 12158,
@@ -154,35 +154,35 @@
       "source_sha256": "9c248a09c9db4fc8fb9b1fe210a66f94bff67e6c5102aacf3f6174b04e459e84"
     },
     {
-      "bytes": 35389,
+      "bytes": 50513,
       "path": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
-      "public_git_blob_sha1": "d10deacd35548fe91ec9940da0756cd45e702f99",
-      "public_sha256": "05a7768a66666217306c8721b9a61670e319df8445197967aa7b408f640b8e5f",
+      "public_git_blob_sha1": "c04440200a3238210bad95f3635d2d6ea47fad4a",
+      "public_sha256": "48ed292ed2f018ea5f97fb3c61cee3fcf681d669ffba7483306e9a340e2e79f9",
       "redactions": {},
-      "source_sha256": "05a7768a66666217306c8721b9a61670e319df8445197967aa7b408f640b8e5f"
+      "source_sha256": "48ed292ed2f018ea5f97fb3c61cee3fcf681d669ffba7483306e9a340e2e79f9"
     },
     {
-      "bytes": 413345,
+      "bytes": 420389,
       "path": "ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml",
-      "public_git_blob_sha1": "1aad349b91521ca8e99cbd794a90d80484fe48e8",
-      "public_sha256": "75b80bfc2c7c6612197f2cb394373018e3123517b49585bcbdf14c0fa4dbc188",
+      "public_git_blob_sha1": "fa710472afd6a80e182852743875e3d59fe9f8f7",
+      "public_sha256": "47b107de406b4421003a7449aacf1ae1c9113e56f3342986059840162dcfb884",
       "redactions": {
         "machine_field": 26
       },
-      "source_sha256": "58637860406fbdbef3fcd97ac43f69c666add81faa2180f02e63a50d96525de2"
+      "source_sha256": "9677e5c82dde29202079cbfe0b764880f8b129ff5d12f107e7b796d0e1a3ed73"
     },
     {
-      "bytes": 15999915,
+      "bytes": 25145467,
       "path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "public_git_blob_sha1": "1331c5b13c62f6424459cb1b3c8d99d7b1c3b428",
-      "public_sha256": "7c315624b8cf0f601da66494188d66d33a5c1417602eb73a787431970652b0e1",
+      "public_git_blob_sha1": "9550fab3b2c5e364265f6c594af521d6c693974a",
+      "public_sha256": "0b62078b44d7202763372e77895f8b59caccc0c4bb68a730cfc566c4a3932105",
       "redactions": {
         "host_alias": 18,
-        "machine_field": 158,
+        "machine_field": 174,
         "unix_home_path": 2,
         "workspace_prefix": 2
       },
-      "source_sha256": "4154e2e3e34263d33c5c7be29716c7a56c18ff058a8edbf0e0869e6340447945"
+      "source_sha256": "cd4f5a6627edb4a7ef5e092ca9a68c22c3533fea00269b2cef9a9d722d370cfc"
     },
     {
       "bytes": 4467,
@@ -528,12 +528,12 @@
       "source_sha256": "9b3c19e66aee3bf48aa9e927bb18e5c1fdbae3ad1b74ad233f0544fdec35f5d5"
     },
     {
-      "bytes": 40398,
+      "bytes": 42772,
       "path": "refs/paper-cards/mvcnet/MVCNet-note.md",
-      "public_git_blob_sha1": "60dba0e272de675aa73c8db8951002d55d6843b2",
-      "public_sha256": "0d41dc5aac637cd38cdaed3e5488ff1bbb332ed04aa546d21ac016cfb674c769",
+      "public_git_blob_sha1": "f957c7f44c83eef92aec56bfbcac2d167fb106bd",
+      "public_sha256": "ad2debe3c243629962e6d48c4e2b0a899aa01f09c0b17c42c7f68725c7634180",
       "redactions": {},
-      "source_sha256": "0d41dc5aac637cd38cdaed3e5488ff1bbb332ed04aa546d21ac016cfb674c769"
+      "source_sha256": "ad2debe3c243629962e6d48c4e2b0a899aa01f09c0b17c42c7f68725c7634180"
     },
     {
       "bytes": 41583,
@@ -572,16 +572,16 @@
     "mvcnet": {
       "active_operation": null,
       "active_run": {
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "round_id": "mvcnet-group-anchor-001-v1"
+        "dispatch_status": "PENDING_UPLOAD",
+        "round_id": "mvcnet-cue-004-v1"
       },
       "paused": false,
       "source_in_this_repository": true,
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
       "source_public_url": "https://github.com/oldlady21/lzx-mvcnet-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_sha256": "4154e2e3e34263d33c5c7be29716c7a56c18ff058a8edbf0e0869e6340447945",
-      "source_updated_at": "2026-12-22T09:31:47.317902+00:00",
-      "status": "WAITING_REMOTE"
+      "source_sha256": "cd4f5a6627edb4a7ef5e092ca9a68c22c3533fea00269b2cef9a9d722d370cfc",
+      "source_updated_at": "2026-12-24T08:58:22.009194+00:00",
+      "status": "DISPATCH_PENDING"
     }
   },
   "policy_version": "public-documents-v1",
@@ -607,7 +607,7 @@
     "ai4s/prompts/LEVEL2_EXECUTION_v4.1.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md"
   ],
-  "snapshot_id": "5e63b25a94a59bab6d6338941640cc43ad8119f18206b452908cd3751b894eea",
+  "snapshot_id": "ab33477bf5b832df156c33e63ceb56f8c1f7d874ad35abeef0470138f138e1fc",
   "unpublished_references": [
     {
       "from": "AGENTS.md",
@@ -2823,6 +2823,38 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_001_as_choice_20261222/REPORT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_001_synthesis_20261222/REPORT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_001_synthesis_20261222/REPORT.pdf"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_001_time_support_20261223/004_NOTE.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_001_time_support_20261223/DECISION.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_001_time_support_20261223/PAIR_REPORT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_001_time_support_20261223/REPORT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_001_time_support_20261223/SHIFT_PROOF.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/_work/mvcnet_auc_decision_20261220/REPORT.md"
     },
     {
@@ -2836,6 +2868,18 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/_work/mvcnet_factorial_review_20261221/PAIRED.html"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_polarity_boundary_20261224/INSPECT.html"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_polarity_boundary_20261224/NEXT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_polarity_boundary_20261224/REPORT.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
@@ -2860,6 +2904,30 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/_work/mvcnet_signed_review_20261222/REPORT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_time_coordinate_20261223/INSPECT.html"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_time_coordinate_20261223/REPORT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_time_coordinate_20261223/TIME_CHECK.json"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_time_iso_interpretation_20261223/BY_SUBJECT.json"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_time_iso_interpretation_20261223/INSPECT.html"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_time_iso_interpretation_20261223/REPORT.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
@@ -2915,6 +2983,14 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/coarse_recheck_001_20261222/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/coarse_recheck_001_20261222/RESEARCH_BRIEF.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/common_clock_warp_002_20261207/REVIEW_DISPOSITION.md"
     },
     {
@@ -2943,6 +3019,10 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/group_anchor_001_20261222/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/group_anchor_001_20261222/DEPLOYMENT.md"
     },
     {
@@ -2967,11 +3047,39 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-polar-views-v1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-polarity-004-v1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1_decision.yaml"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-sa4-v1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-time-iso-v1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-within-person-stage-class-direction-002-development-v1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-zhou-clock-v1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-zhou-factor-v1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mvcnet-zhou-temporal-v1_decision.yaml"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
@@ -2988,6 +3096,26 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/persistent_error_audit_002_20261207/REVIEW_DISPOSITION.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/polar_views_20261223/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/polar_views_20261223/INSPECT.html"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/polar_views_20261223/INTEGRITY.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/polarity_004_20261224/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/polarity_004_20261224/TABLES.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
@@ -3008,6 +3136,18 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/remote_interval_002_20261217/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/sa4_20261222/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/sa4_20261222/INSPECT.html"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/sa4_20261222/history/SCORE_QUESTION.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
@@ -3047,6 +3187,14 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/time_iso_20261223/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/time_iso_20261223/SUBJECT_DELTAS.csv"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/view_supervision_001_20261219/CLOSEOUT.md"
     },
     {
@@ -3060,6 +3208,26 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/within_person_stage_class_direction_002_20261207/worker.py"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/zhou_clock_20261223/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/zhou_factor_20261224/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/zhou_temporal_20261224/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/zhou_temporal_20261224/SUPPLEMENT.json"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/zhou_temporal_20261224/TABLES.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
@@ -3263,7 +3431,27 @@
     },
     {
       "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
-      "not_in_snapshot": "refs/paper-cards/README.md"
+      "not_in_snapshot": "refs/paper-cards/astra-20261223/DBCONFORMER_CROSS_ANALYSIS.md"
+    },
+    {
+      "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
+      "not_in_snapshot": "refs/paper-cards/astra-20261223/README.md"
+    },
+    {
+      "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
+      "not_in_snapshot": "refs/paper-cards/astra-20261223/index.html"
+    },
+    {
+      "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
+      "not_in_snapshot": "refs/paper-cards/astra-20261223/mvcnet/MVCNet-paper-card.md"
+    },
+    {
+      "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
+      "not_in_snapshot": "refs/paper-cards/astra-20261223/mvcnet/MVCNet-paper-xray.md"
+    },
+    {
+      "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
+      "not_in_snapshot": "refs/paper-cards/astra-20261223/mvcnet/_work/READING.md"
     },
     {
       "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
@@ -3284,6 +3472,10 @@
     {
       "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
       "not_in_snapshot": "refs/paper-cards/mvcnet/audit-report.json"
+    },
+    {
+      "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
+      "not_in_snapshot": "refs/paper-cards/mvcnet/history/20261223-2352-before-layout/MVCNet-note.md"
     },
     {
       "from": "refs/paper-cards/mvcnet/MVCNet-note.md",
