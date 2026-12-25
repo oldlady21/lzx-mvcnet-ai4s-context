@@ -7306,6 +7306,36 @@
       "round_contract": "ai4s/programs/mvcnet/research/mvcnet-polarity-004-v1.yaml",
       "round_id": "mvcnet-polarity-004-v1",
       "run_id": "2026-12-24_mvcnet_polarity_004_lab10-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-cue-004-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-cue-004-v1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "See frozen decision record.",
+      "prohibited_follow_up": "exact_candidate_rescue_or_recombination_under_the_frozen_contract",
+      "role": "exact_negative_boundary",
+      "round_contract": "ai4s/programs/mvcnet/research/mvcnet-cue-004-v1.yaml",
+      "round_id": "mvcnet-cue-004-v1",
+      "run_id": "2026-12-24_mvcnet_cue_004_lab10-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-ev-pair-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-ev-pair-v1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "See frozen decision record.",
+      "prohibited_follow_up": "exact_candidate_rescue_or_recombination_under_the_frozen_contract",
+      "role": "exact_negative_boundary",
+      "round_contract": "ai4s/programs/mvcnet/research/mvcnet-ev-pair-v1.yaml",
+      "round_id": "mvcnet-ev-pair-v1",
+      "run_id": "2026-12-24_mvcnet_ev_pair_lab10-full-w1"
     }
   ],
   "schema_version": "mieeg-ai4s-evidence-index-v1",
