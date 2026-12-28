@@ -24,7 +24,7 @@ Foundry 独立生成候选，由用户选择后交接给相应 Program。用户�
    字段、返回结构、遥测补写或来源子清单发生变化时，按 runtime“字段接口与产物闭环”验证实际生产者到消费者，运行原统一入口的 `--suite interfaces`；通用接口通过不替代 Program 专属分析／复用分支覆盖。近期案例与修复见 [_work/retro_field_contract_20261028/REPORT.md](_work/retro_field_contract_20261028/REPORT.md)。
 5. 用 `python scripts/ai4s/program_controller.py --program <program> next-action` 查动作。摘要、日志和解释均不授予执行权限；按原授权及冻结规则推进。
 
-选下一题时，从[分阶段比较](prompts/LEVEL2_EXECUTION_v4.5.md#从问题选择最小比较)与[选题复核](prompts/LEVEL2_EXECUTION_v4.5.md#串行探索中的选题复核)判断潜在贡献和上一轮反例的适用范围。涉及新队列或人员扩展时，先核对[共享人员保护边界](references/CONFIRMATION_COHORTS.md)。按对应活动链做[回收后预测检查](prompts/LEVEL2_EXECUTION_v4.5.md#回收后的预测一致性)，再把改变判断的认识合并回原主题。[MVCNet 研究总览](programs/mvcnet/research/CURRENT_UNDERSTANDING.md) · [DSAINet 研究总览](programs/dsainet/research/CURRENT_UNDERSTANDING.md)。其他活动或冻结链仍按各自版本执行。
+先确认本次使用的 L2。MVCNet 和 DSAINet 的新工作按 [V5 选题与多库前置筛查](prompts/LEVEL2_EXECUTION_v5.0.md#多库前置筛查)及[收尾](prompts/LEVEL2_EXECUTION_v5.0.md#6-把结果转成认识与下一项行动)。绑定 v4.5 的工作从[分阶段比较](prompts/LEVEL2_EXECUTION_v4.5.md#从问题选择最小比较)与[选题复核](prompts/LEVEL2_EXECUTION_v4.5.md#串行探索中的选题复核)判断潜在贡献和上一轮反例的适用范围。涉及新队列或人员扩展时，先核对[共享人员保护边界](references/CONFIRMATION_COHORTS.md)。按对应活动链做回收后的预测检查（[v5.0](prompts/LEVEL2_EXECUTION_v5.0.md#回收后的预测一致性) 和 [v4.5](prompts/LEVEL2_EXECUTION_v4.5.md#回收后的预测一致性)），再把改变判断的认识合并回原主题。[MVCNet 研究总览](programs/mvcnet/research/CURRENT_UNDERSTANDING.md) · [DSAINet 研究总览](programs/dsainet/research/CURRENT_UNDERSTANDING.md)。其他活动或冻结链仍按各自版本执行。
 
 ### v4 追加核验与阶段汇报
 
@@ -49,8 +49,8 @@ MVCNet 和 DSAINet 均已接入 Transaction v2。接入不启动实验；当前�
 本节适用于 MVCNet 与 DSAINet 的新委托。分别读取 [Prompt Index](PROMPT_INDEX.yaml) 登记的活动 L3，确定各自的研究主线。按当次任务确定可做的阶段、数据、预算与交回点。仅设计、仅核查、暂停或只上传均按用户指定范围执行。已有委托和冻结工作沿用原约定。
 
 - **选下一项。** 在原 brief 说明潜在贡献、实际作用范围、最强简单替代与各结果会改变的决定。只问整体效用，默认宿主与候选两臂。归因影响本轮去留，同期加入决定性控制。复核与独立确认按问题分别安排。各阶段核对真实判定入口，不因首轮减臂降低效用、风险或完整性要求。
-- **MVCNet 新研究。** 寻找第二主创新时比较 S0＋M 与 S0。根据目标类对、反馈、事件窗和部署信息选开发协议。可信信号固定后，在适用的原优势条件复核，再测 raw/flip 配比的边际作用与交互。[002 新入口](programs/mvcnet/development_utility/README.md)按问题区分同期两臂与三臂，验证 CE 旁路仅用于核查。研究删支须核对能同时判定效用代价和实测成本的入口。参见 [MVCNet L3](programs/mvcnet/PROJECT_PROMPT_v4.7.md)。
-- **DSAINet 新研究。** 由目标主张选择九折未见被试或固定会话 CO。完整架构可在相同数据权限、明确调参机会和预算下适配训练配方。冻结前优先核验 B0 资产用途。两条新入口在收尾时自动[检查配对与参照覆盖](development_review.py)，只在已验收材料上比较。参见 [DSAINet L3](programs/dsainet/PROJECT_PROMPT_v4.7.md)、[源侧配方开发](programs/dsainet/development_recipe/README.md)、[九折效用比较](programs/dsainet/development_utility_v2/README.md)、[CO 开发协议](programs/dsainet/development_co/PROTOCOL.md)和 [B0 核验](programs/dsainet/baseline_reuse/README.md)。
+- **MVCNet 新研究。** [L3 V5](programs/mvcnet/PROJECT_PROMPT_v5.0.md)从紧凑解码器保留、学习和使用哪些判别信息选题。按论文问题选择强参照，检验 VCN-P1 上的新增量时才固定 S0。通用主创新首次正式训练覆盖适用且获准的核心开发条件，局部问题按需限定。先查[研究判断](programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断)、[执行入口的适用范围](programs/mvcnet/PROJECT_PROMPT_v5.0.md#4-实现判读和续接)和[V5 多库开发入口](programs/mvcnet/development_multidataset_v5/README.md)。
+- **DSAINet 新研究。** [L3 V5](programs/dsainet/PROJECT_PROMPT_v5.0.md)从判别信息的学习、保留和利用选题。通用主创新首次正式训练默认[同时检验 001 和 PhysioNet MI](programs/dsainet/development_multidataset_v5/README.md)，先看分库效用与损害，再决定扩大、定向培育或收束。局部机制、简化参照和同人应用按待决问题限定范围。单库原入口保留[源侧配方开发](programs/dsainet/development_recipe/README.md)、[九折效用比较](programs/dsainet/development_utility_v2/README.md)、[CO 开发协议](programs/dsainet/development_co/PROTOCOL.md)和 [B0 核验](programs/dsainet/baseline_reuse/README.md)。
 - **选验证方式。** 冻结保真直接检验候选的预测时，才用它决定科学去留，例如检验低成本替换能否保住某条判别信息。效应依赖共同学习时，零训练只核查必要前提，如输入线索可观测、干预生效、对照匹配。数据合格、有可证伪预测和必要对照后，按 Program 当前绑定的 L2 第 2 节设计最小比较，训练规模随问题确定。零步接线、梯度或恒等回退通过只说明技术可行。
 - **串行续接。** 在获准自主寻找候选时，一次推进一项。候选失败就登记其关闭范围；只要仍有可区分的新预测，实际开始下一项，续接限于已获准的阶段。例如仅授权构思时只推进设计。若只是换算子却仍在检验同一个预测，先结合历史反例换一个解释。允许的证据和资源已无法区分剩余解释时，说明试过什么、缺什么以及重新推进的条件；连续失败次数本身不决定整项委托的去留。
 - **模型分工。** GPT-6.2 Sol High 负责日常构思（提出备选、整理历史反例）、执行已定核查、判读结果并给出去留建议。进入具体 idea 设计、选定关键对照或决定候选去留时，由 GPT-6.2 Astra High 担任主 Agent，依据证据作决定。定案后的日常工作交回 Sol High，出现下一个研究决策时再由 Astra High 主持。
@@ -61,7 +61,7 @@ MVCNet 和 DSAINet 均已接入 Transaction v2。接入不启动实验；当前�
 
 当前活动链以 Prompt Index 为准。正式候选的选择审计、benchmark 和 Claim 判断按 `prompts/EVALUATION_EVIDENCE.md` 执行，普通探索不建立正式评估台账。外审何时触发、如何联合审查及复用，见 [`prompts/EXTERNAL_REVIEW.md`](prompts/EXTERNAL_REVIEW.md)。普通探索不例行外审，高风险设计或实现按需复核；正式 Claim 采用一次覆盖完整的联合审查，并保留两份职责报告和真实 trace。冻结合同已有的审查要求继续有效。
 
-DSAINet 和 MVCNet 的新工作共用 [L1 v4.3](prompts/LEVEL1_RESEARCH_v4.3.md) 与 [L2 v4.5](prompts/LEVEL2_EXECUTION_v4.5.md)，各自使用 L3 v4.6。[本次核验](_work/workflow_first_batch_20261213/VERIFICATION.md)。DBConformer、OTA 和 SST-DPN 继续按其原活动链工作。已有 campaign 与冻结工作按登记的旧绑定续接。[当前活动索引](PROMPT_INDEX.yaml) · [配方开发实施核验](_work/architecture_maturation_20261210/VERIFICATION.md) · [架构与协议入口核验](_work/workflow_strategy_20261209/VERIFICATION.md) · [上次核验](_work/shared_v41_20261204/REPORT.md)
+MVCNet 与 DSAINet 的新工作共用 [L1 V5](prompts/LEVEL1_RESEARCH_v5.0.md) 和 [L2 V5](prompts/LEVEL2_EXECUTION_v5.0.md)，各自使用 [MVCNet L3 V5](programs/mvcnet/PROJECT_PROMPT_v5.0.md) 和 [DSAINet L3 V5](programs/dsainet/PROJECT_PROMPT_v5.0.md)。[MVCNet 核验](_work/mvcnet_v5_20261226/VERIFICATION.md) · [DSAINet 核验](_work/workflow_v5_20261226/VERIFICATION.md)。MVCNet 已绑定 v4.7 的对象继续使用 [L1 v4.3](prompts/LEVEL1_RESEARCH_v4.3.md)、[L2 v4.5](prompts/LEVEL2_EXECUTION_v4.5.md) 和 [L3 v4.7](programs/mvcnet/PROJECT_PROMPT_v4.7.md)。[前期核验](_work/workflow_first_batch_20261213/VERIFICATION.md)。DBConformer、OTA 和 SST-DPN 继续按其原活动链工作。已有 campaign 与冻结工作按登记的旧绑定续接。[当前活动索引](PROMPT_INDEX.yaml) · [配方开发实施核验](_work/architecture_maturation_20261210/VERIFICATION.md) · [架构与协议入口核验](_work/workflow_strategy_20261209/VERIFICATION.md) · [上次核验](_work/shared_v41_20261204/REPORT.md)
 
 2026-11-17：DSAINet、MVCNet 与 DBConformer 的新工作默认链先后激活 v4.0。各 Program 的当前版本查 [Prompt Index](PROMPT_INDEX.yaml)，既有 campaign、冻结 Run 和执行授权按精确绑定读取。见 [v4.0 离线验收](_work/prompt_v4_design_20261116/REPORT.md)与 [v3.4 激活验收](_work/prompt_v34_implementation_20261111/ACTIVATION.md)。
 

@@ -9,7 +9,7 @@
 | 研究线 | 当前要跟进的工作 |
 | --- | --- |
 | DSAINet | 由研究会话按活动链重新选题，依候选拟议贡献决定参照、应用条件和首轮协议。运行与已验收判断见 [DSAINet State](ai4s/programs/dsainet/research/STATE.yaml)。 |
-| MVCNet | 从单次 raw 解码需要出发选择完整方法。先判断哪些视图处理与训练信号值得保留。[MVCNet 方法设计](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断)。既有配比结果另计。raw/flip 四库开发复核已收尾。001 保留原开发正信号，004、002、Zhou 均未过等权增量门，登记 NO_SIGNAL。 [MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
+| MVCNet | [五臂](ai4s/programs/mvcnet/research/cue_time_001_20261226/CLOSEOUT.md)保留 S，[六臂专项](ai4s/programs/mvcnet/research/v5_20261226/r8/CLOSEOUT.md)未通过替代要求。V5 至 R140 已收束，Half、Free 和带均值监督的普通细分留作强对照。保留同人跨会话简化训练的备选问题，未启动。[研究认识](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [结论与证据](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md)。旧 raw/flip 以原判为准。[MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
 | 其他 Program | 按各自授权并行探索。给已有结果登记去留，取出能帮助 DSAINet 区分解释或选择对照的证据。 [Program 入口](README.md#ai4s-program-与研究入口) |
 
 SMANet Sinc 比较的本地验收已完成，原外审按历史绑定保留待结。 [外审记录](experiments/records/smanet/2026-09-22_sinc_gain_comparison/EXPERIMENT_AUDIT.json)
@@ -17,7 +17,7 @@ SMANet Sinc 比较的本地验收已完成，原外审按历史绑定保留待�
 ## Next
 
 - [ ] 沿 DSAINet 的科学方向核验已授权的对照，按结果确定下一项最能区分解释的结构验证。
-- [ ] 沿 MVCNet 的科学方向核验已授权的候选比较，判断新改动相对适用宿主的增量与适用范围。
+- [x] MVCNet 已核验 001 提示后四秒窗与专用判据，完成六臂五种子同期重训及后续三轮原窗多库筛查。[六臂判读](ai4s/programs/mvcnet/research/v5_20261226/r8/CLOSEOUT.md) · [后续处置](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md)
 - [ ] 从并行探索中整理可改变 DSAINet 设计取舍的结果，注明来源、适用条件和可借鉴的对照。
 
 研究过程中持续调优 AI4S 工作流，具体取舍随实际遇到的证据、设计和执行问题登记。主表窗口、SST-DPN 登记与预测可恢复性按后续入表需要核对。 [证据地图](PAPER.md#5-当前研究与证据地图) · [写作准备度](PAPER.md#7-写作准备度)

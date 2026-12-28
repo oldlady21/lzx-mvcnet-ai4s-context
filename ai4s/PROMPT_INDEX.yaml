@@ -906,10 +906,10 @@
     },
     "dsainet": {
       "active_chain": {
-        "activated_at": "2026-12-13T11:40:44.504316+00:00",
-        "activation_authority": "User authorized second-batch workflow changes for new work only.",
-        "based_on_chain_id": "dsainet-transaction-v4.6",
-        "chain_id": "dsainet-transaction-v4.7",
+        "activated_at": "2026-12-25T18:07:28.267221+00:00",
+        "activation_authority": "User requested V5 for DSAINet new work only. No Run authority or legacy migration.",
+        "based_on_chain_id": "dsainet-transaction-v4.7",
+        "chain_id": "dsainet-transaction-v5.0",
         "compatibility": "PASS",
         "continuation_policy_version": "evidence_to_design_v1",
         "evaluation_evidence_version": "1",
@@ -927,6 +927,12 @@
             "status": "PASS"
           },
           "gpu_capacity_acceptance": "NOT_RUN",
+          "multidataset_v5": {
+            "evidence": "ai4s/_work/workflow_v5_20261226/PREVIEW.json",
+            "remote_preflight": "NOT_RUN",
+            "scope": "offline_bundle_intake_controller_only",
+            "status": "PASS"
+          },
           "prompt_index_guard": {
             "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
             "status": "PASS"
@@ -939,19 +945,19 @@
           "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
         },
         "level_1": {
-          "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
+          "path": "ai4s/prompts/LEVEL1_RESEARCH_v5.0.md",
           "prompt_id": "MIEEG_AI4S_RESEARCH",
-          "version": "4.3"
+          "version": "5.0"
         },
         "level_2": {
-          "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.5.md",
+          "path": "ai4s/prompts/LEVEL2_EXECUTION_v5.0.md",
           "prompt_id": "MIEEG_AI4S_EXECUTION",
-          "version": "4.5"
+          "version": "5.0"
         },
         "level_3": {
-          "path": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.7.md",
+          "path": "ai4s/programs/dsainet/PROJECT_PROMPT_v5.0.md",
           "prompt_id": "DSAINET_MI_EEG_PROJECT",
-          "version": "4.7"
+          "version": "5.0"
         },
         "required_contract_schema": "mieeg-ai4s-round-contract-v2",
         "required_paths": [
@@ -985,7 +991,18 @@
           "ai4s/programs/dsainet/development_utility_v2/schedule_screen.py",
           "ai4s/programs/dsainet/development_utility_v2/README.md",
           "ai4s/programs/dsainet/development_utility_v2/contract_support.py",
-          "ai4s/programs/dsainet/development_utility_v2/analyze_screen.py"
+          "ai4s/programs/dsainet/development_utility_v2/analyze_screen.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/README.md",
+          "ai4s/programs/dsainet/development_multidataset_v5/cohorts.json",
+          "ai4s/programs/dsainet/development_multidataset_v5/prepare_screen.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/contract_support.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/protocol.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/models.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/train_screen.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/schedule_screen.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/receipts.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/analyze_screen.py",
+          "ai4s/programs/dsainet/development_multidataset_v5/decision.py"
         ],
         "runtime_controller": {
           "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
@@ -3557,9 +3574,2076 @@
           },
           "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
           "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-access-four-r1-20261223",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-access-pn-r1-20261223",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-angular-read-r1-20261223",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-branch-relation-r1-20261219",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-class-pair-exchange-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-context-transfer-r1-20261222",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-cross-filter-prediction-r1-20261218",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-cross-half-spatial-r1-20261216",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-crossed-view-pairing-r1-20261214",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-delayed-contrast-r1-20261223",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-dispersion-conditioned-tokens-r1-20261213",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-dual-checkpoint-fairness-r1-20261224",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-edge-envelope-split-r1-20261218",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-electrode-support-r1-20261222",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-filter-covariance-contrast-r1-20261216",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-filter-time-coupling-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-gain-split-stem-r1-20261216",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-harmonic-key-attention-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-joint-waveform-read-r1-20261222",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-lag-geometry-r1-20261218",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-lag-physionet-r1-20261219",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-lag-relation-cultivation-r1-20261218",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-lag-relation-split-r1-20261216",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-level-tangent-network-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-mirror-pair-encoding-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-nested-rate-attention-r1-20261214",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-nested-rate-replication-r1-20261215",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-opponent-pool-r1-20261222",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-orthogonal-wave-steering-r1-20261218",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-phase-tracks-r1-20261223",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-query-set-attention-r1-20261220",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-reciprocal-channel-mix-r1-20261220",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-remote-context-memory-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-sensor-power-wave-r1-20261216",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-set-time-assignment-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-shell-path-contrast-r1-20261214",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-source-banks-r1-20261223",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-spatial-001-r1-20261222",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-spatial-axis-delay-r1-20261215",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-spatial-composition-anchor-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-spatial-diagonal-r1-20261221",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-spatial-response-split-r1-20261220",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-time-lag-bridge-r1-20261218",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-time-mode-allocation-r1-20261216",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-trial-distribution-split-r1-20261217",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "dsainet-wave-axis-tokenizer-r1-20261220",
+          "chain_id": "dsainet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            }
+          },
+          "research_governance_sha256": "6368316863990465d5d7925c604702a339d0fbfda269bbd8f08ebf46d7a9f5fa",
+          "scope": "campaign"
         }
       ],
       "retired_chains": [
+        {
+          "activated_at": "2026-12-13T11:40:44.504316+00:00",
+          "activation_authority": "User authorized second-batch workflow changes for new work only.",
+          "based_on_chain_id": "dsainet-transaction-v4.6",
+          "chain_id": "dsainet-transaction-v4.7",
+          "compatibility": "PASS",
+          "continuation_policy_version": "evidence_to_design_v1",
+          "evaluation_evidence_version": "1",
+          "implementation_readiness": {
+            "authorization_transition_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "dsainet_l3_v42_binding": {
+              "evidence": "ai4s/programs/dsainet/research/l3_v42_activation_20261201/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "frozen_contract_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "gpu_capacity_acceptance": "NOT_RUN",
+            "prompt_index_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "seed_cap_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "v40_regression": "PASS",
+            "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
+          },
+          "level_1": {
+            "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
+            "prompt_id": "MIEEG_AI4S_RESEARCH",
+            "version": "4.3"
+          },
+          "level_2": {
+            "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.5.md",
+            "prompt_id": "MIEEG_AI4S_EXECUTION",
+            "version": "4.5"
+          },
+          "level_3": {
+            "path": "ai4s/programs/dsainet/PROJECT_PROMPT_v4.7.md",
+            "prompt_id": "DSAINET_MI_EEG_PROJECT",
+            "version": "4.7"
+          },
+          "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+          "required_paths": [
+            "ai4s/programs/dsainet/PROGRAM.yaml",
+            "ai4s/programs/dsainet/research/STATE.yaml",
+            "ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml",
+            "docs/notes/DSAINET_BASELINE_EVIDENCE_MAP_2026-08-26.md",
+            "docs/notes/SAFSS_CYCLE_HANDOFF_2026-08-26.md",
+            "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+            "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md",
+            "ai4s/programs/dsainet/development_co/prepare.py",
+            "ai4s/programs/dsainet/development_co/analyze.py",
+            "ai4s/programs/dsainet/development_utility/prepare_screen.py",
+            "ai4s/programs/dsainet/development_utility/analyze_screen.py",
+            "ai4s/programs/dsainet/replay_development.py",
+            "ai4s/programs/dsainet/baseline_reuse/verify.py",
+            "ai4s/programs/dsainet/development_recipe/README.md",
+            "ai4s/programs/dsainet/development_recipe/prepare.py",
+            "ai4s/programs/dsainet/development_recipe/schedule_screen.py",
+            "ai4s/programs/dsainet/development_recipe/train_screen.py",
+            "ai4s/programs/dsainet/development_recipe/analyze.py",
+            "ai4s/programs/dsainet/development_recipe/contract_support.py",
+            "ai4s/programs/dsainet/development_utility/source_recipe_binding.py",
+            "ai4s/references/CONFIRMATION_COHORTS.md",
+            "ai4s/prediction_integrity.py",
+            "ai4s/development_review.py",
+            "ai4s/programs/dsainet/development_utility_v2/prepare_screen.py",
+            "ai4s/programs/dsainet/development_utility_v2/run_worker.py",
+            "ai4s/programs/dsainet/development_utility_v2/train_screen.py",
+            "ai4s/programs/dsainet/development_utility_v2/diagnostics.py",
+            "ai4s/programs/dsainet/development_utility_v2/schedule_screen.py",
+            "ai4s/programs/dsainet/development_utility_v2/README.md",
+            "ai4s/programs/dsainet/development_utility_v2/contract_support.py",
+            "ai4s/programs/dsainet/development_utility_v2/analyze_screen.py"
+          ],
+          "retired_at": "2026-12-25T18:07:28.267221+00:00",
+          "runtime_controller": {
+            "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
+            "version": "3.0"
+          },
+          "status": "RETIRED"
+        },
         {
           "activated_at": "2026-12-13T09:53:34.431062+00:00",
           "activation_authority": "User authorized first-batch workflow changes for new work only.",
@@ -4456,10 +6540,10 @@
     },
     "mvcnet": {
       "active_chain": {
-        "activated_at": "2026-12-13T11:40:44.504316+00:00",
-        "activation_authority": "User authorized second-batch workflow changes for new work only.",
-        "based_on_chain_id": "mvcnet-transaction-v4.6",
-        "chain_id": "mvcnet-transaction-v4.7",
+        "activated_at": "2026-12-25T19:43:12.945719+00:00",
+        "activation_authority": "User requested MVCNet L3 V5 for new work. No execution authority or migration of existing work.",
+        "based_on_chain_id": "mvcnet-transaction-v4.7",
+        "chain_id": "mvcnet-transaction-v5.0",
         "compatibility": "PASS",
         "continuation_policy_version": "evidence_to_design_v1",
         "evaluation_evidence_version": "1",
@@ -4485,6 +6569,23 @@
             "evidence": "ai4s/programs/mvcnet/research/l3_v43_activation_20261204/ACTIVATION.json",
             "status": "PASS"
           },
+          "mvcnet_l3_v5_binding": {
+            "evidence": "ai4s/_work/mvcnet_v5_20261226/PREVIEW.json",
+            "multidataset_v5": "SEE_MVCNET_MULTIDATASET_V5",
+            "mvcnet_002_development": "LEGACY_V4_7_ONLY",
+            "remote_preflight": "NOT_RUN",
+            "scope": "offline_governance_and_closed_evidence_replay_only",
+            "status": "PASS"
+          },
+          "mvcnet_multidataset_v5": {
+            "entry": "ai4s/programs/mvcnet/development_multidataset_v5/README.md",
+            "evidence": "ai4s/_work/mvcnet_multidataset_v5_20261226/VERIFICATION.md",
+            "remote_preflight": "NOT_RUN",
+            "scope": "offline_fresh_loso_accuracy_controlled_and_parameter_simplification",
+            "status": "PASS",
+            "test": "ai4s/tests/check_mvcnet_multidataset_v5.py",
+            "training_authorized": false
+          },
           "prompt_index_guard": {
             "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
             "status": "PASS"
@@ -4497,19 +6598,19 @@
           "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
         },
         "level_1": {
-          "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
+          "path": "ai4s/prompts/LEVEL1_RESEARCH_v5.0.md",
           "prompt_id": "MIEEG_AI4S_RESEARCH",
-          "version": "4.3"
+          "version": "5.0"
         },
         "level_2": {
-          "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.5.md",
+          "path": "ai4s/prompts/LEVEL2_EXECUTION_v5.0.md",
           "prompt_id": "MIEEG_AI4S_EXECUTION",
-          "version": "4.5"
+          "version": "5.0"
         },
         "level_3": {
-          "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.7.md",
+          "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v5.0.md",
           "prompt_id": "MVCNET_MI_EEG_PROJECT",
-          "version": "4.7"
+          "version": "5.0"
         },
         "required_contract_schema": "mieeg-ai4s-round-contract-v2",
         "required_paths": [
@@ -4529,7 +6630,20 @@
           "ai4s/programs/mvcnet/development_utility/capture_commands.py",
           "ai4s/programs/mvcnet/development_utility/README.md",
           "ai4s/programs/mvcnet/development_utility/contract_support.py",
-          "ai4s/programs/mvcnet/development_utility/analyze_screen.py"
+          "ai4s/programs/mvcnet/development_utility/analyze_screen.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/acceptance.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/analyze_screen.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/capture_commands.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/contract_support.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/decision.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/hosts.json",
+          "ai4s/programs/mvcnet/development_multidataset_v5/lab10.json",
+          "ai4s/programs/mvcnet/development_multidataset_v5/native.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/node.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/prepare.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/README.md",
+          "ai4s/programs/mvcnet/development_multidataset_v5/training_trace.py",
+          "ai4s/programs/mvcnet/development_multidataset_v5/worker.py"
         ],
         "runtime_controller": {
           "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
@@ -7430,9 +9544,2146 @@
           "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
           "run_round_id": "mvcnet-raw-ce-radius-002-development-v1",
           "scope": "work"
+        },
+        {
+          "campaign_id": "mvcnet-allocation-rms-20261217",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-allocation-transfer-20261216",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-auxiliary-removal-20261218",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-coarse-recheck-20261222",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-cue-004-20261224",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-cue-time-20261226",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-decision-supervision-20261220",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-ev-pair-20261224",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-factorial-supervision-20261221",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-group-anchor-20261222",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-mixture-supervision-20261220",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-odd-support-20261225",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-polar-views-20261223",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-polarity-004-20261224",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-raw-gradient-allocation-20261215",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-raw-supervision-20261220",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-reflection-factor-20261221",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-remote-interval-20261217",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-sa4-20261222",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-signed-detail-20261222",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-time-iso-20261223",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-view-supervision-20261219",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-window-overlap-20261218",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-zhou-clock-20261223",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-zhou-factor-20261224",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-zhou-temporal-20261224",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "scope": "campaign"
+        },
+        {
+          "campaign_id": "mvcnet-cue-time-20261226",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "contract_sha256": "f25d52b5eab68092e0d2f27b0fb664f1899d829700e95b669329a84e61a5d677",
+          "queue_time_policy": "exclude_resource_wait",
+          "research_governance": {
+            "allowed_transitions": [
+              "REFINE_ONCE",
+              "DIAGNOSE_ONCE",
+              "CONFIRM_TO_CAP",
+              "MATURE_AND_FREEZE",
+              "RETIRE",
+              "DISCOVER_NEXT",
+              "SCREEN_NEW",
+              "EVALUATE_FROZEN"
+            ],
+            "authorization_transition_required_for_continuation": true,
+            "paired_seed_cap": 5,
+            "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+            "required_transition_fields": [
+              "decision",
+              "run_action",
+              "source_decision_record",
+              "source_evidence_ids",
+              "evidence_basis",
+              "remaining_uncertainty",
+              "expected_information",
+              "stop_rule",
+              "next_stage"
+            ],
+            "run_action_by_transition": {
+              "CONFIRM_TO_CAP": "RUN_ALLOWED",
+              "DIAGNOSE_ONCE": "RUN_ALLOWED",
+              "DISCOVER_NEXT": "DESIGN_ONLY",
+              "EVALUATE_FROZEN": "RUN_ALLOWED",
+              "MATURE_AND_FREEZE": "NO_RUN",
+              "REFINE_ONCE": "RUN_ALLOWED",
+              "RETIRE": "NO_RUN",
+              "SCREEN_NEW": "RUN_ALLOWED"
+            },
+            "saturated_seed_identities": [
+              {
+                "hypothesis_family_id": "vcn-p1-fresh-seed-stability",
+                "interpretation_boundary": "仅登记稳定性证据已超过默认上限；不新增论文主张，也不追溯改写历史结果。",
+                "module_family_id": "VCN-P1",
+                "paired_seeds": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ],
+                "source_rounds": [
+                  "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
+                  "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
+                  "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
+                  "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
+                  "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
+                  "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
+                  "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
+                ],
+                "status": "SATURATED"
+              }
+            ]
+          },
+          "research_governance_sha256": "7540dd1de8e15c928649e4d786d32a3c6f0918374bfd18189d5f232a789a6408",
+          "run_round_id": "mvcnet-cue-time-v1",
+          "scope": "work"
         }
       ],
       "retired_chains": [
+        {
+          "activated_at": "2026-12-13T11:40:44.504316+00:00",
+          "activation_authority": "User authorized second-batch workflow changes for new work only.",
+          "based_on_chain_id": "mvcnet-transaction-v4.6",
+          "chain_id": "mvcnet-transaction-v4.7",
+          "compatibility": "PASS",
+          "continuation_policy_version": "evidence_to_design_v1",
+          "evaluation_evidence_version": "1",
+          "implementation_readiness": {
+            "authorization_transition_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "frozen_contract_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "gpu_capacity_acceptance": "NOT_RUN",
+            "mvcnet_l3_v41_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/task_evidence_selection_20261119/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "mvcnet_l3_v42_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/l3_v42_activation_20261130/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "mvcnet_l3_v43_binding": {
+              "evidence": "ai4s/programs/mvcnet/research/l3_v43_activation_20261204/ACTIVATION.json",
+              "status": "PASS"
+            },
+            "prompt_index_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "seed_cap_guard": {
+              "evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md",
+              "status": "PASS"
+            },
+            "v40_regression": "PASS",
+            "v40_regression_evidence": "ai4s/_work/prompt_v4_design_20261116/REPORT.md"
+          },
+          "level_1": {
+            "path": "ai4s/prompts/LEVEL1_RESEARCH_v4.3.md",
+            "prompt_id": "MIEEG_AI4S_RESEARCH",
+            "version": "4.3"
+          },
+          "level_2": {
+            "path": "ai4s/prompts/LEVEL2_EXECUTION_v4.5.md",
+            "prompt_id": "MIEEG_AI4S_EXECUTION",
+            "version": "4.5"
+          },
+          "level_3": {
+            "path": "ai4s/programs/mvcnet/PROJECT_PROMPT_v4.7.md",
+            "prompt_id": "MVCNET_MI_EEG_PROJECT",
+            "version": "4.7"
+          },
+          "required_contract_schema": "mieeg-ai4s-round-contract-v2",
+          "required_paths": [
+            "ai4s/programs/mvcnet/PROGRAM.yaml",
+            "ai4s/programs/mvcnet/research/STATE.yaml",
+            "ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml",
+            "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+            "ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md",
+            "ai4s/references/CONFIRMATION_COHORTS.md",
+            "ai4s/prediction_integrity.py",
+            "ai4s/development_review.py",
+            "ai4s/programs/mvcnet/development_utility/prepare.py",
+            "ai4s/programs/mvcnet/development_utility/node.py",
+            "ai4s/programs/mvcnet/development_utility/acceptance.py",
+            "ai4s/programs/mvcnet/development_utility/worker.py",
+            "ai4s/programs/mvcnet/development_utility/training_trace.py",
+            "ai4s/programs/mvcnet/development_utility/capture_commands.py",
+            "ai4s/programs/mvcnet/development_utility/README.md",
+            "ai4s/programs/mvcnet/development_utility/contract_support.py",
+            "ai4s/programs/mvcnet/development_utility/analyze_screen.py"
+          ],
+          "retired_at": "2026-12-25T19:43:12.945719+00:00",
+          "runtime_controller": {
+            "path": "ai4s/prompts/TRANSACTION_RUNTIME.md",
+            "version": "3.0"
+          },
+          "status": "RETIRED"
+        },
         {
           "activated_at": "2026-12-13T09:53:34.431062+00:00",
           "activation_authority": "User authorized first-batch workflow changes for new work only.",
@@ -9687,5 +13938,5 @@
     }
   },
   "schema_version": "mieeg-ai4s-prompt-index-v1",
-  "updated_at": "2026-12-13T11:40:44.504316+00:00"
+  "updated_at": "2026-12-25T19:43:12.945719+00:00"
 }
