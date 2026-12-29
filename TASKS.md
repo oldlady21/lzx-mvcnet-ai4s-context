@@ -9,7 +9,7 @@
 | 研究线 | 当前要跟进的工作 |
 | --- | --- |
 | DSAINet | 由研究会话按活动链重新选题，依候选拟议贡献决定参照、应用条件和首轮协议。运行与已验收判断见 [DSAINet State](ai4s/programs/dsainet/research/STATE.yaml)。 |
-| MVCNet | [五臂](ai4s/programs/mvcnet/research/cue_time_001_20261226/CLOSEOUT.md)保留 S，[六臂专项](ai4s/programs/mvcnet/research/v5_20261226/r8/CLOSEOUT.md)未通过替代要求。V5 至 R140 已收束，Half、Free 和带均值监督的普通细分留作强对照。保留同人跨会话简化训练的备选问题，未启动。[研究认识](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [结论与证据](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md)。旧 raw/flip 以原判为准。[MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
+| MVCNet | [同人跨会话两轮](ai4s/programs/mvcnet/research/co_simplify_20261228/FINDINGS.md)已结案。结合 R142 的收益、受损分布和同协议强对照缺口，判断差异化监督是否值得优先巩固，与跨被试方向分开取舍。原实例已停，未启动后续训练。[研究认识](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [跨被试至 R140](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md) · [五臂](ai4s/programs/mvcnet/research/cue_time_001_20261226/CLOSEOUT.md) · [六臂专项](ai4s/programs/mvcnet/research/v5_20261226/r8/CLOSEOUT.md)。旧 raw/flip 以原判为准。[MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
 | 其他 Program | 按各自授权并行探索。给已有结果登记去留，取出能帮助 DSAINet 区分解释或选择对照的证据。 [Program 入口](README.md#ai4s-program-与研究入口) |
 
 SMANet Sinc 比较的本地验收已完成，原外审按历史绑定保留待结。 [外审记录](experiments/records/smanet/2026-09-22_sinc_gain_comparison/EXPERIMENT_AUDIT.json)
