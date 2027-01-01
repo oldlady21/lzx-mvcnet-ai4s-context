@@ -6,14 +6,112 @@
 
 | 要作的决定 | 按什么判断 |
 | --- | --- |
-| 研究投入与成稿 | DSAINet 与 MVCNet 从 MI-EEG 判别表征问题选题，比较宿主改进与独立结构，并按应用场景选择主要开发协议。整体方法效用与组件归因分别判断。[当前论文定位](PAPER.md#1-当前论文定位) · [本次工作流定稿](ai4s/_work/workflow_strategy_20261209/PLAN.md) · [MVCNet 方法设计](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) |
-| 采用哪条评估协议 | BNCI2014001/004 沿用中央 UEP，BNCI2014002 使用独立冻结协议，PhysioNet-MI 与 Zhou2016 各按补充归档引用。 [数据与比较协议](PAPER.md#3-数据与比较协议) |
+| 研究投入与成稿 | DSAINet 与 MVCNet 从 MI-EEG 判别表征问题选题，比较宿主改进与独立结构，并按应用场景选择主要开发协议。整体方法效用与组件归因分别判断。[当前论文定位](PAPER.md#1-当前论文定位) · [本次工作流定稿](ai4s/_work/workflow_strategy_20261209/PLAN.md) · [MVCNet 方法设计](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [Lean + Factor 的取舍与独立性限制](ai4s/programs/mvcnet/research/lean_factor_20261231/PAPER_CASE.md) · [同人重训的一致性与持续错误](ai4s/programs/mvcnet/research/lean_factor_20261231/reappraisal/CO_PROFILE.md) |
+| 采用哪条评估协议 | [DSAINet 的 001 跨人研究](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/RESULT_ANALYSIS.md)按提示后四秒、八来源、全九折开发与对标。其他任务不随之改动。中央 UEP 历史配对、BNCI2014002 独立协议、PhysioNet-MI 和 Zhou2016 补充归档各按原条件引用。 [数据与比较协议](PAPER.md#3-数据与比较协议) |
 | 如何进入或续接研究 | AI4S 承担主要科研工作，工作流随研究实践持续调优。新任务读取活动链，DSAINet 与 MVCNet 的具体方向在各自 L3 维护。已有工作按原绑定续接。 [活动链](ai4s/PROMPT_INDEX.yaml) · [版本记录](ai4s/README.md#正式评估与版本激活) |
 | 如何判定结果与主张 | 用 State 查运行，用 Evidence Index 定位验收和分析，用适用的 Claim Ledger 查逐项结论。正式候选按活动链准备评估和审查。 [评估规则](ai4s/prompts/EVALUATION_EVIDENCE.md) |
 | 在哪里执行 | 根据耗时和持续资源占用选址。新长时 AI4S 实验默认使用 Lab10，本机用于短时低负载核对，既有 Run 按原冻结执行器收尾。 [执行地点](experiments/ENVIRONMENT.md#当前环境分工) |
 | 何时外审 | 普通探索按需复核，正式联合审查按覆盖范围复用。新外审走 agy/Gemini，历史冻结绑定和未完成状态随原记录保留。 [协作规则](AGENTS.md) · [触发与复用](ai4s/prompts/EXTERNAL_REVIEW.md) |
 | 如何找回历史载荷 | 从实验身份取得原路径，沿归档索引找暂存或保留端，再按对应清单和回执核验。 [外盘归档指南](docs/ASSET_ARCHIVE.md) |
 | 如何同步讨论库 | 在本地权威文件改正文。讨论库副本按白名单生成并脱敏，先用离线预览核对摘录和引用。 [同步说明](docs/GPT_CONTEXT_SYNC.md) |
+
+## 2026-12-31 DSAINet 的 001 开发筛查与论文对标对齐
+
+[协议可靠性专项](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/RESULT_ANALYSIS.md)在同一批已曝光人员上比较六个旧结构相对原生的增量。五人拟合、两人选点的旧九折预测另三枚种子的平均绝对误差 2.223 个百分点。同一八来源条件的前两枚为 0.457，预测零增益为 1.715。后续 001 跨人筛查与论文对标统一取提示后四秒、八名来源逐人分层、九折留一人、批内同类重组。源验证正确数选点为主，关键臂并列同轨迹的验证损失选点。开发用种子 0、1 排复核顺序，论文对标用 0–4 并单列 2–4。没有合格正例，不能据前两枚永久淘汰，也没有验证正例召回。
+
+五枚主结果原生 60.139%、EEGNet 60.266%、CTNet 59.780%。原生只作有条件参照，需计入复杂度与高置信错误。CTNet 前两枚加重组后低 2.305 点，跨配方优势须在正式计划中事前加入全臂同预算无重组比较。[agy 评议](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/result_review/DISPOSITION.md)为 LIMITED。这九人均已参与开发，不能用于独立确认。
+
+[回顾 231 条旧记录](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/HISTORICAL_REVIEW.md)中 91 条涉及旧五人九折，保留在来源受限条件内。16 次未过的双库开发均另有 PN 理由。精简 U 仅作后端必要性的待核参照。旧 UEP、历史判决、台账和执行入口不改。新条件若执行须另行绑定与核验。暂缓 R14 和新候选，未登记下一轮。
+
+## 2026-12-30 DSAINet 停止以完整 R14 领先作为论文核心
+
+[PN 四臂验证](ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/RESULT_ANALYSIS.md)在 109 人、十折、五个已暴露种子上完成。R14 相对未校正、同配方的 CTNet 高 3.370 个百分点。CTNet 加入相同单试次校正后提高 2.687 点，91 人改善，无人平均下降至少 5 点。完整 R14 对同校正的两种 CTNet 高 0.683 和 1.234 点，分别有 2 人和 1 人在至少三个种子上下降 10 点或更多。按冻结规则，三项主比较仅一项通过，独立校正迁移项通过。[补审](ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/claim_review/delta/DISPOSITION.md)完整性通过，主张仅部分支持，保留首次待审和单项非 OOM 拟合例外。
+
+保留[双库五种子原判](ai4s/programs/dsainet/research/v5_strong_baselines_20261230/RESULT_ANALYSIS.md)、001 负结果、K 的局部机制对照和 PN 校正的效用。50 格 R14 重放不增加独立证据。[两种骨干的个人增益](ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/analysis/context/REPORT.md)缺乏一致性，该项只作事后解释。现有对照没有分开普通拟合参考与左右平均参考的贡献。停止扩充当前完整法，未启用新队列或保护数据。
+
+## 2026-12-31 MVCNet 保留四类任务的双路发现，先查同窗强对手
+
+[R160](ai4s/programs/mvcnet/research/integration_20261230/pair/CLOSEOUT.md)为 NO_SIGNAL / INSUFFICIENT_JOINT_SUPPORT。同一验证选点下，Split 在 001 达 80.52%，比两套单路高 2.66、2.41 个百分点。004 为 86.62%，比更小的 Lean 低 0.36 点。没有人相对必要参照下降满五点，分配优势不跨库。相比两份完整训练，[减半输入](ai4s/programs/mvcnet/research/integration_20261230/REDUCTION.json)后主要损失来自单侧。先在现有开发人群中与[两层 TCFormer](ai4s/programs/mvcnet/research/integration_20261230/TCFORMER_STEP.md)统一输入和选模，检验减参数与解码保留，分开核实际计算代价。不改 R160 原判或登记正式主张。
+
+## 2026-12-31 MVCNet 停止按采集段移动频谱，转验两路互补
+
+[R159](ai4s/programs/mvcnet/research/integration_20261230/profile/CLOSEOUT.md)在 V5.1 登记 NO_SIGNAL / RISK_STOP。001、004 对 Lean 分别低 0.21、0.16 点，A02 相对同批重组低 11.81 点。早期带功率的可重复变化没有转成解码收益，停止该实例。
+
+[已曝光预测复算](ai4s/programs/mvcnet/research/integration_20261230/PAIR.md)中两套不同编码器合分超过同样两套同构重训。[跨种子独有正确](ai4s/programs/mvcnet/research/integration_20261230/RECUR.md)仍可重现，[同结构替代](ai4s/programs/mvcnet/research/integration_20261230/SAME_GRAPH.md)在 004 却能接近。下一项应在总训练输入相同、共用一个选点下检验整法，分开判断固定去向的作用。[两层 TCFormer 图](ai4s/programs/mvcnet/research/integration_20261230/TCFORMER_COST.md)已核成本，尚无本地解码成绩。原判与暴露边界保留，不登记正式主张。
+
+## 2026-12-31 MVCNet 暂停编码后交换，保留同批信号重组作对照
+
+[R158 同一供体配对](ai4s/programs/mvcnet/research/integration_20261230/tokens/CLOSEOUT.md)在 V5.1 登记 NO_SIGNAL / RISK_STOP。先编码再交换相对 Lean 在 001 和 004 低 1.56、1.15 点，A09、B05 各低十点以上。相对同批信号重组低 1.81、高 0.005 点，不能从保留局部响应推断解码会改善。两轮 72 对共同参照完全复现，独立人数不增加。同批重组与 Lean 各有反例，不按库挑赢家。
+
+[早期采集段复算](ai4s/programs/mvcnet/research/integration_20261230/SHRINK.md)中，指定另一段并移动一半的公共频谱，比走向均值更好地重现了两库的实测差异。尚无解码结论。优先检验保持整条时序、按来源改变辅助输入的效用和特异性。两库仅作已曝光开发，agy 暂停，原判、论文优先级和用途不变。
+
+## 2026-12-31 MVCNet 的增强收益依赖骨干和配方
+
+[R157 同窗交叉比较](ai4s/programs/mvcnet/research/integration_20261230/transfer/CLOSEOUT.md)按 V5.1 登记 NO_SIGNAL / RISK_STOP。CT16 分路四视图胜过混合四视图 2.41、0.82 点，对同结构的同类重组却是 −1.79、+0.50 点，001 的 A02 下降 18.40 点。相对 R156 空间优先骨干，改用四视图的增量分别减少 4.53、2.56 点，去掉任何一人方向仍相同。停止这套组合。两轮 108 对参照的选中状态和得分逐项一致，重训不增加独立样本。
+
+[早期来源核对](ai4s/programs/mvcnet/research/integration_20261230/SR_SUPPORT.md)显示信号接缝平滑后，局部卷积向量仍有改变。优先判断时间信息在何处交换有利于实际分类，保留强参照、同机会普通方案和个人损害。既有原判、论文优先级和数据用途不变，agy 继续暂停，无正式 Claim。
+
+## 2026-12-31 MVCNet 保留视图训练的观察，关闭原轻量整法
+
+[R156 五臂同窗比较](ai4s/programs/mvcnet/research/integration_20261230/peer/CLOSEOUT.md)按 V5.1 登记 NO_SIGNAL / RISK_STOP。001、004 同人跨会话，Lean 比相同骨干的重组训练高 2.74、3.07 点，比共享 BN 视图训练高 1.14、1.02 点。它对 CT16 的 +0.887、+0.995 未达到预定差距，001 的 A02 下降 11.46 点。原实例止步。只保留已曝光开发观察，不能用一次均值领先跨过风险门。
+
+同样重组时，CT16 相对原主干两库各有约两点优势。优先判断更强骨干能否保住多视图收益，核对只换普通训练方式是否已足够。分开实际准确率、个人代价和[单条资源](ai4s/programs/mvcnet/research/integration_20261230/peer/SINGLE_TRIAL.md)，不据 R154 原判或本轮局部优势直接扩大验证。未新增人员或正式 Claim，外审继续暂停。
+
+## 2026-12-30 MVCNet 收敛到同一主干的多视图训练，先核对手
+
+[R155 八臂重训](ai4s/programs/mvcnet/research/integration_20261230/co/CLOSEOUT.md)按 V5.0 原判关闭组合实例。合用细节和多视图相对只用多视图的均值模型，在 001 同人跨会话提高 1.43 点，在 004 提高 0.12 点，后者两次方向相反。保留 001 的局部作用，不把 004 的补偿当成新增能力。简洁的四视图均值模型相对原始均值两库提高 3.99、2.86 点，训练峰值约为完整 S0 的 21% 和 25%。这条比较没有确证等效或推断提速。
+
+按活动 V5.1 对这套简洁方法另题，在同一提示后四秒与充分的训练机会下面对[窄 CTNet 和重组对手](ai4s/programs/mvcnet/research/integration_20261230/COMPARABILITY.md)。判断实际解码、个人代价和可归因的训练效果。旧判、数据暴露、暂停外审和既有预算不变。只有开发证据足以支持固定方法后才转入相应论文验证。
+
+## 2026-12-30 MVCNet 在相同提示后四秒检验时间细节与视图的联合价值
+
+[R154](ai4s/programs/mvcnet/research/co_allocation_20261229/compact/CLOSEOUT.md)证明原标记窗中可利用的时段影响读出，但整体准确率仍低于简单短窗参照。保留其两库开发原判。基于[整合复算](ai4s/_work/mvcnet_integration_20261230/README.md)、[交叉思考](ai4s/_work/mvcnet_integration_20261230/view_check/README.md)和[新来源核查](ai4s/programs/mvcnet/research/integration_20261230/CHOICE.md)，优先检验精简骨干能否同时受益于视图训练和有符号时间细节。固定窗口与训练机会，同期比较原始单路、多视图粗读出和最简粗读出。另列完整宿主、仅原始路、均摊与普通细分，分别约束代价和机制叙述。
+
+[首题预设](ai4s/programs/mvcnet/research/integration_20261230/co/RESEARCH_BRIEF.md)只使用已曝光的 001、004 同人跨会话开发。个人受损与平均收益一同决定是否保留。整体不达门槛就关闭当前实例，不能由解释性对照补判。外审继续暂停，无新增独立队列或正式主张。
+
+## 2026-12-30 DSAINet 将 R14 的整法竞争力和校正迁移分开验证
+
+在 001，[早期混合专项](ai4s/programs/dsainet/research/v5_early_mixing_k_20261229/RESULT_ANALYSIS.md)发现完整法比等参数普通混合 K 高 3.193 点，其中 331 次净增有 314 次来自一枚种子。[同期五种子强对手](ai4s/programs/dsainet/research/v5_strong_baselines_20261230/RESULT_ANALYSIS.md)显示，R14 在 001 对 EEGNet 与 CTNet 均未占优且个体损害过界，在 PhysioNet MI 分别高 5.410 与 3.577 点。[正式判读](ai4s/programs/dsainet/research/v5_strong_baselines_20261230/claim_review/delta/CLAIMS_FROM_RESULTS.md)仅支持后一库，均为已暴露的开发比较。停止在 001 推广当前实例。
+
+PN 以往的简单校正与分向实现已逼近完整法，故在[新一轮同期四臂](ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/research_brief.md)中把相同校正放到 CTNet 上，同时比较两种配方。三项整法主差与一项同配方校正迁移各按原门解释。历史 CTNet 只看配方背景，50 格 R14 重复拟合只核复现。保留已暴露范围、原判及上轮单项冷载例外，不外推独立人群。
+
+## 2026-12-30 MVCNet R154 两库开发筛查通过，收束后暂停
+
+[冻结判决](ai4s/programs/mvcnet/research/mvcnet-md5-cocompact-v1_decision.yaml)为 SCREEN_POSITIVE / MULTIDATASET_DEVELOPMENT。001、004 同人跨会话，限制 EEGNet 末层读出位置对全窗提高 9.028、3.346 点，胜过两种同宽压缩，17/18 人对全窗提高。[固定权重替换](ai4s/programs/mvcnet/research/co_allocation_20261229/RESPONSE_154.md)已能提高 3.897、2.939 点。训练均值未稳定超过普通常量。整法仍落后于历史强参照，位置限制已有先例。
+
+[收束记录](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_154.md)保留既往判决与成本。用户要求本题收完先暂停，未派发后继，agy 仍暂停，未审，无正式 Claim。
+
+## 2026-12-30 MVCNet 收窄时段假设，检查普通压缩和重学
+
+[R153](ai4s/programs/mvcnet/research/co_allocation_20261229/extent/CLOSEOUT.md) 为 NO_SIGNAL / INSUFFICIENT_JOINT_SUPPORT。完整输入只读后段，两个格宽均有换天分类收益，004 细分仅 +.556 点且种子反向。[拟合行均值替换](ai4s/programs/mvcnet/research/co_allocation_20261229/RESPONSE_153.md)保住了多数净收益，普通常量是强反例。重学剩余收益不稳。保留历史判决。
+
+[下一项](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_153.md)转到本地 EEGNet 移植，原始单视图训练。用相同宽度的均匀抽取与全窗合并检查减少参数是否足够。固定模型的来源均值替换另作解释。沿用已曝光两库同人跨会话授权，累计时钟不重置，未审。
+
+## 2026-12-30 MVCNet 停止双投影核，分开看读出时段和格宽
+
+[R152](ai4s/programs/mvcnet/research/co_allocation_20261229/lag/CLOSEOUT.md) 结案为 NO_SIGNAL / INSUFFICIENT_JOINT_SUPPORT。相对单投影 001 −.347、004 +.377 点，两库内种子都不同向。普通前后半投影也能得到同类[分量作用](ai4s/programs/mvcnet/research/co_allocation_20261229/RESPONSE_152.md)，额外卷积缺少收益依据。保留包括 R142 在内的原判。
+
+[旧模型前段错配](ai4s/programs/mvcnet/research/co_allocation_20261229/PRE_CUE.md)和[固定偏置的误差界](ai4s/programs/mvcnet/research/co_allocation_20261229/OFFSET_BOUND.md)让读出时段值得再检验。[下一项](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_152.md)要求候选在相同完整输入上超过同格宽全窗、粗格后段和粗格全窗。偏置替换只解释原输出，无法补过主门。委托时钟不重置，限已曝光同人跨会话开发，agy 继续暂停。
+
+## 2026-12-30 MVCNet 停止反号梯度干预，检验电极组合间的时序
+
+[R151](ai4s/programs/mvcnet/research/co_allocation_20261229/shield/CLOSEOUT.md)对普通 PairCE 为 −1.022、+.097 点，对直接反号分类 A07 低 10.069 点。保持 RISK_STOP。001 的[整体排序](ai4s/programs/mvcnet/research/co_allocation_20261229/RESPONSE_151.md)下降，分量改善并不足够。[训练行的时序对应](ai4s/programs/mvcnet/research/co_allocation_20261229/LAG.md)与[单投影的局限](ai4s/programs/mvcnet/research/co_allocation_20261229/LAG_LIMIT.md)支持[比较同等参数的投影方法](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_151.md)。仅限已曝光同人开发，维持原时钟和外审暂停。
+
+## 2026-12-30 MVCNet 反号监督改变可辨信息，检验梯度路径
+
+[R150](ai4s/programs/mvcnet/research/co_allocation_20261229/even/CLOSEOUT.md)先平均正负分数对反号独立分类在 001、004 为 −.984、+.727 点，A07 低 10.590 点。保持 RISK_STOP。两库各九人的余项排序都下降。[原分量交叉](ai4s/programs/mvcnet/research/co_allocation_20261229/EXCHANGE_150.md)对一个 PairCE 有小幅改善，001 输给两份完整 PairCE 的均值。[下一项比较](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_150.md)只检验同一模型是否应让反号误差直接改变有向部分。保持同人划分、旧判、授权时钟和外审暂停。
+
+## 2026-12-30 MVCNet 直接读出两库分歧，单独检查取负
+
+[R149 的四臂交叉](ai4s/programs/mvcnet/research/co_allocation_20261229/compare/CLOSEOUT.md)中，直接架构在两套训练下于 001 九人均胜过小模型，004 相应差为 −.652、+.159 点。前者 A02、A05 换多视图各较重组下降 6.250、5.208 点，保留 RISK_STOP。[同一试次上的得失](ai4s/programs/mvcnet/research/co_allocation_20261229/REPEATED_EFFECT.md)和[波形方向](ai4s/programs/mvcnet/research/co_allocation_20261229/RECIPE_RESPONSE.md)改变了[下一项取舍](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_149.md)。只在已曝光开发中判断取负槽有无必要。保留原判、历史保护、外审暂停与总预算。
+
+## 2026-12-30 MVCNet 同类反射停止，先比较同窗轻量对手
+
+[至 R148 的取舍](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_148.md)保留 [R148 原判](ai4s/programs/mvcnet/research/co_allocation_20261229/quad/CLOSEOUT.md)。反射对普通同类分段在 001 低 .810 点，相对频移在两库均无增量。既有个人风险仍有效，[另两次复算](ai4s/programs/mvcnet/research/co_allocation_20261229/HOMOGENEOUS.md)不支持据此固定个人适配。优先核查同一任务时段的较小架构及其普通训练机会。正式主张、外审、其他 Program 和历史冻结合同均未改变。
+
+## 2026-12-30 MVCNet 同人跨会话保留任务时段，收束固定分工
+
+[至 R147 的取舍](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_147.md)保留 R142 的训练简化观察及全部原判。任务时段的安排比固定角色更有依据。加入同窗普通增强后，固定分工相对两个分组控制在 004 的 B09 均损失超过 10 点。停止该实例。后续比较训练分布如何影响单次解码，仍须正面检验强简单替代。[研究认识](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断)与[证据索引](ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml)保留证据边界。未改变其他 Program 的优先级、授权或正式主张。
 
 ## 2026-12-29 V5 根据成文价值选择后续研究
 

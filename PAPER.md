@@ -1,6 +1,6 @@
 # PAPER.md
 
-资料核对于 2026-11-27（北京时间）。本页记录第一篇 MI-EEG 论文的问题、可用证据和成文条件。运行进度由各 Program 的 State 登记，论文证据可沿 Evidence Index 查到合同、验收、分析和决策。 [AI4S 工作入口](ai4s/README.md) · [评估与主张规则](ai4s/prompts/EVALUATION_EVIDENCE.md)
+2026-12-31 补充 DSAINet 的 001 协议判决与历史证据边界，历史资料沿用各自核对日期。本页记录第一篇 MI-EEG 论文的问题、可用证据和成文条件。运行进度由各 Program 的 State 登记，论文证据可沿 Evidence Index 查到合同、验收、分析和决策。 [AI4S 工作入口](ai4s/README.md) · [评估与主张规则](ai4s/prompts/EVALUATION_EVIDENCE.md)
 
 ## 1. 当前论文定位
 
@@ -8,8 +8,8 @@
 
 | 研究线 | 当前定位 |
 | --- | --- |
-| DSAINet | 论文首选主线。研究如何组织脑电信号中的空间与时间尺度信息，使判别线索在目标解码条件下可用。以规范 DSAINet 为参照，允许重新设计编码与整体信息流。 |
-| MVCNet | 保留第一优先级。优先重估同人跨会话差异化监督的成文价值。[R142](ai4s/programs/mvcnet/research/co_simplify_20261228/co2/CLOSEOUT.md) 对同期 VCN-P1 在两库均提高平均准确率并降低训练峰值显存。001 个人损失触发停止，计时另有不确定性。保留原判，尚无正式主张。跨被试的 Half、Free 与提示后时间细节按各自条件另评。[研究认识](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [V5 至 R140 的结论](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md) · [VCN-P1 已验证范围](ai4s/archive/programs/mvcnet/research/VCN_P1_ANCHOR.md) · [设计依据与反证](ai4s/_work/mvcnet_auxiliary_followup_20261219/REPORT.md#从应用条件推导方法) |
+| DSAINet | 论文首选研究线，暂缓 R14 与新候选。[八来源对标](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/RESULT_ANALYSIS.md)中原生与轻量参照的准确率接近，成本和概率质量仍不利。保留[原条件下对原生的复现](ai4s/programs/dsainet/research/v5_signal_20261226/replicate1/STABILITY.md)、[旧 001 相对普通 K 的局部增益](ai4s/programs/dsainet/research/v5_early_mixing_k_20261229/RESULT_ANALYSIS.md)与[空间拆分](ai4s/programs/dsainet/research/v5_spatial_roles_20261228/RESULT_ANALYSIS.md)边界。[公开强对手](ai4s/programs/dsainet/research/v5_strong_baselines_20261230/RESULT_ANALYSIS.md)仅在 PN 对未校正端口支持完整法。[同配方 CTNet 加校正提高 2.687 点](ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/RESULT_ANALYSIS.md)，R14 只再高 0.683 点且有个人损害。停用完整法领先的主张。未在八来源目标复验 R14。 |
+| MVCNet | 保留第一优先级。[R142](ai4s/programs/mvcnet/research/co_simplify_20261228/co2/CLOSEOUT.md)个人风险原判保留。[R154](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_154.md)在原窗同人跨会话中支持限制末层读出时段，仍低于历史强简单参照。[R155](ai4s/programs/mvcnet/research/integration_20261230/co/CLOSEOUT.md)的细节读出没有带来两库稳定增量。[R156](ai4s/programs/mvcnet/research/integration_20261230/peer/CLOSEOUT.md)多视图训练强于同主干重组，但对 CT16 的个人损害使整法未能定型。[R157](ai4s/programs/mvcnet/research/integration_20261230/transfer/CLOSEOUT.md)在 CT16 上的四视图增量明显缩小。两套骨干都观察到分路优势。[R160](ai4s/programs/mvcnet/research/integration_20261230/pair/CLOSEOUT.md)在相同总输入和一次选模下，001 超过两种强单路，004 未胜 Lean。未证明固定分配普遍必要。当前保留[Lean + Factor](ai4s/programs/mvcnet/research/lean_factor_20261231/PAPER_CASE.md)。提示后四秒同人跨会话 001 / 004 为 81.17% / 87.25%，[对同图普通训练](ai4s/programs/mvcnet/research/integration_20261230/vote/CLOSEOUT.md)多 3.32 / 0.26 点。[对本地两层 TCFormer](ai4s/programs/mvcnet/research/lean_factor_20261231/reappraisal/REPEAT.md)多 0.35 / 少 0.23 点，两库均随种子变号。推断仅需 7,748 / 5,506 个参数。[本机单条重放](ai4s/programs/mvcnet/research/lean_factor_20261231/reappraisal/REPLAY.md)下原图和等价改写均快于两层参照。R173 限制机制解释。[旧编号逐试次复算](ai4s/programs/mvcnet/research/lean_factor_20261231/reappraisal/CO_PROFILE.md)显示两次训练的改判少，不代表持续错判少。[扩大方案](ai4s/programs/mvcnet/research/lean_factor_20261231/performance/CLOSEOUT.md)在预算门停止，未获得新增性能结果。人员已曝光，一次设计反驳已处理，其余外审暂停，无正式主张。 跨被试的 Half、Free 与提示后时间细节按各自条件另评。[研究认识](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [V5 至 R140 的结论](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md) · [VCN-P1 已验证范围](ai4s/archive/programs/mvcnet/research/VCN_P1_ANCHOR.md) · [设计依据与反证](ai4s/_work/mvcnet_auxiliary_followup_20261219/REPORT.md#从应用条件推导方法) |
 | DBConformer、SST-DPN、OTA | 并行探索各自的结构问题。有实质性改进时按对应证据评估论文价值。其余结果在能改变 DSAINet 的假设、对照或设计取舍时作为输入。DBConformer 仍提供统一设置下的历史匹配基线。 |
 
 DSAINet 与 MVCNet 的长期方向由各自的活动 L3 维护。当轮干预、比较、数据角色和去留按研究简报与冻结记录判断。顶层定位反映当前研究投入，最终论文采用哪个方法由结果决定。 [Prompt Index](ai4s/PROMPT_INDEX.yaml)
@@ -37,6 +37,7 @@ BNCI2014001 和 BNCI2014004 构成中央 UEP 比较。其余数据及原生、�
 | 数据或路径 | 评估设置 | 可用于写作的范围 |
 | --- | --- | --- |
 | [BNCI2014001 共享 UEP](experiments/UNIFIED_EVALUATION_PROTOCOL.md) | 9 名被试、2 个 session、22 路 EEG、四分类，250 Hz、1000 点、0.5 至 40 Hz、无 EA。 | 历史共同评估。输入参考事件按下节窗口审计披露。 |
+| [DSAINet 001 开发与论文目标](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/RESULT_ANALYSIS.md) | 提示后 [0,4) 秒，外层九折完全留一人。其余八人分别分层，拟合 3680、验证 928、目标双会话 576 条。100 轮，源侧标准化和同类八段重组。 | 本地既定配方的离线整法对标。无目标校准，九人均有开发暴露。旧五人九折只表征来源受限条件。 |
 | [BNCI2014004 共享 UEP](experiments/UNIFIED_EVALUATION_PROTOCOL.md) | 9 名被试、5 个 session、3 路 EEG、左右手二分类，250 Hz、1000 点、0.5 至 40 Hz、无 EA。 | 采用 004 自己的数据和会话定义，窗口身份逐项核验。 |
 | DBConformer 作者原生路径 | 001 为 session T、左右手二分类、EA 和 1001 点，004 也有单独记录。 | 使用原生路径的协议及实现身份，单独报告结果。 |
 | SMANet cue-v2 | 001 独立 cue 后 0 至 4 秒资产，9 名被试，T→E 会话评估，两阶段训练。 | 按论文协议重构单列，详见 [SMANet 证据](#52-smanet复现证据与幅值比较)。 |
@@ -48,11 +49,15 @@ BNCI2014001 和 BNCI2014004 构成中央 UEP 比较。其余数据及原生、�
 
 事件窗口审计覆盖旧 SMANet paper_holdout 的 5,184 条输入，以及 DSAINet 共享 BNCI2014001 的起点元数据和 108 条抽检滤波数组。相关资产从 MAT 的 trial 起点截取 1,000 点，窗口 **trial [0, 4) 秒对应 cue [−2, 2) 秒**。在 250 Hz 下，cue 后 [0, 4) 秒应从 trial 起点再偏移 500 点。 [事件窗口审计](experiments/records/smanet/2026-09-22_reconstruction_followup/RECONSTRUCTION_PLAN.md)
 
+[DSAINet 全量复核](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/PROTOCOL_BASIS.md)将上述抽检扩展到两套 001 资产。从 18 个 MAT、108 个连续段重建 5,184 条试次，旧窗与提示后窗各 114,048,000 个值逐一匹配各自文件。两窗只重合两秒。旧 DSAINet 对 DBConformer 和 MVCNet 的排序限于原输入与各自配方，不能外推至近期任务。零相位连续滤波与类别提示也限制在线和纯想象声明。
+
 论文应先按输入哈希与代码路径辨认实际消费者，再给主表标明窗口参考点。使用同一输入的历史配对结果仍按原协议引用。SMANet cue-v2 使用独立修正资产。换用 cue 对齐窗口时，仍须披露既有测试暴露，并重新明确未来比较的数据身份。
 
 ### 3.3 可比性与统计口径
 
 [中央 UEP](experiments/UNIFIED_EVALUATION_PROTOCOL.md) 的 CO 依冻结 session/split_role 划分，CV 为被试内五折，LOSO 以八名源被试训练、一名目标被试测试。验证和 checkpoint 选择依训练集或获准的源域验证数据。独立补充数据沿用各自协议。
+
+DSAINet 的 001 新目标依据[事前设计](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/research_brief.md)和[判决](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/RESULT_ANALYSIS.md)区分用途。开发用 0、1 两枚完整九折排复核顺序，论文对标固定 0–4 并单列 2–4。主选点用第 1–100 轮源验证正确数最多，同分按交叉熵更小、再取早。所有关键臂并列同拟合第 15–100 轮源验证 NLL 最低点，不能择优。按人等权报告配对差、个人损失和代价。CTNet 对重组敏感，若主张跨配方优势，要在正式计划加入全臂同预算无重组比较。[历史复核](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/HISTORICAL_REVIEW.md)不改变旧结果及人员暴露。
 
 | 比较类别 | 可以回答的问题 |
 | --- | --- |
@@ -61,7 +66,7 @@ BNCI2014001 和 BNCI2014004 构成中央 UEP 比较。其余数据及原生、�
 | paper-aligned | 描述论文专用输入或日程下的本地结果，报告与作者实现和协议的实际差距。 |
 | diagnostic | 解释冻结对象的机制线索、扰动敏感性或实现行为，按其精确适用范围引用。 |
 
-DBConformer 与 DSAINet 的共同配方使用 seed 0 至 4、100 epochs、batch 32、Adam、源训练集 Z-score、classwise segments=8 和 validation-best。MVCNet、SST-DPN、STGMFM、SMANet-100 采用各自的冻结训练配方。含 SST-DPN 的存量严格配对分析使用共同 seed 1 至 4。描述性均值和标准差基于各 seed 的被试均值，配对推断先对每名被试内的共同 seed 差值取均值，再以被试为单位。CV 先汇总折，再汇总被试与 seed。
+历史中央 UEP 中，DBConformer 与 DSAINet 的共同配方使用 seed 0 至 4、100 epochs、batch 32、Adam、源训练集 Z-score、classwise segments=8 和 validation-best。MVCNet、SST-DPN、STGMFM、SMANet-100 采用各自的冻结训练配方。含 SST-DPN 的存量严格配对分析使用共同 seed 1 至 4。描述性均值和标准差基于各 seed 的被试均值，配对推断先对每名被试内的共同 seed 差值取均值，再以被试为单位。CV 先汇总折，再汇总被试与 seed。
 
 中央登记中的 DBConformer、DSAINet、MVCNet、STGMFM 使用 weighted F1，SST-DPN 和 SMANet-100 使用 macro F1。表格需标明口径。统一复算前先核对原始预测或 checkpoint 是否可取回。
 
@@ -86,7 +91,7 @@ LI-DSN 的独立 LOSO 与原文仍差约 21.36 pp，适合用来讨论结构和�
 
 | 研究线 | 已有证据与论文可用范围 |
 | --- | --- |
-| DSAINet | shared-mean、role-specific token pooling 曾有正筛查，support/context 诊断提示局部区域与完整上下文可能各有作用。DS01、PCR、KSHAPE 和物理邻接空间图基的固定 source-only 比较以 `NO_SIGNAL` 收尾。BNCI2014002 P0 结果按独立本地协议引用。Ledger 中两条记录仍为 `pending`。 [空间图基决策](ai4s/programs/dsainet/research/dsainet-b0-spatial-graph-basis-r1_decision.yaml) · [证据索引](ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml) · [Claim Ledger](ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml) |
+| DSAINet | V5 与 V5.1 开发结果及适用范围见[当前论文定位](#1-当前论文定位)。早期 shared-mean、role-specific token pooling 曾有正筛查，support/context 诊断提示局部区域与完整上下文可能各有作用。DS01、PCR、KSHAPE 和物理邻接空间图基的固定 source-only 比较以 `NO_SIGNAL` 收尾。BNCI2014002 P0 结果按独立本地协议引用。台账中两条历史主张仍为 `pending`，两条 R14 主张仅为 `partial`。协议诊断不新增主张。 [空间图基决策](ai4s/programs/dsainet/research/dsainet-b0-spatial-graph-basis-r1_decision.yaml) · [证据索引](ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml) · [Claim Ledger](ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml) |
 | MVCNet | VCN-P1 的历史支持限于 BNCI2014001 LOSO、seed 2/3/4，P1−B0 为 +1.929012 pp，P1−N1 为 +2.501286 pp。增 seed 的后续正筛查可作候选依据。固定空间近邻、cross-objective collision、共享 CVC dropout 与中央行同向扰动各有 `NO_SIGNAL`，contrastive factorial 的诊断支持不足。中央行同向扰动相对原对照与剂量匹配对照的 ACC 分别为 +0.087 和 +0.231 pp，均低于冻结门。VCN-P1 的数值与归因范围只随该历史对象引用。 [VCN-P1 历史锚点](ai4s/archive/programs/mvcnet/research/VCN_P1_ANCHOR.md) · [空间近邻结果](ai4s/programs/mvcnet/research/spatial_locality/REPORT.md) · [CVC dropout 决策](ai4s/programs/mvcnet/research/mvcnet-cvcdropout-001-development-v1_decision.yaml) · [中央行收尾](ai4s/programs/mvcnet/research/central_row_augmentation_20261126/SCIENCE_CLOSEOUT.md) · [证据索引](ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml) |
 | DBConformer | PTSR-D0 的冻结池化前表征诊断支持不足；APR、DRA、NDD 只约束各自的源验证比较与输出解释。Wang MI4 晚融合独立评估的平均 ACC 差为 +0.806 pp，95% 配对区间下界为 −0.785 pp，跨日被试风险也越过冻结门。固定晚融合方案未晋级，结果适用于 2a 源拟合和 Wang 校准队列的共同四秒窗。 [Wang 关闭报告](ai4s/programs/dbconformer/research/closure_late_validation_20261118/WANG_LATE_FINAL_REPORT.md) · [证据索引](ai4s/programs/dbconformer/research/EVIDENCE_INDEX.yaml) |
 | SST-DPN | 诊断涉及 PCG、TEO、NVS、TMC、TPO。TEO 未见稳定源域增量，NVS 在固定 ISP 比较中未见决策翻转，TMC 与 TPO 提供时序依赖和顺序敏感性的线索。SD-02 三臂筛查中候选未过原生基线与参数匹配协方差对照的门，固定实现关闭。 [SD-02 收尾](ai4s/programs/sstdpn/research/sd02-three-arm-v0.1/closeout_20261105/RESULT_SUMMARY.md) · [证据索引](ai4s/programs/sstdpn/research/EVIDENCE_INDEX.yaml) |
@@ -127,13 +132,13 @@ SMANet 由独立实验记录管理。旧输入诊断、cue-v2 会话重构和公
 
 ## 7. 写作准备度
 
-现阶段随实验保存科学问题、对照、数据身份、正负结果和适用范围。这些记录既能帮助选择下一项干预，也能在条件成熟时直接支撑稿件。
+现阶段随实验保存科学问题、对照、数据身份、正负结果和适用范围。要主张优于其他方法，须先核对[同协议对标缺口](ai4s/_work/independent_topics_20261229/H/REPORT.md#L308)。要主张独立未见人确认，另查[人员资格](ai4s/references/CONFIRMATION_COHORTS.md)。两项按主张分别处理。
 
 当一个结构改动出现可信的实验正信号，且能说明它解决的缺陷、相对哪个匹配对照有效，再决定是否启动稿件。成稿后逐步确定方法、比较范围和主要主张，按适用的评估规则核对证据。BNCI2014001 的窗口身份、SST-DPN 的存量登记与预测可恢复性随实际入表需要核对。 [评估规则](ai4s/prompts/EVALUATION_EVIDENCE.md) · [稿件目录](draft/README.md)
 
 ## 8. 成文所需的下一步
 
-1. 优先在 DSAINet 的既定主线中验证结构改进。用匹配对照检验改动能否解决一个已识别的模型问题，并记录效果及其适用条件。
+1. DSAINet 先按[协议专项](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/RESULT_ANALYSIS.md)区分原生竞争力、配方依赖与精简价值。恢复结构研究前须有能改变设计取舍的证据，仍以同期原生和简单控制核对增量。
 2. 同步推进 MVCNet 的第一优先级探索。保留 VCN-P1 在既定范围内的已验证改进，用相应宿主与匹配控制判断新候选的实际增量。
 3. 确立可作为论文核心的正信号后，再收敛稿件。把研究问题、结构改动与支持结果连起来，随后确定正式评估范围和拟入表资产。
 

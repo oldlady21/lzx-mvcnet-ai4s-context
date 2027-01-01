@@ -42,6 +42,8 @@
 
 精简 marker 显式记录 `intake_scope=analysis_v1`、`full_payload_local=false` 和回执哈希。`verified` 仅表示冻结分析证据集通过，不表示本地拥有全量资产，也不释放 Claim；正式评估继续要求冻结结果文件与其所有既有科学门。恢复训练、重放推理及完整归档另按原清单按需取件。
 
+精简下载件只保留到本轮判决落盘。`apply-decision` 写完判决、Evidence Index 和 State 后，复核同一 Run 的 `analysis_v1` 正式入库目录与验证标记。只有 `tmp/transaction_download/<Run>` 文件集及哈希全部吻合才移除这份临时下载，保留 `results/logs/remote/<Run>` 和 `tmp/remote_download/<Run>/verification.json`。分析或写入中断、仅失败元数据、旧全量合同、手动指定的其他路径及内容冲突均不清。临时清理异常只发出提示，不撤回已提交的判决。
+
 2026-10-28 用户明确授权的 FCA-R1 packfix80 回传修复为单 Run 兼容例外，见 `programs/dbconformer/research/fca_r1_repair5_packfix80/intake_recovery_v1/ADDENDUM.json` 及同目录验收记录。其原合同、Bundle 和完整 manifest 均不改写；原全部 include 模式在“原 manifest 加 58 份独立绑定子清单”的补充索引上执行，每个子清单文件项仍须锚定原完整 manifest 的同一 SHA。新增独立回执 `ai4s-analysis-intake-recovery-v1`，正式验收范围显式为 `analysis_v1_recovery`、`full_payload_local=false`；本地入口同时固定精确 Run、原合同 canonical、补充记录和验收实现 SHA。完整远端核验、原数据资产、完整科学分析绑定、核心闭集与 54 项独立复算仍为必需；原工程快照不能直接改标签进入正式 intake。此兼容不适用于其他 Run，不授予训练或 FCA-R2 权限，不释放 Claim。
 
 字段缺失的旧冻结合同保持完整本地验收，不能修改旧 Bundle 或补写该字段使已有 Run 静默迁移。已结束历史实验的归档和本地清理按 [全 Program 执行提示词](ALL_PROGRAMS_HISTORICAL_CLEANUP_AGENT_PROMPT.md)另行核对当前消费者与存储保留事实；历史完整验收不改写为局部验收，当前仍要求全量本地载荷的步骤继续保护。远端目录存在、精简包验收通过均不构成删除历史唯一副本的依据。
@@ -203,6 +205,10 @@ full结束不等于自动授权新科学诊断；既有verified intake与分析�
 在恢复合同的 `execution.failure_branch_validation` 中声明本次故障注入用到的源码、测试任务和回执。事先写出 `expected_failure_disposition`，从实际执行记录提取 `observed_failure_disposition`。两者相符才能确认本次要修的分支已被执行。将对应文件纳入节点依赖，使上传前能够从实际暂存包核验源码和回执哈希。采用自定义文件名时主动声明。字段和通过样例见[派发验收测试](../tests/test_recovery_dispatch_check.py)。直接复用共享调度器、没有改变失败处理的普通派发沿用已有工程验收。
 
 ## 新启动接口的离线验收（2026-10-14）
+
+**并行研究时先查影响范围。** 修改共享源码、包入口或清理被引用的脚本前，可从仓库根目录运行 `python -B ai4s/tests/check_active_dependencies.py`，按需追加仓库相对文件路径。按 State、原包清单和合同核对直接与间接依赖，保留在途绑定，新增逻辑优先放在本 Program 的新包内。`NO_MANIFEST_MATCH` 只说明未命中已读清单。改共享控制或运输代码时先复读最新文件、合并并行改动，再用同一解释器对照改动前后各在途 Run 的交接摘要，复测受影响入口。详见[排查与用法](../_work/parallel_dependencies_20261229/VERIFICATION.md)。
+
+只用于离线验收的工具由调用方传入，包内验收代码不要反向导入共享检查器。旧 MVCNet 包仅在验收代码单独间接引用 `check_bundle_commands.py` 且回传已核验时，可按原包复核该工具。新登记和其余源码校验照旧。见[并行验收记录](../_work/parallel_bundle_validation_20261229/VERIFICATION.md)。
 
 新普通容量 launcher 使用包内共享 `build_contract_run_command` 生成 `run` 命令。资源政策只从冻结 `execution.capacity` 读取；`--contract-resources` 选择该路径，运行参数不复制 `preflight` 的 `--memory-headroom-policy`，不另填余量、温度或利用率阈值。旧入口未选择此路径时保留旧 CLI 语义，不能重写旧 Run。
 

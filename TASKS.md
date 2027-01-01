@@ -8,15 +8,15 @@
 
 | 研究线 | 当前要跟进的工作 |
 | --- | --- |
-| DSAINet | 由研究会话按活动链重新选题，依候选拟议贡献决定参照、应用条件和首轮协议。运行与已验收判断见 [DSAINet State](ai4s/programs/dsainet/research/STATE.yaml)。 |
-| MVCNet | [同人跨会话两轮](ai4s/programs/mvcnet/research/co_simplify_20261228/FINDINGS.md)已结案。结合 R142 的收益、受损分布和同协议强对照缺口，判断差异化监督是否值得优先巩固，与跨被试方向分开取舍。原实例已停，未启动后续训练。[研究认识](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [跨被试至 R140](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md) · [五臂](ai4s/programs/mvcnet/research/cue_time_001_20261226/CLOSEOUT.md) · [六臂专项](ai4s/programs/mvcnet/research/v5_20261226/r8/CLOSEOUT.md)。旧 raw/flip 以原判为准。[MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
+| DSAINet | [V5.1 协议判决](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/RESULT_ANALYSIS.md)及[历史回顾](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/HISTORICAL_REVIEW.md)完成。001 用八来源全九折，两枚只排序，五枚对标并列两种选点。原生保留作参照。暂缓 R14 与新候选，无训练在途。若恢复，先核重组对强对手的影响，再决定是否需要精简 U。[研究总览](ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md) · [运行状态](ai4s/programs/dsainet/research/STATE.yaml) |
+| MVCNet | [同人跨会话 R154](ai4s/programs/mvcnet/research/co_allocation_20261229/compact/CLOSEOUT.md)两库开发初筛通过，[结案复算](ai4s/programs/mvcnet/research/co_allocation_20261229/REAPPRAISAL_154.md)已完成。[R160](ai4s/programs/mvcnet/research/integration_20261230/pair/CLOSEOUT.md)双路准确率 80.52%、86.62%，001 比两种强单路高两点以上，004 未胜 Lean。两库原判阴性。[分路归一化](ai4s/programs/mvcnet/research/lean_factor_20261231/view/CLOSEOUT.md)与[四视图训练](ai4s/programs/mvcnet/research/lean_factor_20261231/single/CLOSEOUT.md)有开发正信号。[对实际重组](ai4s/programs/mvcnet/research/lean_factor_20261231/remix/CLOSEOUT.md)只有 001 达到增量线。R172 压缩触发个人损害，R173 未证明两种位置差异都必要。固定原图，优先与两层 TCFormer、SimSR 的原配方及相同四视图配方比较。[R174](ai4s/programs/mvcnet/research/lean_factor_20261231/performance/CLOSEOUT.md)预算不足，INVALID，科学训练 0/270。续接须用新冻结身份复核同一批技术观测，保留原五臂和判据。见[成文复盘](ai4s/programs/mvcnet/research/lean_factor_20261231/PAPER_CASE.md)。一次设计反驳已收，其余外审暂停。 [研究认识](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [跨被试至 R140](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md) · [五臂](ai4s/programs/mvcnet/research/cue_time_001_20261226/CLOSEOUT.md) · [六臂专项](ai4s/programs/mvcnet/research/v5_20261226/r8/CLOSEOUT.md)。旧 raw/flip 以原判为准。[MVCNet State](ai4s/programs/mvcnet/research/STATE.yaml) · [四库科学收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_xdataset_20261128/SCIENCE_CLOSEOUT.md) · [001 收尾](ai4s/programs/mvcnet/research/ifnet_view_ce_balance_20261127/SCIENCE_CLOSEOUT.md) |
 | 其他 Program | 按各自授权并行探索。给已有结果登记去留，取出能帮助 DSAINet 区分解释或选择对照的证据。 [Program 入口](README.md#ai4s-program-与研究入口) |
 
 SMANet Sinc 比较的本地验收已完成，原外审按历史绑定保留待结。 [外审记录](experiments/records/smanet/2026-09-22_sinc_gain_comparison/EXPERIMENT_AUDIT.json)
 
 ## Next
 
-- [ ] 沿 DSAINet 的科学方向核验已授权的对照，按结果确定下一项最能区分解释的结构验证。
+- [x] DSAINet [双库五种子强对手](ai4s/programs/dsainet/research/v5_strong_baselines_20261230/RESULT_ANALYSIS.md)与 [PN 同校正对照](ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/RESULT_ANALYSIS.md)已按原判[登记](ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml)。按[拟议论文贡献](ai4s/_work/independent_topics_20261229/H/REPORT.md#L308)复核 001 协议与原生竞争力。未见人员仍遵守[用途与保护边界](ai4s/references/CONFIRMATION_COHORTS.md)。
 - [x] MVCNet 已核验 001 提示后四秒窗与专用判据，完成六臂五种子同期重训及后续三轮原窗多库筛查。[六臂判读](ai4s/programs/mvcnet/research/v5_20261226/r8/CLOSEOUT.md) · [后续处置](ai4s/programs/mvcnet/research/v5_20261226/PAPER_DECISION.md)
 - [ ] 从并行探索中整理可改变 DSAINet 设计取舍的结果，注明来源、适用条件和可借鉴的对照。
 
