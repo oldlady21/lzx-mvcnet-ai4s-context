@@ -1,8 +1,8 @@
 # lzx-mvcnet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-mvcnet-ai4s-context
-导出时间（UTC）：2027-01-01T18:05:32.741796+00:00
-快照身份：`cadb72425a4e3caf2c80fecf163023d56658f40d3733443776dadbe67c01a7d1`
+导出时间（UTC）：2027-01-02T10:00:51.694269+00:00
+快照身份：`410947d7ec11b743b3235a141ed9ae8c83a687bc8fc87163ef065138ccb99ba3`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
@@ -17,16 +17,13 @@
 {
   "mvcnet": {
     "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-    "source_sha256": "7431e652c04167ab1bded61b07751c7a95579449cc41be76b4d9fe1277cd6136",
+    "source_sha256": "45187a8b9a6eb2a350b3d0a0ce49ac666497a76e711d8409f7ef5057a18ca41b",
     "source_public_url": "https://github.com/oldlady21/lzx-mvcnet-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.yaml",
     "source_in_this_repository": true,
-    "source_updated_at": "2027-01-01T16:42:11.546052+00:00",
-    "status": "WAITING_REMOTE",
-    "paused": false,
-    "active_run": {
-      "round_id": "mvcnet-md5-cuescale-v1-cost1",
-      "dispatch_status": "REMOTE_ACCEPTED"
-    },
+    "source_updated_at": "2027-01-02T07:37:51.981852+00:00",
+    "status": "COMPLETE_MAX_ROUNDS",
+    "paused": true,
+    "active_run": null,
     "active_operation": null
   }
 }

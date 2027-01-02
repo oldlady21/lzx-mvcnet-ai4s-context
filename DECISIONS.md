@@ -7,13 +7,25 @@
 | 要作的决定 | 按什么判断 |
 | --- | --- |
 | 研究投入与成稿 | DSAINet 与 MVCNet 从 MI-EEG 判别表征问题选题，比较宿主改进与独立结构，并按应用场景选择主要开发协议。整体方法效用与组件归因分别判断。[当前论文定位](PAPER.md#1-当前论文定位) · [本次工作流定稿](ai4s/_work/workflow_strategy_20261209/PLAN.md) · [MVCNet 方法设计](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md#当前研究判断) · [Lean + Factor 的取舍与独立性限制](ai4s/programs/mvcnet/research/lean_factor_20261231/PAPER_CASE.md) · [同人重训的一致性与持续错误](ai4s/programs/mvcnet/research/lean_factor_20261231/reappraisal/CO_PROFILE.md) |
-| 采用哪条评估协议 | [DSAINet 的 001 跨人研究](ai4s/programs/dsainet/research/v51_protocol_reliability_20261230/RESULT_ANALYSIS.md)按提示后四秒、八来源、全九折开发与对标。其他任务不随之改动。中央 UEP 历史配对、BNCI2014002 独立协议、PhysioNet-MI 和 Zhou2016 补充归档各按原条件引用。 [数据与比较协议](PAPER.md#3-数据与比较协议) |
+| 采用哪条评估协议 | [DSAINet 的 001 跨人研究](ai4s/programs/dsainet/research/v51_native_protocol_20261231/budget1/RESULT_ANALYSIS.md)对齐作者时开发和论文对标均按 OA，配报 ON。TA 只作配对诊断。其他任务不变。中央 UEP 历史配对、BNCI2014002 独立协议、PhysioNet-MI 和 Zhou2016 补充归档各按原条件引用。 [数据与比较协议](PAPER.md#3-数据与比较协议) |
 | 如何进入或续接研究 | AI4S 承担主要科研工作，工作流随研究实践持续调优。新任务读取活动链，DSAINet 与 MVCNet 的具体方向在各自 L3 维护。已有工作按原绑定续接。 [活动链](ai4s/PROMPT_INDEX.yaml) · [版本记录](ai4s/README.md#正式评估与版本激活) |
 | 如何判定结果与主张 | 用 State 查运行，用 Evidence Index 定位验收和分析，用适用的 Claim Ledger 查逐项结论。正式候选按活动链准备评估和审查。 [评估规则](ai4s/prompts/EVALUATION_EVIDENCE.md) |
 | 在哪里执行 | 根据耗时和持续资源占用选址。新长时 AI4S 实验默认使用 Lab10，本机用于短时低负载核对，既有 Run 按原冻结执行器收尾。 [执行地点](experiments/ENVIRONMENT.md#当前环境分工) |
 | 何时外审 | 普通探索按需复核，正式联合审查按覆盖范围复用。新外审走 agy/Gemini，历史冻结绑定和未完成状态随原记录保留。 [协作规则](AGENTS.md) · [触发与复用](ai4s/prompts/EXTERNAL_REVIEW.md) |
 | 如何找回历史载荷 | 从实验身份取得原路径，沿归档索引找暂存或保留端，再按对应清单和回执核验。 [外盘归档指南](docs/ASSET_ARCHIVE.md) |
 | 如何同步讨论库 | 在本地权威文件改正文。讨论库副本按白名单生成并脱敏，先用离线预览核对摘录和引用。 [同步说明](docs/GPT_CONTEXT_SYNC.md) |
+
+## 2027-01-02 MVCNet 停止 Lean + Factor 双库替代方案，保留同图训练价值
+
+[R174](ai4s/programs/mvcnet/research/lean_factor_20261231/performance/CLOSEOUT.md)科学训练为零，原 INVALID 保留。[R175](ai4s/programs/mvcnet/research/lean_factor_20261231/performance_cost/CLOSEOUT.md)按原五臂与原判据恢复，登记 NO_SIGNAL / RISK_STOP。新增三次中，001 对本地两层 TCFormer 原配方和四视图分别多 1.00、1.92 点，但 A04 在未标记试次各有一次下降超过 10 点。004 分别少 0.67、0.48 点，原配方的种子 4 与未标记均值低于容差。相对两种微型配方的四项次问均通过。两库各九人已曝光，重复训练不增加独立人员。
+
+第一篇优先解释[同一紧凑推断图上的训练贡献](ai4s/programs/mvcnet/research/lean_factor_20261231/performance_cost/SOURCE_LATE.md)。早期同图增量在 001 较强，不能由新增整法比较反推辅助目标已独立复现。保留[个人损失](ai4s/programs/mvcnet/research/lean_factor_20261231/performance_cost/STABILITY.md)、[训练和推断成本](ai4s/programs/mvcnet/research/lean_factor_20261231/performance_cost/TECHNICAL.md)与 004 适用边界。停止仅靠增加种子、延长训练或调整损害界限来保留原方案。按[研究总览](ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md)记录重开依据。本次授权仅覆盖同题收尾，其他外审继续暂停。
+
+## 2027-01-02 DSAINet 的 001 作者条件采用 OA，TA 留作诊断
+
+[原生协议专项](ai4s/programs/dsainet/research/v51_native_protocol_20261231/budget1/RESULT_ANALYSIS.md)完成，按[冻结判决](ai4s/programs/dsainet/research/dsainet-native-protocol-r1-budget1_decision.yaml)只登记开发证据。在上一项确定的提示后四秒、八来源全九折内，本次进一步核对作者 GDF、连续折间随机流与验证优先选点。今后对齐作者时直接用 O。OA 为主，ON 按同一拟合的验证损失作敏感性分析。两枚种子只作问题定位，五枚完整对标，禁止按留出分数回选。此前的本地 T、五来源 C 与六月旧窗 J 均限于各自条件。
+
+原生 OA 为 60.077%，对 DBConformer、MVCNet 分别高 3.414、2.110 点，对 EEGNet、CTNet 分别为 −0.131、+0.228 点。与 EEGNet 比有一人平均落后 10.694 点，原生只作有条件参照。TA 五法排序一致，但三项严重个人损失标记都未报出。六个结构在 OA 无合格正例，不能用 TA 单独决定放行或淘汰。原生有来源验证优势，跨人收益与代价尚不支持优先加复杂度。若恢复，先核三法的重组依赖。[agy 外审](ai4s/programs/dsainet/research/v51_native_protocol_20261231/budget1/result_review/DISPOSITION.md)为 LIMITED，实际模型身份未回报。既有记录和主张不变。R14 与新候选暂停，本专项到此停止。
 
 ## 2026-12-31 DSAINet 的 001 开发筛查与论文对标对齐
 

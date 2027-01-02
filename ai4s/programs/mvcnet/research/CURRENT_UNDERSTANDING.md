@@ -2,19 +2,19 @@
 
 ## 当前研究判断
 
-**固定 Lean + Factor，优先确认实际竞争力。** [复盘第四、五章](../../../_work/mvcnet_lean_factor_20261231/README_R172.md#plan)后，保留两层 TCFormer、SimSR 的本地配方，各加一个同四视图对手。只在已曝光的 001、004 做同人跨会话，新增 2–4 单列。[一次设计反驳已处理](lean_factor_20261231/performance/review/DISPOSITION.md)，其余外审暂停，无正式 Claim。[R174](lean_factor_20261231/performance/CLOSEOUT.md)在科学训练前因预算未通过而登记 INVALID，对方法优劣没有新证据。
+**停止双库保效方案，保留同一紧凑推断图上的训练贡献。** [复盘第四、五章](../../../_work/mvcnet_lean_factor_20261231/README_R172.md#plan)之后，[R174](lean_factor_20261231/performance/CLOSEOUT.md)资格预算门在科学拟合前正确停止，INVALID 保留。[R175](lean_factor_20261231/performance_cost/CLOSEOUT.md)按相同设计完成五臂、001/004、提示后四秒同人跨会话，原判 NO_SIGNAL / RISK_STOP。新增种子 2–4 的 Lean + Factor 为 81.13% / 86.74%。对本地两层 TCFormer 原配方为 +1.00 / −0.67 点，对四视图配方为 +1.92 / −0.48 点。001 的 A04 未标记试次对两者各有一次下降超过 10 点，004 对原配方的种子 4 和未标记均值均低于 −1。四项主比较只过 004 对四视图。对 SimSR 多 8.53 / 1.62 点，对 SimFour 多 8.92 / 0.82 点，微型对手次问通过。
 
-[历史 0、1 同试次复算](lean_factor_20261231/reappraisal/CO_PROFILE.md)进一步限制稳定性表述。相对本地两层 TCFormer，001 / 004 的准确率差为 +0.347 / −0.233 点，单侧 95% 下界为 −2.13 / −1.87 点。两次训练后改变类别的比例低 1.74 / 0.68 点，两次都错的比例却高 0.62 / 0.58 点，各项差的区间均跨零。相对更小的 SimSR，001 多 8.93 点且九人均为正，004 多 0.95 点，未标记组只多 0.56 点。论文可强调对两层参照节省部署成本，仍缺同等视图对手、重复训练个人表现和在小模型面前值得多付计算的证据。
+[个人与重复](lean_factor_20261231/performance_cost/STABILITY.md)限制采用理由。仅三个同配方对象可合并[历史 0、1](lean_factor_20261231/reappraisal/CO_PROFILE.md)与新增三次。对两层原配方，五次均差 +0.74 / −0.50 点。004 新三次较少改变正误，却更常两次都错，两个强对照均触发概率损失警示。B01 五次在两个晚期会话都落后。A02 五次源验证均未落后，晚期却输四次。每库仍是原九人，不支持简单按验证表现路由。[实测代价](lean_factor_20261231/performance_cost/TECHNICAL.md)支持相对两层对手少约九成训练参数，推断 7,748 / 5,506 参数。004 对微型参照的增量较小，参数、拟合时间与峰值更高。
 
 [R173 的同分数对照](lean_factor_20261231/allocation/CLOSEOUT.md)判 NO_SIGNAL / INSUFFICIENT_JOINT_SUPPORT。相对仅让失活扰动决定局部分配，完整式在 001 / 004 多 3.221 / 0.144 点。相对仅让原特征决定分配，多 0.502 / 0.717 点。两库各缺一项，不能声称两种分配缺一不可，也不能从未过线推出等效。停止围绕这个解释追加消融。[九轮复算](lean_factor_20261231/reappraisal/FAMILY_173.md)的 1,008 次完整拟合中 288 次重现已见选点、状态和分数。
 
-**第一篇保留 Lean + Factor，优先验证这套方法能讲到哪里。** 同人跨会话、提示后四秒、固定紧凑单路，训练共享卷积与分类头，按视图分开归一化，同类试次的局部判别贡献进入训练目标。001 四类与 004 左右手为 81.17% / 87.25%。[R168 同掩码四格](lean_factor_20261231/view/CLOSEOUT.md)对同目标混合归一化多 2.045 / 1.096 点，对混合归一化普通监督多 4.090 / 1.642 点。两项比较均通过双库开发门，SCREEN_POSITIVE。004 相对分路普通监督只多 0.260 点，不能把全部增量归给 Factor 或宣称两项普遍协同。
+**第一篇的增量问题来自同图比较。** 同人跨会话、提示后四秒、固定紧凑单路，训练共享卷积与分类头，按视图分开归一化，同类试次的局部判别贡献进入训练目标。旧编号 0、1 的 001 四类与 004 左右手为 81.17% / 87.25%。[R168 同掩码四格](lean_factor_20261231/view/CLOSEOUT.md)对同目标混合归一化多 2.045 / 1.096 点，对混合归一化普通监督多 4.090 / 1.642 点。两项比较均通过双库开发门，SCREEN_POSITIVE。004 相对分路普通监督只多 0.260 点，不能把全部增量归给 Factor 或宣称两项普遍协同。
 
 [R171 同主干四掩码](lean_factor_20261231/single/CLOSEOUT.md)中，四视图训练比单次编码加相同目标高 5.228 / 2.388 点，对单次普通监督高 9.857 / 3.438 点，两库开发通过，SCREEN_POSITIVE。训练编码量四倍，推断图完全一样。按[相同试次](lean_factor_20261231/single/INTERACTION.md)核，视图和目标的差上差 −1.312 / −0.789，收益部分重合。开发阶段保留四视图，按对手限定目标贡献。[R165–171 总账](lean_factor_20261231/reappraisal/FAMILY_171.md)的 792 次完整拟合里，216 次重复了选中轮、状态和分数。重大使用和正式确认仍待复核。
 
 [R172 对照](lean_factor_20261231/short/CLOSEOUT.md)判 NO_SIGNAL / RISK_STOP。40 方向、31 点核省一半训练参数，准确率低 3.279 / 1.200 点，001 两人跌逾 7 点。32 方向保长核也让 001 全员下降。停止这两种压缩，保留 64×63 原图。见[逐人及代价](lean_factor_20261231/short/SCALE.md)和[跨轮复算](lean_factor_20261231/reappraisal/FAMILY_172.md)，900 次完整拟合含 252 次相同选点、状态和分数的重现。
 
-[R165 分时目标](integration_20261230/vote/CLOSEOUT.md)、[R166 等量重排](lean_factor_20261231/grid/CLOSEOUT.md)、[R167 实际重组](lean_factor_20261231/remix/CLOSEOUT.md)均只有 001 支持，三项 NO_SIGNAL 保留。同一设置的 Factor 重训复现相同预测，不能增加独立人数。相对本地两层 TCFormer，训练参数少约九成，精度 +0.35 / −0.23 点且各自随种子变号，A02、B01 两次均落后。[真实单条推断](lean_factor_20261231/reappraisal/REPLAY.md)中等价改写的本机中位时延均值为 0.389 / 0.336 毫秒，低于两层参照。更小的 SimSR 在 004 原图上更快，改写后排序反转。[成文对照](lean_factor_20261231/reappraisal/BENCHMARKS.md)与[复盘](lean_factor_20261231/reappraisal/READOUT.md)支持停止重复换供体，保留实际对手与最坏个人。两库已反复曝光，不能用开发成绩代替论文级确认。
+[R165 分时目标](integration_20261230/vote/CLOSEOUT.md)、[R166 等量重排](lean_factor_20261231/grid/CLOSEOUT.md)、[R167 实际重组](lean_factor_20261231/remix/CLOSEOUT.md)均只有 001 支持，三项 NO_SIGNAL 保留。同一设置的 Factor 重训复现相同预测，不能增加独立人数。仅看旧 0、1，相对本地两层 TCFormer，训练参数少约九成，精度 +0.35 / −0.23 点且各自随种子变号，A02、B01 两次均落后。[真实单条推断](lean_factor_20261231/reappraisal/REPLAY.md)中等价改写的本机中位时延均值为 0.389 / 0.336 毫秒，低于两层参照。更小的 SimSR 在 004 原图上更快，改写后排序反转。[成文对照](lean_factor_20261231/reappraisal/BENCHMARKS.md)与[复盘](lean_factor_20261231/reappraisal/READOUT.md)支持停止重复换供体，保留实际对手与最坏个人。两库已反复曝光，不能用开发成绩代替论文级确认。
 
 [R169 的单视图 EEGNet](lean_factor_20261231/compact/CLOSEOUT.md)只换训练目标，001 对普通训练和波形重组各多 5.826、2.180 点，两项都九人均值全正。004 对普通训练多 2.063 点，对波形重组只多 0.231 点且种子反向，NO_SIGNAL。[等行比较](lean_factor_20261231/compact/CONFIGURATIONS.md)显示该模型对本地两层 TCFormer 低 9.529 / 1.900 点。训练目标的四类收益已有第二种主干支持，完整方法仍保留 Lean。两次主干试验没有独立人员。
 
@@ -249,6 +249,8 @@ S 和 S0 不同，F 和 F0 不同。这里的 A 是实验名，和共享工作�
 
 ## 已检验解释和关闭边界
 
+- **完整 Lean + Factor 的适用范围。** [R175 原判](mvcnet-md5-cuescale-v1-cost1_decision.yaml)关闭当前双库保效实例。停止靠追加种子、延长训练或弱化未标记保护救判。对微型对手有条件的容量增量不解除强对照风险。保留[成文复盘](lean_factor_20261231/PAPER_CASE.md)与[扩大前总览](lean_factor_20261231/CU_before_175.md)。一次 [agy 方案反驳](lean_factor_20261231/performance/review/DISPOSITION.md)已使用，未审结果，其余暂停，无正式 Claim。
+
 - **逐试次训练分配。** [径向实例](mvcnet-raw-ce-radius-002-development-v1_decision.yaml)失败，旧控制的局部优势促成了后续比较。[001 与 Zhou](allocation_transfer_20261216/CLOSEOUT.md)一度有组合信号，随后[新种子复核](allocation_rms_20261217/CLOSEOUT.md)对 S0、统一倍率、输入逆 RMS 分别 −0.145、−0.424、−0.241。停止固定逆范数与分配机制。[CVC 梯度](raw_cvc_ce_conflict_002_20261209/CLOSEOUT.md)还表明方向可变时实际传到卷积的量可能很小。
 - **源侧筛除。** [X0 交换](development_v43_20261204/X0_WEB_REVIEW_DISPOSITION_20261205.md)覆盖不足，[P8 选轴](development_v43_20261204/P8_SOURCE_CLOSEOUT.md)未胜必要控制，均未测联合训练效用。近邻插值、时间格风险、困难加权、频移等关到各自实例。[原关闭范围](UNDERSTANDING_CHRONICLE_20261226.md#已检验解释和关闭边界)
 - **保留历史结论。** 原判决中的优效、风险、技术失败、计时待核、对照观察与外审状态按原件解释。局部反证约束已检验的宿主和条件。只有能导出不同可观测预测且旧对照不能回答的问题才值得重访。
@@ -270,8 +272,8 @@ S 和 S0 不同，F 和 F0 不同。这里的 A 是实验名，和共享工作�
 
 **用以下问题重估下一步投入。** [整合分析](../../../_work/mvcnet_integration_20261230/README.md)和[视图监督复核](../../../_work/mvcnet_integration_20261230/view_check/README.md)提供假设与反例。模型、对照和次序由新证据决定，沿用原判与关闭边界。
 
-1. **固定完整方法，增加训练重复后竞争力还有多强？** [R173](lean_factor_20261231/allocation/INTERACTION.md)已限制位置解释。按人比较对两层 TCFormer 和更小的 SimSR 的差距，同时考验两种对手获得同样四视图后能否追平。每项结论受个人退化、未标记试次敏感性、概率损失及成本约束。新增种子不增加独立人员。
-2. **与同窗强方法相比是否真有优势？** [提示后两库的跨人划分](integration_20261230/SCOPE_COST.md)和通用入口旧窗 90/90 一致，但数据文件不同。人员与试次曝光重复。[TCFormer 作者代码](integration_20261230/TCFORMER_REFERENCE.md)的重组池、次数、验证和调度也有差异。[强参照原图](integration_20261230/TCFORMER_COST.md)应按论文用两层，仓库配置为五层。两路原始推断参数与乘加均较少，004 单条 CPU 时间却更长。锁定核心后用同一方法核对跨人和同人跨会话的实际竞争力，按论文需要补个体内比较。各协议分列，不能从排名变化推断专门解决了跨人或跨会话差异。 PM 对历史 B0 +4.22、+4.50，对[同编号两种子 DBConformer](co_simplify_20261228/co1/CO_HISTORY.csv) +4.09、−0.36。[004 的 DB](../../../_work/independent_topics_20261229/F/REPORT.md#L217) 两种子 77.941%、五种子 77.530%，分处 PM 77.584% 两边。[Fixed](co_allocation_20261229/joint/HISTORY.json) 对历史五次仅 +4.306、+0.035。[90 个划分重建](co_allocation_20261229/CO_SPLIT_CHECK.md)与原日志能解释摘要排序差，但旧 DB 无实际下标，批量、增强及更新机会不同。需同协议、同窗和训练机会匹配，[原四秒窗](co_simplify_20261228/source/PROTOCOL_COMPARISON.md)不能对标提示后四秒排名。
+1. **同一推断成本下，额外的训练目标是否值得？** [同人复算](lean_factor_20261231/performance_cost/SOURCE_LATE.md)中，旧 0、1 的 001 普通 Lean 对两层原配方低 2.97 点，加 Factor 后比普通 Lean 多 3.32 点，对强参照只多 0.35 点。004 依次为 −0.49、+0.26、−0.23。对波形重组只有 +1.37 / +0.18。新三次并未重做这两个同图对照。若有新的可区分证据，先检验固定四视图、分路归一化及读出的条件下，局部分差训练能否超过同图实际重组并保住个人表现。把训练编码成本与主干参数分别解释。不能重新按单库过线。
+2. **哪些条件会改变论文竞争力？** [扩大验证](lean_factor_20261231/performance_cost/TABLES.md)已经比较强、小对手及其增强配方。[TCFormer 公开实现](integration_20261230/TCFORMER_REFERENCE.md)的重组池、次数、验证和调度仍有差异。不能跨论文排名。[同窗跨人划分](integration_20261230/SCOPE_COST.md)能扩展协议，不能恢复未见人员。当前把 001 的结果作为四类条件下的研究线索，004 的反例并列。换核、加宽或延长训练须能解释现有证据不能区分的瓶颈。 PM 对历史 B0 +4.22、+4.50，对[同编号两种子 DBConformer](co_simplify_20261228/co1/CO_HISTORY.csv) +4.09、−0.36。[004 的 DB](../../../_work/independent_topics_20261229/F/REPORT.md#L217) 两种子 77.941%、五种子 77.530%，分处 PM 77.584% 两边。[Fixed](co_allocation_20261229/joint/HISTORY.json) 对历史五次仅 +4.306、+0.035。[90 个划分重建](co_allocation_20261229/CO_SPLIT_CHECK.md)与原日志能解释摘要排序差，但旧 DB 无实际下标，批量、增强及更新机会不同。需同协议、同窗和训练机会匹配，[原四秒窗](co_simplify_20261228/source/PROTOCOL_COMPARISON.md)不能对标提示后四秒排名。
 3. **什么设计值得写成贡献？** 用普通细分、简单增强或简化归一化挑战相应解释，查个体代价能否事前预测。 [A06、A07](../../../_work/mvcnet_r142_20261229/PAIRED.png) 在整宽与分组的增强差值都为正，PM 对 S0 却受损，参照不同，病因未定。[近邻](../../../_work/independent_topics_20261229/G/REPORT.md#L80)已有部分参数接受重增强与分支监督。若重新投入，应说明 EEG 变换、标签和约束怎样同时影响最终动作、个人损害与实测资源。[专题 B](../../../_work/independent_topics_20261229/B/REPORT.md)、[专题 E](../../../_work/independent_topics_20261229/E/REPORT.md)只提供对照与分析思路。禁止按已见测试挑人或调权。
 
 ### 现有特征能否联合判别

@@ -30,99 +30,8 @@
     "status": "CLOSED_NO_SIGNAL_EXACT_CONFIGURATION",
     "total_budget_hours": 42
   },
-  "active_round": "mvcnet-md5-cuescale-v1-cost1",
-  "active_run": {
-    "bundle_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-bundle",
-    "compact_mvcnet_v5_history": true,
-    "dispatch_status": "REMOTE_ACCEPTED",
-    "estimated_training_hours": 29.0,
-    "execution_mode": "user_managed",
-    "executor_id": "lab10",
-    "planned_units": 550,
-    "recorded_at": "2027-01-01T16:15:35.913620+00:00",
-    "round_id": "mvcnet-md5-cuescale-v1-cost1",
-    "run_prefix": "2027-01-01_mvcnet_cuescale_lab10_cost1",
-    "transaction_operations": [
-      {
-        "operation": "upload",
-        "recorded_at": "2027-01-01T16:17:04.860172+00:00",
-        "result": {
-          "action": "UPLOADED",
-          "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1"
-        }
-      },
-      {
-        "operation": "launch",
-        "recorded_at": "2027-01-01T16:17:11.786946+00:00",
-        "result": {
-          "action": "SUBMISSION_SENT_NOT_VERIFIED",
-          "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1"
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2027-01-01T16:17:21.117865+00:00",
-        "result": {
-          "action": "RECONCILE_SAME_NODE",
-          "node_id": "qualification",
-          "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
-            "execution_seconds": 6.586756706237793,
-            "queue_seconds": 0.0,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
-            "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
-            "waiting_for_resources": false,
-            "wall_seconds": 6.586756706237793
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2027-01-01T16:19:17.911998+00:00",
-        "result": {
-          "action": "RECONCILE_SAME_NODE",
-          "node_id": "science",
-          "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
-            "execution_seconds": 122.57540488243103,
-            "queue_seconds": 0.7938232421875,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
-            "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
-            "waiting_for_resources": false,
-            "wall_seconds": 123.36922812461853
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2027-01-01T16:42:11.545534+00:00",
-        "result": {
-          "action": "RECONCILE_SAME_NODE",
-          "node_id": "science",
-          "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
-            "execution_seconds": 1496.2335748672485,
-            "queue_seconds": 0.7938232421875,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
-            "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
-            "waiting_for_resources": false,
-            "wall_seconds": 1497.027398109436
-          }
-        }
-      }
-    ]
-  },
+  "active_round": null,
+  "active_run": null,
   "active_run_history": [
     {
       "bundle_id": "2026-11-23_mvcnet_reflectcvc_001_lab10-bundle",
@@ -439013,12 +438922,20 @@
       },
       "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1": {
         "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
-        "queue_seconds": 0.7938232421875,
+        "queue_seconds": 1.9004290103912354,
         "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
         "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx"
       }
     },
-    "round_decisions": [],
+    "round_decisions": [
+      {
+        "decision": "NO_SIGNAL",
+        "decision_record": "ai4s/programs/mvcnet/research/mvcnet-md5-cuescale-v1-cost1_decision.yaml",
+        "evidence_id": "AI4S-MVCNET-mvcnet-md5-cuescale-v1-cost1",
+        "recorded_at": "2027-01-02T07:37:51.981852+00:00",
+        "round_id": "mvcnet-md5-cuescale-v1-cost1"
+      }
+    ],
     "started_at": "2027-01-01T14:55:25.096300+00:00"
   },
   "capacity_rollover_history": [
@@ -888555,6 +888472,292 @@
           }
         ]
       }
+    },
+    {
+      "decision": {
+        "claim_status": "no_paper_claim",
+        "decision": "NO_SIGNAL",
+        "mvcnet_v5_journal": {
+          "analysis_input_sha256": "461831f875354724c4e072af3f65d88bdc988142c4846498a6102c8533ecd55b",
+          "decision_record": "ai4s/programs/mvcnet/research/mvcnet-md5-cuescale-v1-cost1_decision.yaml",
+          "evidence_id": "AI4S-MVCNET-mvcnet-md5-cuescale-v1-cost1",
+          "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+          "sha256": "65aade9fe608dd5ea4dfccc0dacbc28daa272f9e84b007ff56c8c3aafe62e915"
+        },
+        "next_training_authorized": false,
+        "reason": "RISK_STOP",
+        "round_id": "mvcnet-md5-cuescale-v1-cost1",
+        "run_action": "STOP"
+      },
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-md5-cuescale-v1-cost1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-md5-cuescale-v1-cost1",
+      "round_id": "mvcnet-md5-cuescale-v1-cost1",
+      "run": {
+        "bundle_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-bundle",
+        "compact_mvcnet_v5_history": true,
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 29.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 550,
+        "recorded_at": "2027-01-01T16:15:35.913620+00:00",
+        "round_id": "mvcnet-md5-cuescale-v1-cost1",
+        "run_prefix": "2027-01-01_mvcnet_cuescale_lab10_cost1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2027-01-01T16:17:04.860172+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2027-01-01T16:17:11.786946+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-01T16:17:21.117865+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "qualification",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 6.586756706237793,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 6.586756706237793
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-01T16:19:17.911998+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 122.57540488243103,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 123.36922812461853
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-01T16:42:11.545534+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 1496.2335748672485,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 1497.027398109436
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-01T18:15:43.262073+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 7108.128110408783,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 7108.9219336509705
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-01T20:25:23.827328+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 14888.89895248413,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 14889.692775726318
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-01T22:20:56.808867+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 21822.065030813217,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 21822.858854055405
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-02T00:19:46.292335+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 28951.702966451645,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 28952.496789693832
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-02T02:19:43.620219+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 36149.241482019424,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 36150.03530526161
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-02T04:20:15.948841+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 43381.74582409859,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 43382.539647340775
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-02T06:20:43.376593+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 50604.479932546616,
+                "queue_seconds": 0.7938232421875,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 50605.2737557888
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2027-01-02T07:30:24.551852+00:00",
+            "result": {
+              "action": "FETCH_VERIFY_INTAKE",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
+              "timing": {
+                "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+                "execution_seconds": 54743.49218297005,
+                "queue_seconds": 1.9004290103912354,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+                "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 54745.39261198044
+              }
+            }
+          },
+          {
+            "operation": "fetch",
+            "recorded_at": "2027-01-02T07:32:45.881104+00:00",
+            "result": {
+              "analysis_receipt_sha256": "66f1cfa814feef1b2f29278448f0e7fd458d9b36b5de7c32fb0030ff56e099b6",
+              "artifact_manifest_sha256": "cf5f4abb33dbee0df93c5b508512677bde4979818a14370f535a041541b8aa7a",
+              "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+              "full_payload_local": false,
+              "intake_scope": "analysis_v1",
+              "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+              "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+              "transfer_bytes": 318828628,
+              "verified": true
+            }
+          }
+        ]
+      }
     }
   ],
   "continuation_history": [
@@ -891044,10 +891247,3913 @@
     }
   ],
   "last_decision": {
-    "decision": "INVALID",
-    "reason": "engineering transaction failure recorded from metadata-only forensic intake",
-    "role": "invalid_non_scientific_record",
-    "round_id": "mvcnet-md5-cuescale-v1"
+    "claim_status": "no_paper_claim",
+    "decision": "NO_SIGNAL",
+    "mvcnet_multidataset_v5_analysis": {
+      "check_count": 270,
+      "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+      "datasets": {
+        "BNCI2014001": {
+          "by_test_session": {
+            "1test": {
+              "accuracy_pp": {
+                "Factor": 81.13425925925925,
+                "SimFour": 72.20936213991769,
+                "SimSR": 72.60802469135803,
+                "TCFormer2": 80.13117283950618,
+                "TCFormer2Four": 79.21810699588477
+              },
+              "by_person_pp": {
+                "Factor": [
+                  88.6574074074074,
+                  62.73148148148149,
+                  96.52777777777777,
+                  71.99074074074075,
+                  76.9675925925926,
+                  67.01388888888889,
+                  88.31018518518518,
+                  88.54166666666666,
+                  89.4675925925926
+                ],
+                "SimFour": [
+                  81.13425925925925,
+                  54.166666666666664,
+                  91.08796296296296,
+                  62.26851851851851,
+                  64.69907407407408,
+                  58.91203703703704,
+                  77.31481481481482,
+                  81.94444444444443,
+                  78.3564814814815
+                ],
+                "SimSR": [
+                  82.29166666666666,
+                  55.90277777777778,
+                  90.27777777777777,
+                  55.32407407407408,
+                  69.67592592592592,
+                  54.166666666666664,
+                  81.82870370370371,
+                  80.67129629629629,
+                  83.33333333333334
+                ],
+                "TCFormer2": [
+                  86.80555555555554,
+                  65.27777777777779,
+                  93.86574074074075,
+                  78.81944444444446,
+                  71.875,
+                  65.39351851851852,
+                  87.38425925925925,
+                  84.6064814814815,
+                  87.15277777777779
+                ],
+                "TCFormer2Four": [
+                  84.83796296296296,
+                  60.06944444444445,
+                  91.43518518518518,
+                  77.8935185185185,
+                  79.2824074074074,
+                  65.27777777777779,
+                  87.15277777777777,
+                  83.2175925925926,
+                  83.79629629629629
+                ]
+              },
+              "trials_by_person": [
+                288,
+                288,
+                288,
+                288,
+                288,
+                288,
+                288,
+                288,
+                288
+              ]
+            }
+          },
+          "candidate_reference": {
+            "by_person_pp": [
+              1.8518518518518514,
+              -2.5462962962962963,
+              2.662037037037037,
+              -6.828703703703703,
+              5.092592592592593,
+              1.6203703703703702,
+              0.9259259259259256,
+              3.935185185185185,
+              2.314814814814815
+            ],
+            "by_seed_pp": [
+              0.1929012345679012,
+              1.8132716049382718,
+              1.0030864197530862
+            ],
+            "fixed_trial_seed": 793,
+            "harmed": 1,
+            "left": "Factor",
+            "lost_trial_seed": 715,
+            "mean_pp": 1.0030864197530862,
+            "person_seed_pp": [
+              [
+                -1.3888888888888888,
+                9.722222222222221,
+                -2.7777777777777777
+              ],
+              [
+                4.166666666666667,
+                -3.8194444444444446,
+                -7.986111111111111
+              ],
+              [
+                1.0416666666666667,
+                3.4722222222222223,
+                3.4722222222222223
+              ],
+              [
+                -8.333333333333334,
+                -8.680555555555555,
+                -3.4722222222222223
+              ],
+              [
+                4.513888888888889,
+                8.333333333333334,
+                2.4305555555555554
+              ],
+              [
+                -2.0833333333333335,
+                8.680555555555555,
+                -1.7361111111111112
+              ],
+              [
+                -5.555555555555555,
+                -3.4722222222222223,
+                11.805555555555555
+              ],
+              [
+                5.902777777777778,
+                1.0416666666666667,
+                4.861111111111111
+              ],
+              [
+                3.4722222222222223,
+                1.0416666666666667,
+                2.4305555555555554
+              ]
+            ],
+            "right": "TCFormer2",
+            "risk_pass": true,
+            "severe": 0,
+            "wins": 7
+          },
+          "controls": {
+            "SimFour": {
+              "candidate_control": {
+                "by_person_pp": [
+                  7.523148148148149,
+                  8.564814814814815,
+                  5.439814814814814,
+                  9.722222222222221,
+                  12.268518518518519,
+                  8.101851851851851,
+                  10.995370370370372,
+                  6.597222222222222,
+                  11.111111111111112
+                ],
+                "by_seed_pp": [
+                  9.220679012345677,
+                  8.680555555555555,
+                  8.873456790123457
+                ],
+                "fixed_trial_seed": 1159,
+                "harmed": 0,
+                "left": "Factor",
+                "lost_trial_seed": 465,
+                "mean_pp": 8.924897119341564,
+                "person_seed_pp": [
+                  [
+                    4.166666666666667,
+                    11.11111111111111,
+                    7.291666666666667
+                  ],
+                  [
+                    11.805555555555555,
+                    9.027777777777779,
+                    4.861111111111111
+                  ],
+                  [
+                    3.4722222222222223,
+                    6.597222222222222,
+                    6.25
+                  ],
+                  [
+                    9.722222222222221,
+                    9.722222222222221,
+                    9.722222222222221
+                  ],
+                  [
+                    14.930555555555555,
+                    8.680555555555555,
+                    13.194444444444445
+                  ],
+                  [
+                    13.541666666666666,
+                    5.902777777777778,
+                    4.861111111111111
+                  ],
+                  [
+                    8.333333333333334,
+                    10.76388888888889,
+                    13.88888888888889
+                  ],
+                  [
+                    7.638888888888889,
+                    5.555555555555555,
+                    6.597222222222222
+                  ],
+                  [
+                    9.375,
+                    10.76388888888889,
+                    13.194444444444445
+                  ]
+                ],
+                "right": "SimFour",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 9
+              },
+              "control_reference": {
+                "by_person_pp": [
+                  -5.671296296296297,
+                  -11.111111111111109,
+                  -2.7777777777777772,
+                  -16.550925925925927,
+                  -7.1759259259259265,
+                  -6.481481481481481,
+                  -10.069444444444445,
+                  -2.6620370370370368,
+                  -8.796296296296296
+                ],
+                "by_seed_pp": [
+                  -9.027777777777779,
+                  -6.867283950617283,
+                  -7.87037037037037
+                ],
+                "fixed_trial_seed": 671,
+                "harmed": 7,
+                "left": "SimFour",
+                "lost_trial_seed": 1287,
+                "mean_pp": -7.921810699588477,
+                "person_seed_pp": [
+                  [
+                    -5.555555555555555,
+                    -1.3888888888888888,
+                    -10.069444444444445
+                  ],
+                  [
+                    -7.638888888888889,
+                    -12.847222222222221,
+                    -12.847222222222221
+                  ],
+                  [
+                    -2.4305555555555554,
+                    -3.125,
+                    -2.7777777777777777
+                  ],
+                  [
+                    -18.055555555555557,
+                    -18.40277777777778,
+                    -13.194444444444445
+                  ],
+                  [
+                    -10.416666666666666,
+                    -0.3472222222222222,
+                    -10.76388888888889
+                  ],
+                  [
+                    -15.625,
+                    2.7777777777777777,
+                    -6.597222222222222
+                  ],
+                  [
+                    -13.88888888888889,
+                    -14.23611111111111,
+                    -2.0833333333333335
+                  ],
+                  [
+                    -1.7361111111111112,
+                    -4.513888888888889,
+                    -1.7361111111111112
+                  ],
+                  [
+                    -5.902777777777778,
+                    -9.722222222222221,
+                    -10.76388888888889
+                  ]
+                ],
+                "right": "TCFormer2",
+                "risk_pass": false,
+                "severe": 3,
+                "wins": 0
+              }
+            },
+            "SimSR": {
+              "candidate_control": {
+                "by_person_pp": [
+                  6.3657407407407405,
+                  6.828703703703703,
+                  6.25,
+                  16.666666666666668,
+                  7.291666666666667,
+                  12.847222222222223,
+                  6.481481481481481,
+                  7.87037037037037,
+                  6.1342592592592595
+                ],
+                "by_seed_pp": [
+                  9.49074074074074,
+                  9.182098765432098,
+                  6.905864197530864
+                ],
+                "fixed_trial_seed": 1193,
+                "harmed": 0,
+                "left": "Factor",
+                "lost_trial_seed": 530,
+                "mean_pp": 8.526234567901234,
+                "person_seed_pp": [
+                  [
+                    8.333333333333334,
+                    7.638888888888889,
+                    3.125
+                  ],
+                  [
+                    10.416666666666666,
+                    11.458333333333334,
+                    -1.3888888888888888
+                  ],
+                  [
+                    6.944444444444445,
+                    6.25,
+                    5.555555555555555
+                  ],
+                  [
+                    18.055555555555557,
+                    16.319444444444443,
+                    15.625
+                  ],
+                  [
+                    10.069444444444445,
+                    4.861111111111111,
+                    6.944444444444445
+                  ],
+                  [
+                    15.972222222222221,
+                    14.930555555555555,
+                    7.638888888888889
+                  ],
+                  [
+                    -0.3472222222222222,
+                    10.416666666666666,
+                    9.375
+                  ],
+                  [
+                    10.416666666666666,
+                    4.513888888888889,
+                    8.680555555555555
+                  ],
+                  [
+                    5.555555555555555,
+                    6.25,
+                    6.597222222222222
+                  ]
+                ],
+                "right": "SimSR",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 9
+              },
+              "control_reference": {
+                "by_person_pp": [
+                  -4.513888888888888,
+                  -9.375,
+                  -3.5879629629629632,
+                  -23.49537037037037,
+                  -2.199074074074074,
+                  -11.226851851851853,
+                  -5.5555555555555545,
+                  -3.9351851851851856,
+                  -3.819444444444444
+                ],
+                "by_seed_pp": [
+                  -9.297839506172838,
+                  -7.368827160493827,
+                  -5.902777777777777
+                ],
+                "fixed_trial_seed": 552,
+                "harmed": 4,
+                "left": "SimSR",
+                "lost_trial_seed": 1137,
+                "mean_pp": -7.523148148148148,
+                "person_seed_pp": [
+                  [
+                    -9.722222222222221,
+                    2.0833333333333335,
+                    -5.902777777777778
+                  ],
+                  [
+                    -6.25,
+                    -15.277777777777779,
+                    -6.597222222222222
+                  ],
+                  [
+                    -5.902777777777778,
+                    -2.7777777777777777,
+                    -2.0833333333333335
+                  ],
+                  [
+                    -26.38888888888889,
+                    -25.0,
+                    -19.09722222222222
+                  ],
+                  [
+                    -5.555555555555555,
+                    3.4722222222222223,
+                    -4.513888888888889
+                  ],
+                  [
+                    -18.055555555555557,
+                    -6.25,
+                    -9.375
+                  ],
+                  [
+                    -5.208333333333333,
+                    -13.88888888888889,
+                    2.4305555555555554
+                  ],
+                  [
+                    -4.513888888888889,
+                    -3.4722222222222223,
+                    -3.8194444444444446
+                  ],
+                  [
+                    -2.0833333333333335,
+                    -5.208333333333333,
+                    -4.166666666666667
+                  ]
+                ],
+                "right": "TCFormer2",
+                "risk_pass": false,
+                "severe": 2,
+                "wins": 0
+              }
+            },
+            "TCFormer2Four": {
+              "candidate_control": {
+                "by_person_pp": [
+                  3.819444444444444,
+                  2.6620370370370368,
+                  5.092592592592593,
+                  -5.902777777777778,
+                  -2.314814814814815,
+                  1.736111111111111,
+                  1.1574074074074077,
+                  5.3240740740740735,
+                  5.671296296296297
+                ],
+                "by_seed_pp": [
+                  2.006172839506173,
+                  3.0478395061728403,
+                  0.6944444444444444
+                ],
+                "fixed_trial_seed": 815,
+                "harmed": 1,
+                "left": "Factor",
+                "lost_trial_seed": 666,
+                "mean_pp": 1.9161522633744856,
+                "person_seed_pp": [
+                  [
+                    5.555555555555555,
+                    4.166666666666667,
+                    1.7361111111111112
+                  ],
+                  [
+                    -1.0416666666666667,
+                    6.25,
+                    2.7777777777777777
+                  ],
+                  [
+                    4.861111111111111,
+                    4.861111111111111,
+                    5.555555555555555
+                  ],
+                  [
+                    -4.861111111111111,
+                    -5.208333333333333,
+                    -7.638888888888889
+                  ],
+                  [
+                    0.6944444444444444,
+                    -3.125,
+                    -4.513888888888889
+                  ],
+                  [
+                    2.4305555555555554,
+                    2.7777777777777777,
+                    0.0
+                  ],
+                  [
+                    -3.8194444444444446,
+                    9.027777777777779,
+                    -1.7361111111111112
+                  ],
+                  [
+                    6.25,
+                    3.8194444444444446,
+                    5.902777777777778
+                  ],
+                  [
+                    7.986111111111111,
+                    4.861111111111111,
+                    4.166666666666667
+                  ]
+                ],
+                "right": "TCFormer2Four",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 7
+              },
+              "control_reference": {
+                "by_person_pp": [
+                  -1.9675925925925928,
+                  -5.208333333333333,
+                  -2.430555555555556,
+                  -0.9259259259259259,
+                  7.407407407407407,
+                  -0.11574074074074092,
+                  -0.23148148148148154,
+                  -1.388888888888889,
+                  -3.3564814814814814
+                ],
+                "by_seed_pp": [
+                  -1.8132716049382713,
+                  -1.2345679012345678,
+                  0.3086419753086421
+                ],
+                "fixed_trial_seed": 717,
+                "harmed": 1,
+                "left": "TCFormer2Four",
+                "lost_trial_seed": 788,
+                "mean_pp": -0.9130658436213993,
+                "person_seed_pp": [
+                  [
+                    -6.944444444444445,
+                    5.555555555555555,
+                    -4.513888888888889
+                  ],
+                  [
+                    5.208333333333333,
+                    -10.069444444444445,
+                    -10.76388888888889
+                  ],
+                  [
+                    -3.8194444444444446,
+                    -1.3888888888888888,
+                    -2.0833333333333335
+                  ],
+                  [
+                    -3.4722222222222223,
+                    -3.4722222222222223,
+                    4.166666666666667
+                  ],
+                  [
+                    3.8194444444444446,
+                    11.458333333333334,
+                    6.944444444444445
+                  ],
+                  [
+                    -4.513888888888889,
+                    5.902777777777778,
+                    -1.7361111111111112
+                  ],
+                  [
+                    -1.7361111111111112,
+                    -12.5,
+                    13.541666666666666
+                  ],
+                  [
+                    -0.3472222222222222,
+                    -2.7777777777777777,
+                    -1.0416666666666667
+                  ],
+                  [
+                    -4.513888888888889,
+                    -3.8194444444444446,
+                    -1.7361111111111112
+                  ]
+                ],
+                "right": "TCFormer2",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 1
+              }
+            }
+          },
+          "development_review": {
+            "flags": [],
+            "scope": "CURRENT_ONLY",
+            "single_class": [],
+            "status": "NO_EXACT_ALERT",
+            "training_health": {
+              "Factor": {
+                "selected": {
+                  "gradient_l2": 5.442323834807785,
+                  "train_acc": 0.9748792270531402,
+                  "train_loss": 0.1859257935408365,
+                  "val_acc": 0.9054916985951468,
+                  "val_ce_original": 0.35105587183325376
+                },
+                "selected_epoch_median": 448.0,
+                "spikes": {
+                  "fit-Factor-BNCI2014001-seed2-outer2": {
+                    "train_loss": [],
+                    "val_ce_original": [
+                      252
+                    ]
+                  }
+                },
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 2.220508983841649,
+                    "train_acc": 0.47080515297906594,
+                    "train_loss": 1.2739036788543063,
+                    "val_acc": 0.32701149425287357,
+                    "val_ce_original": 1.3723676279739099
+                  },
+                  "11-20": {
+                    "gradient_l2": 2.9523023658328587,
+                    "train_acc": 0.6599516908212562,
+                    "train_loss": 1.0680946792165438,
+                    "val_acc": 0.5645593869731802,
+                    "val_ce_original": 1.1756826021053173
+                  },
+                  "21-30": {
+                    "gradient_l2": 3.823387549100098,
+                    "train_acc": 0.7360547504025765,
+                    "train_loss": 0.9127916596002049,
+                    "val_acc": 0.6864623243933589,
+                    "val_ce_original": 0.9307072809448949
+                  },
+                  "241-250": {
+                    "gradient_l2": 6.153921341013025,
+                    "train_acc": 0.9480354267310789,
+                    "train_loss": 0.2876543856329388,
+                    "val_acc": 0.8472541507024266,
+                    "val_ce_original": 0.4298183542158868
+                  },
+                  "481-490": {
+                    "gradient_l2": 4.871204160540192,
+                    "train_acc": 0.9776167471819645,
+                    "train_loss": 0.1716899458370689,
+                    "val_acc": 0.8606641123882502,
+                    "val_ce_original": 0.39365564910350026
+                  },
+                  "491-500": {
+                    "gradient_l2": 4.6756930929643135,
+                    "train_acc": 0.9789049919484702,
+                    "train_loss": 0.16617223834791392,
+                    "val_acc": 0.8599616858237548,
+                    "val_ce_original": 0.3890127435740497
+                  },
+                  "81-90": {
+                    "gradient_l2": 6.034207653999329,
+                    "train_acc": 0.8700161030595814,
+                    "train_loss": 0.5325439851869036,
+                    "val_acc": 0.8024904214559387,
+                    "val_ce_original": 0.5903535188348206
+                  },
+                  "91-100": {
+                    "gradient_l2": 6.250424390368992,
+                    "train_acc": 0.8790338164251208,
+                    "train_loss": 0.5061065856505323,
+                    "val_acc": 0.8083652618135376,
+                    "val_ce_original": 0.5646770147813691
+                  }
+                }
+              },
+              "SimFour": {
+                "selected": {
+                  "gradient_l2": 3.0234730685198747,
+                  "train_acc": 0.8677938808373591,
+                  "train_loss": 0.3996489035586516,
+                  "val_acc": 0.8416347381864624,
+                  "val_ce_original": 0.5385330501529906
+                },
+                "selected_epoch_median": 431.0,
+                "spikes": {},
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 0.7360381859320181,
+                    "train_acc": 0.30365539452495977,
+                    "train_loss": 1.378932832347022,
+                    "val_acc": 0.3280970625798212,
+                    "val_ce_original": 1.3611524745270058
+                  },
+                  "11-20": {
+                    "gradient_l2": 0.8239685032102797,
+                    "train_acc": 0.41721417069243155,
+                    "train_loss": 1.2592193412560004,
+                    "val_acc": 0.4530012771392081,
+                    "val_ce_original": 1.2383252792888215
+                  },
+                  "21-30": {
+                    "gradient_l2": 0.9996289557880823,
+                    "train_acc": 0.5103059581320452,
+                    "train_loss": 1.13185693991405,
+                    "val_acc": 0.533397190293742,
+                    "val_ce_original": 1.1021006012404408
+                  },
+                  "241-250": {
+                    "gradient_l2": 2.7227846542994176,
+                    "train_acc": 0.8467632850241544,
+                    "train_loss": 0.46161374560798757,
+                    "val_acc": 0.7695402298850575,
+                    "val_ce_original": 0.5977469350452776
+                  },
+                  "481-490": {
+                    "gradient_l2": 3.123240008619097,
+                    "train_acc": 0.8882769726247987,
+                    "train_loss": 0.35493019659210134,
+                    "val_acc": 0.7899744572158366,
+                    "val_ce_original": 0.5849157876162617
+                  },
+                  "491-500": {
+                    "gradient_l2": 3.114194768004947,
+                    "train_acc": 0.891900161030596,
+                    "train_loss": 0.34980677555625633,
+                    "val_acc": 0.7904853128991062,
+                    "val_ce_original": 0.5817127746012476
+                  },
+                  "81-90": {
+                    "gradient_l2": 1.9699220657348635,
+                    "train_acc": 0.7230917874396134,
+                    "train_loss": 0.7538429022939117,
+                    "val_acc": 0.6858876117496806,
+                    "val_ce_original": 0.7577573213312361
+                  },
+                  "91-100": {
+                    "gradient_l2": 2.0354513899043756,
+                    "train_acc": 0.7390821256038648,
+                    "train_loss": 0.7138829310321145,
+                    "val_acc": 0.7064495530012771,
+                    "val_ce_original": 0.7271213505555082
+                  }
+                }
+              },
+              "SimSR": {
+                "selected": {
+                  "gradient_l2": 3.3571765422821045,
+                  "train_acc": 0.9056360708534621,
+                  "train_loss": 0.23969969436250352,
+                  "val_acc": 0.8422733077905492,
+                  "val_ce_original": 0.5773263805442386
+                },
+                "selected_epoch_median": 397.0,
+                "spikes": {},
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 0.8820795794328053,
+                    "train_acc": 0.3364251207729469,
+                    "train_loss": 1.3476536876625487,
+                    "val_acc": 0.34955300127713923,
+                    "val_ce_original": 1.3467698565235846
+                  },
+                  "11-20": {
+                    "gradient_l2": 1.15640252078021,
+                    "train_acc": 0.4930434782608696,
+                    "train_loss": 1.1514017678521298,
+                    "val_acc": 0.49106002554278416,
+                    "val_ce_original": 1.1791839615062432
+                  },
+                  "21-30": {
+                    "gradient_l2": 1.4011928867410732,
+                    "train_acc": 0.5976811594202899,
+                    "train_loss": 0.9383360780499601,
+                    "val_acc": 0.5595785440613026,
+                    "val_ce_original": 1.015303737145883
+                  },
+                  "241-250": {
+                    "gradient_l2": 2.9730718458140335,
+                    "train_acc": 0.8977938808373592,
+                    "train_loss": 0.25235547527532887,
+                    "val_acc": 0.7767560664112388,
+                    "val_ce_original": 0.6545077319498414
+                  },
+                  "481-490": {
+                    "gradient_l2": 3.02317434725938,
+                    "train_acc": 0.9333333333333333,
+                    "train_loss": 0.17336401537543647,
+                    "val_acc": 0.7953384418901662,
+                    "val_ce_original": 0.6683849886335708
+                  },
+                  "491-500": {
+                    "gradient_l2": 3.1186668069274335,
+                    "train_acc": 0.9324959742351048,
+                    "train_loss": 0.17044630413530049,
+                    "val_acc": 0.7957854406130268,
+                    "val_ce_original": 0.671716697955573
+                  },
+                  "81-90": {
+                    "gradient_l2": 2.7061083082799553,
+                    "train_acc": 0.8001288244766506,
+                    "train_loss": 0.4747853976984819,
+                    "val_acc": 0.7190293742017879,
+                    "val_ce_original": 0.7219182812505299
+                  },
+                  "91-100": {
+                    "gradient_l2": 2.7371481769614747,
+                    "train_acc": 0.8115458937198069,
+                    "train_loss": 0.4478967390678547,
+                    "val_acc": 0.7221583652618135,
+                    "val_ce_original": 0.709376123657933
+                  }
+                }
+              },
+              "TCFormer2": {
+                "selected": {
+                  "gradient_l2": 2.127881677062423,
+                  "train_acc": 0.9951690821256038,
+                  "train_loss": 0.10282454132619831,
+                  "val_acc": 0.9118773946360152,
+                  "val_ce_original": 0.36117582464659653
+                },
+                "selected_epoch_median": 318.0,
+                "spikes": {
+                  "fit-TCFormer2-BNCI2014001-seed2-outer6": {
+                    "train_loss": [],
+                    "val_ce_original": [
+                      162
+                    ]
+                  }
+                },
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 2.0247360781387047,
+                    "train_acc": 0.2838486312399356,
+                    "train_loss": 1.383938505914476,
+                    "val_acc": 0.2658365261813537,
+                    "val_ce_original": 1.3874117811520892
+                  },
+                  "11-20": {
+                    "gradient_l2": 1.7606726359438012,
+                    "train_acc": 0.4612721417069243,
+                    "train_loss": 1.2581923564827002,
+                    "val_acc": 0.336015325670498,
+                    "val_ce_original": 1.3402767375663471
+                  },
+                  "21-30": {
+                    "gradient_l2": 2.0121320918754293,
+                    "train_acc": 0.6281320450885667,
+                    "train_loss": 1.0308063728941812,
+                    "val_acc": 0.4932950191570881,
+                    "val_ce_original": 1.1279465108006088
+                  },
+                  "241-250": {
+                    "gradient_l2": 2.251933890581131,
+                    "train_acc": 0.9963768115942029,
+                    "train_loss": 0.09925234106334821,
+                    "val_acc": 0.8462324393358878,
+                    "val_ce_original": 0.41118750980606794
+                  },
+                  "481-490": {
+                    "gradient_l2": 1.577734448512395,
+                    "train_acc": 0.9993236714975844,
+                    "train_loss": 0.06587486872794451,
+                    "val_acc": 0.8675606641123882,
+                    "val_ce_original": 0.36298815646657245
+                  },
+                  "491-500": {
+                    "gradient_l2": 1.5685771301940634,
+                    "train_acc": 0.9992109500805152,
+                    "train_loss": 0.06560923933327474,
+                    "val_acc": 0.8675606641123882,
+                    "val_ce_original": 0.3629286137444001
+                  },
+                  "81-90": {
+                    "gradient_l2": 3.3595491996517888,
+                    "train_acc": 0.9458937198067633,
+                    "train_loss": 0.32334059326461073,
+                    "val_acc": 0.7720306513409961,
+                    "val_ce_original": 0.6052282288118646
+                  },
+                  "91-100": {
+                    "gradient_l2": 3.2052179853121436,
+                    "train_acc": 0.9574074074074075,
+                    "train_loss": 0.2824102547916549,
+                    "val_acc": 0.7847381864623243,
+                    "val_ce_original": 0.5786974392555378
+                  }
+                }
+              },
+              "TCFormer2Four": {
+                "selected": {
+                  "gradient_l2": 2.3525602883762784,
+                  "train_acc": 0.9859903381642512,
+                  "train_loss": 0.15567766461107466,
+                  "val_acc": 0.8978288633461047,
+                  "val_ce_original": 0.38040515973612116
+                },
+                "selected_epoch_median": 311.0,
+                "spikes": {
+                  "fit-TCFormer2Four-BNCI2014001-seed3-outer6": {
+                    "train_loss": [],
+                    "val_ce_original": [
+                      86
+                    ]
+                  }
+                },
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 1.4153601209322613,
+                    "train_acc": 0.26595813204508856,
+                    "train_loss": 1.3912713806938242,
+                    "val_acc": 0.2706257982120051,
+                    "val_ce_original": 1.3816231078571743
+                  },
+                  "11-20": {
+                    "gradient_l2": 1.2337907866195397,
+                    "train_acc": 0.39207729468599034,
+                    "train_loss": 1.2780076112460208,
+                    "val_acc": 0.4001277139208174,
+                    "val_ce_original": 1.2576694726943969
+                  },
+                  "21-30": {
+                    "gradient_l2": 1.5418741899508017,
+                    "train_acc": 0.5352979066022544,
+                    "train_loss": 1.083066213682846,
+                    "val_acc": 0.5102809706257981,
+                    "val_ce_original": 1.0965269408844136
+                  },
+                  "241-250": {
+                    "gradient_l2": 2.3989805919152722,
+                    "train_acc": 0.9832689210950081,
+                    "train_loss": 0.16882091323948567,
+                    "val_acc": 0.8424010217113663,
+                    "val_ce_original": 0.4357919314117343
+                  },
+                  "481-490": {
+                    "gradient_l2": 1.807806319219095,
+                    "train_acc": 0.9930756843800322,
+                    "train_loss": 0.11311118480645949,
+                    "val_acc": 0.85874840357599,
+                    "val_ce_original": 0.394630899997773
+                  },
+                  "491-500": {
+                    "gradient_l2": 1.767176052596834,
+                    "train_acc": 0.9934782608695654,
+                    "train_loss": 0.11261698608114212,
+                    "val_acc": 0.8588761174968071,
+                    "val_ce_original": 0.39488291461710573
+                  },
+                  "81-90": {
+                    "gradient_l2": 3.0353462166256375,
+                    "train_acc": 0.879806763285024,
+                    "train_loss": 0.47127489706984277,
+                    "val_acc": 0.7586845466155813,
+                    "val_ce_original": 0.6445331809697328
+                  },
+                  "91-100": {
+                    "gradient_l2": 3.013946138929438,
+                    "train_acc": 0.9009661835748792,
+                    "train_loss": 0.42276332437716146,
+                    "val_acc": 0.775478927203065,
+                    "val_ce_original": 0.6036347773891907
+                  }
+                }
+              }
+            }
+          },
+          "direction": true,
+          "parameter_saving_pct": 89.0567977383706,
+          "required_comparators": [
+            "TCFormer2",
+            "TCFormer2Four"
+          ],
+          "retention_and_tiny_gain": false,
+          "reversal": false,
+          "risk_pass": false,
+          "scale": {
+            "contrasts": {
+              "SimFour": {
+                "full": {
+                  "by_person_pp": [
+                    7.523148148148149,
+                    8.564814814814815,
+                    5.439814814814814,
+                    9.722222222222221,
+                    12.268518518518519,
+                    8.101851851851851,
+                    10.995370370370372,
+                    6.597222222222222,
+                    11.111111111111112
+                  ],
+                  "by_seed_pp": [
+                    9.220679012345677,
+                    8.680555555555555,
+                    8.873456790123457
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [],
+                  "mean_pp": 8.924897119341564,
+                  "person_seed_pp": [
+                    [
+                      4.166666666666667,
+                      11.11111111111111,
+                      7.291666666666667
+                    ],
+                    [
+                      11.805555555555555,
+                      9.027777777777779,
+                      4.861111111111111
+                    ],
+                    [
+                      3.4722222222222223,
+                      6.597222222222222,
+                      6.25
+                    ],
+                    [
+                      9.722222222222221,
+                      9.722222222222221,
+                      9.722222222222221
+                    ],
+                    [
+                      14.930555555555555,
+                      8.680555555555555,
+                      13.194444444444445
+                    ],
+                    [
+                      13.541666666666666,
+                      5.902777777777778,
+                      4.861111111111111
+                    ],
+                    [
+                      8.333333333333334,
+                      10.76388888888889,
+                      13.88888888888889
+                    ],
+                    [
+                      7.638888888888889,
+                      5.555555555555555,
+                      6.597222222222222
+                    ],
+                    [
+                      9.375,
+                      10.76388888888889,
+                      13.194444444444445
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                },
+                "nll_gap": -0.21595486932781904,
+                "nll_warning": false,
+                "saving_pct": -361.822125813449,
+                "support": true,
+                "unmarked": {
+                  "by_person_pp": [
+                    7.117437722419929,
+                    8.716136631330977,
+                    4.761904761904762,
+                    9.941520467836257,
+                    12.198067632850242,
+                    7.7519379844961245,
+                    11.793020457280386,
+                    6.150061500615006,
+                    11.48989898989899
+                  ],
+                  "by_seed_pp": [
+                    9.038036623971538,
+                    9.106162694189218,
+                    8.495796064716803
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [],
+                  "mean_pp": 8.879998460959188,
+                  "person_seed_pp": [
+                    [
+                      3.5587188612099645,
+                      11.387900355871887,
+                      6.405693950177936
+                    ],
+                    [
+                      12.014134275618375,
+                      9.187279151943462,
+                      4.946996466431095
+                    ],
+                    [
+                      2.5641025641025643,
+                      6.593406593406593,
+                      5.128205128205129
+                    ],
+                    [
+                      9.649122807017545,
+                      11.842105263157896,
+                      8.333333333333334
+                    ],
+                    [
+                      15.217391304347826,
+                      8.333333333333334,
+                      13.043478260869565
+                    ],
+                    [
+                      12.093023255813954,
+                      6.511627906976744,
+                      4.651162790697675
+                    ],
+                    [
+                      9.386281588447654,
+                      11.191335740072201,
+                      14.8014440433213
+                    ],
+                    [
+                      7.011070110701107,
+                      5.166051660516605,
+                      6.273062730627307
+                    ],
+                    [
+                      9.848484848484848,
+                      11.742424242424242,
+                      12.878787878787879
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                }
+              },
+              "SimSR": {
+                "full": {
+                  "by_person_pp": [
+                    6.3657407407407405,
+                    6.828703703703703,
+                    6.25,
+                    16.666666666666668,
+                    7.291666666666667,
+                    12.847222222222223,
+                    6.481481481481481,
+                    7.87037037037037,
+                    6.1342592592592595
+                  ],
+                  "by_seed_pp": [
+                    9.49074074074074,
+                    9.182098765432098,
+                    6.905864197530864
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [],
+                  "mean_pp": 8.526234567901234,
+                  "person_seed_pp": [
+                    [
+                      8.333333333333334,
+                      7.638888888888889,
+                      3.125
+                    ],
+                    [
+                      10.416666666666666,
+                      11.458333333333334,
+                      -1.3888888888888888
+                    ],
+                    [
+                      6.944444444444445,
+                      6.25,
+                      5.555555555555555
+                    ],
+                    [
+                      18.055555555555557,
+                      16.319444444444443,
+                      15.625
+                    ],
+                    [
+                      10.069444444444445,
+                      4.861111111111111,
+                      6.944444444444445
+                    ],
+                    [
+                      15.972222222222221,
+                      14.930555555555555,
+                      7.638888888888889
+                    ],
+                    [
+                      -0.3472222222222222,
+                      10.416666666666666,
+                      9.375
+                    ],
+                    [
+                      10.416666666666666,
+                      4.513888888888889,
+                      8.680555555555555
+                    ],
+                    [
+                      5.555555555555555,
+                      6.25,
+                      6.597222222222222
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                },
+                "nll_gap": -0.3135550190107902,
+                "nll_warning": false,
+                "saving_pct": -361.822125813449,
+                "support": true,
+                "unmarked": {
+                  "by_person_pp": [
+                    6.2870699881376035,
+                    6.831566548881038,
+                    6.105006105006105,
+                    15.643274853801168,
+                    6.763285024154588,
+                    13.333333333333334,
+                    7.340553549939831,
+                    7.626076260762608,
+                    6.313131313131312
+                  ],
+                  "by_seed_pp": [
+                    9.518687419682811,
+                    9.072206304339765,
+                    6.8235386016932855
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [],
+                  "mean_pp": 8.471477441905286,
+                  "person_seed_pp": [
+                    [
+                      8.185053380782918,
+                      7.473309608540926,
+                      3.202846975088968
+                    ],
+                    [
+                      10.60070671378092,
+                      11.66077738515901,
+                      -1.7667844522968197
+                    ],
+                    [
+                      6.95970695970696,
+                      6.227106227106227,
+                      5.128205128205129
+                    ],
+                    [
+                      16.666666666666668,
+                      15.350877192982455,
+                      14.912280701754385
+                    ],
+                    [
+                      10.144927536231885,
+                      3.9855072463768115,
+                      6.159420289855072
+                    ],
+                    [
+                      16.74418604651163,
+                      14.883720930232558,
+                      8.372093023255815
+                    ],
+                    [
+                      0.7220216606498195,
+                      11.191335740072201,
+                      10.108303249097473
+                    ],
+                    [
+                      9.96309963099631,
+                      4.059040590405904,
+                      8.85608856088561
+                    ],
+                    [
+                      5.681818181818182,
+                      6.818181818181818,
+                      6.4393939393939394
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                }
+              },
+              "TCFormer2": {
+                "full": {
+                  "by_person_pp": [
+                    1.8518518518518514,
+                    -2.5462962962962963,
+                    2.662037037037037,
+                    -6.828703703703703,
+                    5.092592592592593,
+                    1.6203703703703702,
+                    0.9259259259259256,
+                    3.935185185185185,
+                    2.314814814814815
+                  ],
+                  "by_seed_pp": [
+                    0.1929012345679012,
+                    1.8132716049382718,
+                    1.0030864197530862
+                  ],
+                  "cases10": [],
+                  "cases8": [
+                    [
+                      3,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ]
+                  ],
+                  "direction": true,
+                  "harmed_outer": [
+                    3
+                  ],
+                  "mean_pp": 1.0030864197530862,
+                  "person_seed_pp": [
+                    [
+                      -1.3888888888888888,
+                      9.722222222222221,
+                      -2.7777777777777777
+                    ],
+                    [
+                      4.166666666666667,
+                      -3.8194444444444446,
+                      -7.986111111111111
+                    ],
+                    [
+                      1.0416666666666667,
+                      3.4722222222222223,
+                      3.4722222222222223
+                    ],
+                    [
+                      -8.333333333333334,
+                      -8.680555555555555,
+                      -3.4722222222222223
+                    ],
+                    [
+                      4.513888888888889,
+                      8.333333333333334,
+                      2.4305555555555554
+                    ],
+                    [
+                      -2.0833333333333335,
+                      8.680555555555555,
+                      -1.7361111111111112
+                    ],
+                    [
+                      -5.555555555555555,
+                      -3.4722222222222223,
+                      11.805555555555555
+                    ],
+                    [
+                      5.902777777777778,
+                      1.0416666666666667,
+                      4.861111111111111
+                    ],
+                    [
+                      3.4722222222222223,
+                      1.0416666666666667,
+                      2.4305555555555554
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                },
+                "nll_gap": 0.006407500758130902,
+                "nll_warning": false,
+                "saving_pct": 89.0567977383706,
+                "support": false,
+                "unmarked": {
+                  "by_person_pp": [
+                    2.0166073546856462,
+                    -2.355712603062426,
+                    2.31990231990232,
+                    -8.187134502923977,
+                    4.106280193236715,
+                    1.2403100775193796,
+                    1.8050541516245489,
+                    4.428044280442805,
+                    1.8939393939393938
+                  ],
+                  "by_seed_pp": [
+                    -0.3219424876552337,
+                    2.133337603427258,
+                    0.6110351060161103
+                  ],
+                  "cases10": [
+                    [
+                      3,
+                      2
+                    ]
+                  ],
+                  "cases8": [
+                    [
+                      1,
+                      4
+                    ],
+                    [
+                      3,
+                      2
+                    ]
+                  ],
+                  "direction": true,
+                  "harmed_outer": [
+                    3
+                  ],
+                  "mean_pp": 0.8074767405960449,
+                  "person_seed_pp": [
+                    [
+                      -0.7117437722419929,
+                      9.9644128113879,
+                      -3.202846975088968
+                    ],
+                    [
+                      4.593639575971731,
+                      -3.5335689045936394,
+                      -8.12720848056537
+                    ],
+                    [
+                      0.7326007326007326,
+                      2.93040293040293,
+                      3.2967032967032965
+                    ],
+                    [
+                      -10.526315789473685,
+                      -7.456140350877193,
+                      -6.578947368421052
+                    ],
+                    [
+                      3.9855072463768115,
+                      6.521739130434782,
+                      1.8115942028985508
+                    ],
+                    [
+                      -5.5813953488372094,
+                      10.69767441860465,
+                      -1.3953488372093024
+                    ],
+                    [
+                      -4.693140794223827,
+                      -2.527075812274368,
+                      12.635379061371841
+                    ],
+                    [
+                      6.273062730627307,
+                      1.845018450184502,
+                      5.166051660516605
+                    ],
+                    [
+                      3.0303030303030303,
+                      0.7575757575757576,
+                      1.893939393939394
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": false,
+                  "severe_outer": [],
+                  "support": false
+                }
+              },
+              "TCFormer2Four": {
+                "full": {
+                  "by_person_pp": [
+                    3.819444444444444,
+                    2.6620370370370368,
+                    5.092592592592593,
+                    -5.902777777777778,
+                    -2.314814814814815,
+                    1.736111111111111,
+                    1.1574074074074077,
+                    5.3240740740740735,
+                    5.671296296296297
+                  ],
+                  "by_seed_pp": [
+                    2.006172839506173,
+                    3.0478395061728403,
+                    0.6944444444444444
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [
+                    3
+                  ],
+                  "mean_pp": 1.9161522633744856,
+                  "person_seed_pp": [
+                    [
+                      5.555555555555555,
+                      4.166666666666667,
+                      1.7361111111111112
+                    ],
+                    [
+                      -1.0416666666666667,
+                      6.25,
+                      2.7777777777777777
+                    ],
+                    [
+                      4.861111111111111,
+                      4.861111111111111,
+                      5.555555555555555
+                    ],
+                    [
+                      -4.861111111111111,
+                      -5.208333333333333,
+                      -7.638888888888889
+                    ],
+                    [
+                      0.6944444444444444,
+                      -3.125,
+                      -4.513888888888889
+                    ],
+                    [
+                      2.4305555555555554,
+                      2.7777777777777777,
+                      0.0
+                    ],
+                    [
+                      -3.8194444444444446,
+                      9.027777777777779,
+                      -1.7361111111111112
+                    ],
+                    [
+                      6.25,
+                      3.8194444444444446,
+                      5.902777777777778
+                    ],
+                    [
+                      7.986111111111111,
+                      4.861111111111111,
+                      4.166666666666667
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                },
+                "nll_gap": -0.026545409731817182,
+                "nll_warning": false,
+                "saving_pct": 89.0567977383706,
+                "support": false,
+                "unmarked": {
+                  "by_person_pp": [
+                    3.677342823250297,
+                    2.944640753828033,
+                    4.8840048840048835,
+                    -6.578947368421052,
+                    -3.0193236714975846,
+                    0.15503875968992248,
+                    1.5643802647412757,
+                    5.412054120541206,
+                    5.050505050505051
+                  ],
+                  "by_seed_pp": [
+                    1.6945012240479538,
+                    2.7312525718909075,
+                    0.27081140960848266
+                  ],
+                  "cases10": [
+                    [
+                      3,
+                      4
+                    ]
+                  ],
+                  "cases8": [
+                    [
+                      3,
+                      4
+                    ]
+                  ],
+                  "direction": true,
+                  "harmed_outer": [
+                    3
+                  ],
+                  "mean_pp": 1.565521735182448,
+                  "person_seed_pp": [
+                    [
+                      5.338078291814947,
+                      4.270462633451957,
+                      1.4234875444839858
+                    ],
+                    [
+                      -0.7067137809187279,
+                      6.713780918727915,
+                      2.8268551236749118
+                    ],
+                    [
+                      4.395604395604396,
+                      4.761904761904762,
+                      5.4945054945054945
+                    ],
+                    [
+                      -4.385964912280702,
+                      -5.2631578947368425,
+                      -10.087719298245615
+                    ],
+                    [
+                      0.0,
+                      -4.3478260869565215,
+                      -4.7101449275362315
+                    ],
+                    [
+                      0.0,
+                      0.46511627906976744,
+                      0.0
+                    ],
+                    [
+                      -3.2490974729241877,
+                      9.386281588447654,
+                      -1.444043321299639
+                    ],
+                    [
+                      5.904059040590406,
+                      4.428044280442805,
+                      5.904059040590406
+                    ],
+                    [
+                      7.954545454545454,
+                      4.166666666666667,
+                      3.0303030303030303
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": false,
+                  "severe_outer": [],
+                  "support": false
+                }
+              }
+            },
+            "reference_probability_warning": false,
+            "retention": false,
+            "tiny_gain": true,
+            "unmarked_and_total": [
+              [
+                281,
+                288
+              ],
+              [
+                283,
+                288
+              ],
+              [
+                273,
+                288
+              ],
+              [
+                228,
+                288
+              ],
+              [
+                276,
+                288
+              ],
+              [
+                215,
+                288
+              ],
+              [
+                277,
+                288
+              ],
+              [
+                271,
+                288
+              ],
+              [
+                264,
+                288
+              ]
+            ]
+          },
+          "summary": {
+            "Factor": {
+              "accuracy_pp": 81.13425925925925,
+              "kappa": 0.7484567901234568,
+              "macro_f1": 0.8094314884502736,
+              "nll": 0.5412089828051497,
+              "parameters": 8516,
+              "recall": [
+                0.8415637860082306,
+                0.8251028806584363,
+                0.8070987654320988,
+                0.7716049382716048
+              ]
+            },
+            "SimFour": {
+              "accuracy_pp": 72.2093621399177,
+              "kappa": 0.6294581618655691,
+              "macro_f1": 0.71701411600806,
+              "nll": 0.7571638521329688,
+              "parameters": 1844,
+              "recall": [
+                0.712448559670782,
+                0.7757201646090536,
+                0.7083333333333331,
+                0.691872427983539
+              ]
+            },
+            "SimSR": {
+              "accuracy_pp": 72.60802469135803,
+              "kappa": 0.6347736625514403,
+              "macro_f1": 0.7225991614500106,
+              "nll": 0.8547640018159399,
+              "parameters": 1844,
+              "recall": [
+                0.7623456790123455,
+                0.7160493827160493,
+                0.7026748971193415,
+                0.7232510288065842
+              ]
+            },
+            "TCFormer2": {
+              "accuracy_pp": 80.13117283950616,
+              "kappa": 0.7350823045267488,
+              "macro_f1": 0.7994532380169355,
+              "nll": 0.5348014820470188,
+              "parameters": 77820,
+              "recall": [
+                0.8261316872427984,
+                0.8256172839506172,
+                0.7865226337448559,
+                0.7669753086419754
+              ]
+            },
+            "TCFormer2Four": {
+              "accuracy_pp": 79.21810699588478,
+              "kappa": 0.7229080932784636,
+              "macro_f1": 0.7899377804400876,
+              "nll": 0.5677543925369669,
+              "parameters": 77820,
+              "recall": [
+                0.8143004115226339,
+                0.83179012345679,
+                0.8127572016460904,
+                0.7098765432098766
+              ]
+            }
+          },
+          "support": false
+        },
+        "BNCI2014004": {
+          "by_test_session": {
+            "3test": {
+              "accuracy_pp": {
+                "Factor": 88.04783950617283,
+                "SimFour": 86.4891975308642,
+                "SimSR": 86.11111111111113,
+                "TCFormer2": 88.54166666666669,
+                "TCFormer2Four": 88.37191358024691
+              },
+              "by_person_pp": {
+                "Factor": [
+                  83.125,
+                  70.55555555555556,
+                  81.04166666666667,
+                  98.33333333333334,
+                  97.29166666666667,
+                  88.54166666666666,
+                  92.08333333333334,
+                  89.37500000000001,
+                  92.08333333333334
+                ],
+                "SimFour": [
+                  85.625,
+                  66.94444444444444,
+                  79.16666666666666,
+                  97.70833333333333,
+                  98.75,
+                  85.41666666666666,
+                  87.91666666666667,
+                  84.79166666666667,
+                  92.08333333333334
+                ],
+                "SimSR": [
+                  77.08333333333334,
+                  70.83333333333334,
+                  80.41666666666667,
+                  99.375,
+                  91.04166666666666,
+                  82.91666666666666,
+                  92.5,
+                  90.0,
+                  90.83333333333333
+                ],
+                "TCFormer2": [
+                  87.5,
+                  72.5,
+                  80.0,
+                  99.375,
+                  95.83333333333334,
+                  86.04166666666666,
+                  94.37500000000001,
+                  91.66666666666666,
+                  89.58333333333334
+                ],
+                "TCFormer2Four": [
+                  86.25,
+                  76.38888888888889,
+                  80.0,
+                  93.95833333333333,
+                  99.16666666666666,
+                  88.125,
+                  88.54166666666666,
+                  91.04166666666667,
+                  91.875
+                ]
+              },
+              "trials_by_person": [
+                160,
+                120,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160
+              ]
+            },
+            "4test": {
+              "accuracy_pp": {
+                "Factor": 85.46296296296296,
+                "SimFour": 85.34722222222223,
+                "SimSR": 84.23611111111111,
+                "TCFormer2": 86.3888888888889,
+                "TCFormer2Four": 86.18055555555557
+              },
+              "by_person_pp": {
+                "Factor": [
+                  66.45833333333333,
+                  68.125,
+                  78.95833333333334,
+                  94.79166666666666,
+                  97.5,
+                  87.70833333333333,
+                  92.91666666666667,
+                  96.66666666666667,
+                  86.04166666666666
+                ],
+                "SimFour": [
+                  70.20833333333334,
+                  66.25000000000001,
+                  77.08333333333334,
+                  95.0,
+                  99.16666666666667,
+                  86.45833333333334,
+                  91.25,
+                  95.0,
+                  87.70833333333333
+                ],
+                "SimSR": [
+                  64.16666666666667,
+                  64.16666666666667,
+                  83.54166666666667,
+                  94.99999999999999,
+                  97.5,
+                  80.20833333333334,
+                  92.08333333333334,
+                  96.04166666666667,
+                  85.41666666666666
+                ],
+                "TCFormer2": [
+                  70.41666666666666,
+                  65.20833333333333,
+                  86.45833333333334,
+                  96.45833333333333,
+                  98.33333333333334,
+                  86.875,
+                  92.70833333333334,
+                  96.45833333333333,
+                  84.58333333333333
+                ],
+                "TCFormer2Four": [
+                  73.75,
+                  68.33333333333333,
+                  76.87500000000001,
+                  93.75,
+                  97.70833333333333,
+                  88.54166666666666,
+                  90.83333333333333,
+                  97.50000000000001,
+                  88.33333333333333
+                ]
+              },
+              "trials_by_person": [
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160
+              ]
+            }
+          },
+          "candidate_reference": {
+            "by_person_pp": [
+              -4.166666666666667,
+              0.8333333333333334,
+              -3.2291666666666665,
+              -1.3541666666666667,
+              0.3125,
+              1.6666666666666667,
+              -1.0416666666666667,
+              -1.0416666666666667,
+              1.9791666666666667
+            ],
+            "by_seed_pp": [
+              -0.5902777777777778,
+              -0.15873015873015875,
+              -1.2648809523809523
+            ],
+            "fixed_trial_seed": 385,
+            "harmed": 0,
+            "left": "Factor",
+            "lost_trial_seed": 444,
+            "mean_pp": -0.6712962962962962,
+            "person_seed_pp": [
+              [
+                -1.5625,
+                -5.3125,
+                -5.625
+              ],
+              [
+                0.0,
+                1.0714285714285714,
+                1.4285714285714286
+              ],
+              [
+                -1.875,
+                -3.125,
+                -4.6875
+              ],
+              [
+                -0.625,
+                -0.9375,
+                -2.5
+              ],
+              [
+                0.3125,
+                2.8125,
+                -2.1875
+              ],
+              [
+                -1.25,
+                4.6875,
+                1.5625
+              ],
+              [
+                0.0,
+                -1.875,
+                -1.25
+              ],
+              [
+                -1.5625,
+                -0.3125,
+                -1.25
+              ],
+              [
+                1.25,
+                1.5625,
+                3.125
+              ]
+            ],
+            "right": "TCFormer2",
+            "risk_pass": true,
+            "severe": 0,
+            "wins": 4
+          },
+          "controls": {
+            "SimFour": {
+              "candidate_control": {
+                "by_person_pp": [
+                  -3.125,
+                  2.619047619047619,
+                  1.875,
+                  0.20833333333333334,
+                  -1.5625,
+                  2.1875,
+                  2.9166666666666665,
+                  3.125,
+                  -0.8333333333333334
+                ],
+                "by_seed_pp": [
+                  -0.26289682539682535,
+                  0.7589285714285714,
+                  1.974206349206349
+                ],
+                "fixed_trial_seed": 389,
+                "harmed": 0,
+                "left": "Factor",
+                "lost_trial_seed": 321,
+                "mean_pp": 0.8234126984126984,
+                "person_seed_pp": [
+                  [
+                    -3.4375,
+                    -2.1875,
+                    -3.75
+                  ],
+                  [
+                    3.5714285714285716,
+                    2.142857142857143,
+                    2.142857142857143
+                  ],
+                  [
+                    0.625,
+                    -0.3125,
+                    5.3125
+                  ],
+                  [
+                    0.625,
+                    0.9375,
+                    -0.9375
+                  ],
+                  [
+                    -1.875,
+                    -0.9375,
+                    -1.875
+                  ],
+                  [
+                    -0.9375,
+                    3.125,
+                    4.375
+                  ],
+                  [
+                    1.5625,
+                    2.5,
+                    4.6875
+                  ],
+                  [
+                    -0.625,
+                    0.625,
+                    9.375
+                  ],
+                  [
+                    -1.875,
+                    0.9375,
+                    -1.5625
+                  ]
+                ],
+                "right": "SimFour",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 6
+              },
+              "control_reference": {
+                "by_person_pp": [
+                  -1.0416666666666667,
+                  -1.7857142857142858,
+                  -5.104166666666667,
+                  -1.5625,
+                  1.875,
+                  -0.5208333333333334,
+                  -3.9583333333333335,
+                  -4.166666666666667,
+                  2.8125
+                ],
+                "by_seed_pp": [
+                  -0.32738095238095233,
+                  -0.9176587301587301,
+                  -3.239087301587302
+                ],
+                "fixed_trial_seed": 440,
+                "harmed": 1,
+                "left": "SimFour",
+                "lost_trial_seed": 567,
+                "mean_pp": -1.494708994708995,
+                "person_seed_pp": [
+                  [
+                    1.875,
+                    -3.125,
+                    -1.875
+                  ],
+                  [
+                    -3.5714285714285716,
+                    -1.0714285714285714,
+                    -0.7142857142857143
+                  ],
+                  [
+                    -2.5,
+                    -2.8125,
+                    -10.0
+                  ],
+                  [
+                    -1.25,
+                    -1.875,
+                    -1.5625
+                  ],
+                  [
+                    2.1875,
+                    3.75,
+                    -0.3125
+                  ],
+                  [
+                    -0.3125,
+                    1.5625,
+                    -2.8125
+                  ],
+                  [
+                    -1.5625,
+                    -4.375,
+                    -5.9375
+                  ],
+                  [
+                    -0.9375,
+                    -0.9375,
+                    -10.625
+                  ],
+                  [
+                    3.125,
+                    0.625,
+                    4.6875
+                  ]
+                ],
+                "right": "TCFormer2",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 2
+              }
+            },
+            "SimSR": {
+              "candidate_control": {
+                "by_person_pp": [
+                  4.166666666666667,
+                  2.142857142857143,
+                  -1.9791666666666667,
+                  -0.625,
+                  3.125,
+                  6.5625,
+                  0.20833333333333334,
+                  0.0,
+                  0.9375
+                ],
+                "by_seed_pp": [
+                  0.7390873015873016,
+                  2.0684523809523814,
+                  2.0386904761904763
+                ],
+                "fixed_trial_seed": 454,
+                "harmed": 0,
+                "left": "Factor",
+                "lost_trial_seed": 317,
+                "mean_pp": 1.615410052910053,
+                "person_seed_pp": [
+                  [
+                    5.625,
+                    -1.5625,
+                    8.4375
+                  ],
+                  [
+                    0.7142857142857143,
+                    3.9285714285714284,
+                    1.7857142857142858
+                  ],
+                  [
+                    -0.9375,
+                    -1.875,
+                    -3.125
+                  ],
+                  [
+                    -0.625,
+                    0.625,
+                    -1.875
+                  ],
+                  [
+                    0.3125,
+                    5.625,
+                    3.4375
+                  ],
+                  [
+                    0.625,
+                    10.625,
+                    8.4375
+                  ],
+                  [
+                    0.0,
+                    0.3125,
+                    0.3125
+                  ],
+                  [
+                    0.0,
+                    0.3125,
+                    -0.3125
+                  ],
+                  [
+                    0.9375,
+                    0.625,
+                    1.25
+                  ]
+                ],
+                "right": "SimSR",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 6
+              },
+              "control_reference": {
+                "by_person_pp": [
+                  -8.333333333333334,
+                  -1.3095238095238095,
+                  -1.25,
+                  -0.7291666666666666,
+                  -2.8125,
+                  -4.895833333333333,
+                  -1.25,
+                  -1.0416666666666667,
+                  1.0416666666666667
+                ],
+                "by_seed_pp": [
+                  -1.3293650793650795,
+                  -2.2271825396825395,
+                  -3.303571428571429
+                ],
+                "fixed_trial_seed": 297,
+                "harmed": 1,
+                "left": "SimSR",
+                "lost_trial_seed": 493,
+                "mean_pp": -2.2867063492063493,
+                "person_seed_pp": [
+                  [
+                    -7.1875,
+                    -3.75,
+                    -14.0625
+                  ],
+                  [
+                    -0.7142857142857143,
+                    -2.857142857142857,
+                    -0.35714285714285715
+                  ],
+                  [
+                    -0.9375,
+                    -1.25,
+                    -1.5625
+                  ],
+                  [
+                    0.0,
+                    -1.5625,
+                    -0.625
+                  ],
+                  [
+                    0.0,
+                    -2.8125,
+                    -5.625
+                  ],
+                  [
+                    -1.875,
+                    -5.9375,
+                    -6.875
+                  ],
+                  [
+                    0.0,
+                    -2.1875,
+                    -1.5625
+                  ],
+                  [
+                    -1.5625,
+                    -0.625,
+                    -0.9375
+                  ],
+                  [
+                    0.3125,
+                    0.9375,
+                    1.875
+                  ]
+                ],
+                "right": "TCFormer2",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 1
+              }
+            },
+            "TCFormer2Four": {
+              "candidate_control": {
+                "by_person_pp": [
+                  -5.208333333333333,
+                  -2.619047619047619,
+                  1.5625,
+                  2.7083333333333335,
+                  -1.0416666666666667,
+                  -0.20833333333333334,
+                  2.8125,
+                  -1.25,
+                  -1.0416666666666667
+                ],
+                "by_seed_pp": [
+                  -0.39186507936507936,
+                  -0.40674603174603174,
+                  -0.6299603174603176
+                ],
+                "fixed_trial_seed": 397,
+                "harmed": 1,
+                "left": "Factor",
+                "lost_trial_seed": 435,
+                "mean_pp": -0.47619047619047616,
+                "person_seed_pp": [
+                  [
+                    -4.0625,
+                    -5.3125,
+                    -6.25
+                  ],
+                  [
+                    -0.7142857142857143,
+                    -1.7857142857142858,
+                    -5.357142857142857
+                  ],
+                  [
+                    -0.3125,
+                    1.875,
+                    3.125
+                  ],
+                  [
+                    6.5625,
+                    2.8125,
+                    -1.25
+                  ],
+                  [
+                    -1.25,
+                    -0.625,
+                    -1.25
+                  ],
+                  [
+                    -3.4375,
+                    0.625,
+                    2.1875
+                  ],
+                  [
+                    3.4375,
+                    1.25,
+                    3.75
+                  ],
+                  [
+                    -3.75,
+                    0.625,
+                    -0.625
+                  ],
+                  [
+                    0.0,
+                    -3.125,
+                    0.0
+                  ]
+                ],
+                "right": "TCFormer2Four",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 3
+              },
+              "control_reference": {
+                "by_person_pp": [
+                  1.0416666666666667,
+                  3.4523809523809526,
+                  -4.791666666666667,
+                  -4.0625,
+                  1.3541666666666667,
+                  1.875,
+                  -3.8541666666666665,
+                  0.20833333333333334,
+                  3.0208333333333335
+                ],
+                "by_seed_pp": [
+                  -0.1984126984126984,
+                  0.24801587301587308,
+                  -0.634920634920635
+                ],
+                "fixed_trial_seed": 480,
+                "harmed": 0,
+                "left": "TCFormer2Four",
+                "lost_trial_seed": 501,
+                "mean_pp": -0.19510582010582012,
+                "person_seed_pp": [
+                  [
+                    2.5,
+                    0.0,
+                    0.625
+                  ],
+                  [
+                    0.7142857142857143,
+                    2.857142857142857,
+                    6.785714285714286
+                  ],
+                  [
+                    -1.5625,
+                    -5.0,
+                    -7.8125
+                  ],
+                  [
+                    -7.1875,
+                    -3.75,
+                    -1.25
+                  ],
+                  [
+                    1.5625,
+                    3.4375,
+                    -0.9375
+                  ],
+                  [
+                    2.1875,
+                    4.0625,
+                    -0.625
+                  ],
+                  [
+                    -3.4375,
+                    -3.125,
+                    -5.0
+                  ],
+                  [
+                    2.1875,
+                    -0.9375,
+                    -0.625
+                  ],
+                  [
+                    1.25,
+                    4.6875,
+                    3.125
+                  ]
+                ],
+                "right": "TCFormer2",
+                "risk_pass": true,
+                "severe": 0,
+                "wins": 6
+              }
+            }
+          },
+          "development_review": {
+            "flags": [],
+            "scope": "CURRENT_ONLY",
+            "single_class": [],
+            "status": "NO_EXACT_ALERT",
+            "training_health": {
+              "Factor": {
+                "selected": {
+                  "gradient_l2": 1.6189504089178863,
+                  "train_acc": 0.8609302348885682,
+                  "train_loss": 0.35899343333310546,
+                  "val_acc": 0.8691979316979318,
+                  "val_ce_original": 0.37254213596935626
+                },
+                "selected_epoch_median": 280.0,
+                "spikes": {},
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 1.758295241770921,
+                    "train_acc": 0.7091338985088986,
+                    "train_loss": 0.589980418264498,
+                    "val_acc": 0.6072931697931698,
+                    "val_ce_original": 0.6780020788311958
+                  },
+                  "11-20": {
+                    "gradient_l2": 1.7324457179616999,
+                    "train_acc": 0.7887158289241621,
+                    "train_loss": 0.48143587091178797,
+                    "val_acc": 0.765501242584576,
+                    "val_ce_original": 0.5202252596202824
+                  },
+                  "21-30": {
+                    "gradient_l2": 1.6798485271356722,
+                    "train_acc": 0.8047510822510824,
+                    "train_loss": 0.45038126092404124,
+                    "val_acc": 0.7862197370530704,
+                    "val_ce_original": 0.4594336751986433
+                  },
+                  "241-250": {
+                    "gradient_l2": 1.2025778040289878,
+                    "train_acc": 0.8691122534872535,
+                    "train_loss": 0.34681483947798425,
+                    "val_acc": 0.8249601170434505,
+                    "val_ce_original": 0.3926289235414178
+                  },
+                  "481-490": {
+                    "gradient_l2": 1.3990776236134548,
+                    "train_acc": 0.8902384960718294,
+                    "train_loss": 0.31959605750317377,
+                    "val_acc": 0.8166642616642616,
+                    "val_ce_original": 0.4045737873210951
+                  },
+                  "491-500": {
+                    "gradient_l2": 1.139268849817691,
+                    "train_acc": 0.8936215828924163,
+                    "train_loss": 0.3093522469006065,
+                    "val_acc": 0.8164403960237293,
+                    "val_ce_original": 0.40190768722030845
+                  },
+                  "81-90": {
+                    "gradient_l2": 1.799659961793158,
+                    "train_acc": 0.8377518237934903,
+                    "train_loss": 0.4030516713820858,
+                    "val_acc": 0.8135040885040886,
+                    "val_ce_original": 0.41756717679953137
+                  },
+                  "91-100": {
+                    "gradient_l2": 1.4926032427284455,
+                    "train_acc": 0.841880912297579,
+                    "train_loss": 0.3947808346970949,
+                    "val_acc": 0.8131699935866604,
+                    "val_ce_original": 0.41469883656612144
+                  }
+                }
+              },
+              "SimFour": {
+                "selected": {
+                  "gradient_l2": 0.6611960982834851,
+                  "train_acc": 0.8282928491261825,
+                  "train_loss": 0.3955406576211069,
+                  "val_acc": 0.8535674202340869,
+                  "val_ce_original": 0.39207279764943653
+                },
+                "selected_epoch_median": 275.0,
+                "spikes": {},
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 0.49343341555860304,
+                    "train_acc": 0.5720951579284912,
+                    "train_loss": 0.686724288419441,
+                    "val_acc": 0.6124388728555394,
+                    "val_ce_original": 0.6624187019688113
+                  },
+                  "11-20": {
+                    "gradient_l2": 0.4983170921051943,
+                    "train_acc": 0.6706238476030144,
+                    "train_loss": 0.6153104019459383,
+                    "val_acc": 0.7055731922398591,
+                    "val_ce_original": 0.5846384853124618
+                  },
+                  "21-30": {
+                    "gradient_l2": 0.5962455675005913,
+                    "train_acc": 0.7228557900432899,
+                    "train_loss": 0.5578602772748765,
+                    "val_acc": 0.7487237453904121,
+                    "val_ce_original": 0.5263765161925996
+                  },
+                  "241-250": {
+                    "gradient_l2": 0.7433508986676182,
+                    "train_acc": 0.8512191859066859,
+                    "train_loss": 0.36405529284826765,
+                    "val_acc": 0.8148448773448774,
+                    "val_ce_original": 0.39936977321351014
+                  },
+                  "481-490": {
+                    "gradient_l2": 0.7677531510591507,
+                    "train_acc": 0.8668436848645181,
+                    "train_loss": 0.33656553359403285,
+                    "val_acc": 0.8141450216450216,
+                    "val_ce_original": 0.4044254843145609
+                  },
+                  "491-500": {
+                    "gradient_l2": 0.759551763313788,
+                    "train_acc": 0.8680568081609749,
+                    "train_loss": 0.3366021997499981,
+                    "val_acc": 0.8125204425204425,
+                    "val_ce_original": 0.404241505196249
+                  },
+                  "81-90": {
+                    "gradient_l2": 0.8873153918319276,
+                    "train_acc": 0.8129154641654641,
+                    "train_loss": 0.427681738651921,
+                    "val_acc": 0.8069560686227353,
+                    "val_ce_original": 0.4111683621312733
+                  },
+                  "91-100": {
+                    "gradient_l2": 0.7837926269681366,
+                    "train_acc": 0.8170219556677891,
+                    "train_loss": 0.42012811947062056,
+                    "val_acc": 0.8075905884239217,
+                    "val_ce_original": 0.40947035905663615
+                  }
+                }
+              },
+              "SimSR": {
+                "selected": {
+                  "gradient_l2": 1.2474498528021354,
+                  "train_acc": 0.8775643338143339,
+                  "train_loss": 0.24868226489167156,
+                  "val_acc": 0.8627966169632836,
+                  "val_ce_original": 0.4002950996574428
+                },
+                "selected_epoch_median": 310.0,
+                "spikes": {},
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 0.6733610566015598,
+                    "train_acc": 0.6109382014590348,
+                    "train_loss": 0.6465036492914329,
+                    "val_acc": 0.628903318903319,
+                    "val_ce_original": 0.6564355263555491
+                  },
+                  "11-20": {
+                    "gradient_l2": 0.6707435884961376,
+                    "train_acc": 0.7127081830206831,
+                    "train_loss": 0.5276116599114956,
+                    "val_acc": 0.6986101090267757,
+                    "val_ce_original": 0.5930910983847247
+                  },
+                  "21-30": {
+                    "gradient_l2": 0.6984228279855516,
+                    "train_acc": 0.7511803050344718,
+                    "train_loss": 0.45795004452176297,
+                    "val_acc": 0.7289405964405964,
+                    "val_ce_original": 0.5498504217438124
+                  },
+                  "241-250": {
+                    "gradient_l2": 0.8330523975469447,
+                    "train_acc": 0.8745305735930736,
+                    "train_loss": 0.25153306118040175,
+                    "val_acc": 0.8200026054192721,
+                    "val_ce_original": 0.42254481155563284
+                  },
+                  "481-490": {
+                    "gradient_l2": 0.7920028172985271,
+                    "train_acc": 0.8920345318261986,
+                    "train_loss": 0.22327178147236276,
+                    "val_acc": 0.8288798701298703,
+                    "val_ce_original": 0.4242201670866322
+                  },
+                  "491-500": {
+                    "gradient_l2": 0.9046064781645933,
+                    "train_acc": 0.8925770602853936,
+                    "train_loss": 0.22168195632562318,
+                    "val_acc": 0.8300819704986373,
+                    "val_ce_original": 0.4245680278822504
+                  },
+                  "81-90": {
+                    "gradient_l2": 0.8581802856591013,
+                    "train_acc": 0.8291592512425846,
+                    "train_loss": 0.3288951583786143,
+                    "val_acc": 0.7906740019240018,
+                    "val_ce_original": 0.461110436419646
+                  },
+                  "91-100": {
+                    "gradient_l2": 0.892124464335265,
+                    "train_acc": 0.8337890812890812,
+                    "train_loss": 0.3211261277972364,
+                    "val_acc": 0.7897158088824757,
+                    "val_ce_original": 0.45850199654836343
+                  }
+                }
+              },
+              "TCFormer2": {
+                "selected": {
+                  "gradient_l2": 1.2892000608974032,
+                  "train_acc": 0.954200737534071,
+                  "train_loss": 0.15393904992091803,
+                  "val_acc": 0.8756553631553632,
+                  "val_ce_original": 0.36519634130376355
+                },
+                "selected_epoch_median": 162.0,
+                "spikes": {},
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 1.1027474959691366,
+                    "train_acc": 0.5328610008818342,
+                    "train_loss": 0.6936264631704049,
+                    "val_acc": 0.5218857223023889,
+                    "val_ce_original": 0.6968126556387654
+                  },
+                  "11-20": {
+                    "gradient_l2": 1.0988214444231104,
+                    "train_acc": 0.7050019039602374,
+                    "train_loss": 0.5748961188469404,
+                    "val_acc": 0.6779058441558441,
+                    "val_ce_original": 0.5935497887018655
+                  },
+                  "21-30": {
+                    "gradient_l2": 1.393831925480454,
+                    "train_acc": 0.8192156685906686,
+                    "train_loss": 0.3979568902715856,
+                    "val_acc": 0.7671957671957672,
+                    "val_ce_original": 0.4808912619810413
+                  },
+                  "241-250": {
+                    "gradient_l2": 1.0793782000740368,
+                    "train_acc": 0.9943707912457914,
+                    "train_loss": 0.07145067567327693,
+                    "val_acc": 0.8332323232323233,
+                    "val_ce_original": 0.4271373931870417
+                  },
+                  "481-490": {
+                    "gradient_l2": 0.8798148202675361,
+                    "train_acc": 0.9983760722302389,
+                    "train_loss": 0.0498531486403289,
+                    "val_acc": 0.8310453743787078,
+                    "val_ce_original": 0.4347869424770276
+                  },
+                  "491-500": {
+                    "gradient_l2": 0.8805165881911914,
+                    "train_acc": 0.9984653579445245,
+                    "train_loss": 0.05022919954801047,
+                    "val_acc": 0.8310305435305436,
+                    "val_ce_original": 0.4341042967858138
+                  },
+                  "81-90": {
+                    "gradient_l2": 1.5016169759962295,
+                    "train_acc": 0.9526943041526376,
+                    "train_loss": 0.16473819135952697,
+                    "val_acc": 0.8206780102613436,
+                    "val_ce_original": 0.41601786347175085
+                  },
+                  "91-100": {
+                    "gradient_l2": 1.4364652344474085,
+                    "train_acc": 0.9617412718454385,
+                    "train_loss": 0.14950181481784877,
+                    "val_acc": 0.8218893298059966,
+                    "val_ce_original": 0.4209843561467198
+                  }
+                }
+              },
+              "TCFormer2Four": {
+                "selected": {
+                  "gradient_l2": 1.1655966286306028,
+                  "train_acc": 0.9341680695847363,
+                  "train_loss": 0.20890569927883737,
+                  "val_acc": 0.8739337822671156,
+                  "val_ce_original": 0.36408759377620836
+                },
+                "selected_epoch_median": 130.0,
+                "spikes": {},
+                "time_course": {
+                  "1-10": {
+                    "gradient_l2": 0.7442203387066171,
+                    "train_acc": 0.5211119628827962,
+                    "train_loss": 0.699480711383584,
+                    "val_acc": 0.5350364758698093,
+                    "val_ce_original": 0.6904002386110799
+                  },
+                  "11-20": {
+                    "gradient_l2": 0.7587887856695388,
+                    "train_acc": 0.667007926487093,
+                    "train_loss": 0.6037292880059025,
+                    "val_acc": 0.6940648548981883,
+                    "val_ce_original": 0.567775461105285
+                  },
+                  "21-30": {
+                    "gradient_l2": 1.0244584541629862,
+                    "train_acc": 0.7899723925765594,
+                    "train_loss": 0.467503368175692,
+                    "val_acc": 0.7776994147827482,
+                    "val_ce_original": 0.4528410592150908
+                  },
+                  "241-250": {
+                    "gradient_l2": 1.073536087958901,
+                    "train_acc": 0.9848290444123777,
+                    "train_loss": 0.09524382751550019,
+                    "val_acc": 0.8175859788359787,
+                    "val_ce_original": 0.4465094805798597
+                  },
+                  "481-490": {
+                    "gradient_l2": 0.9010877635743882,
+                    "train_acc": 0.992265562369729,
+                    "train_loss": 0.0685291667609119,
+                    "val_acc": 0.8229854096520763,
+                    "val_ce_original": 0.4498167162692105
+                  },
+                  "491-500": {
+                    "gradient_l2": 0.9450071352499504,
+                    "train_acc": 0.9918441358024689,
+                    "train_loss": 0.06898990192761024,
+                    "val_acc": 0.8230757976591311,
+                    "val_ce_original": 0.44908089548763297
+                  },
+                  "81-90": {
+                    "gradient_l2": 1.2986034878978021,
+                    "train_acc": 0.9279658189033188,
+                    "train_loss": 0.23603405344035522,
+                    "val_acc": 0.8191077441077441,
+                    "val_ce_original": 0.4087958238880943
+                  },
+                  "91-100": {
+                    "gradient_l2": 1.248007549179925,
+                    "train_acc": 0.9377631974506976,
+                    "train_loss": 0.21589883418224842,
+                    "val_acc": 0.8153904120570786,
+                    "val_ce_original": 0.4153263270441028
+                  }
+                }
+              }
+            }
+          },
+          "direction": false,
+          "parameter_saving_pct": 91.52574423253553,
+          "required_comparators": [
+            "TCFormer2",
+            "TCFormer2Four"
+          ],
+          "retention_and_tiny_gain": false,
+          "reversal": false,
+          "risk_pass": true,
+          "scale": {
+            "contrasts": {
+              "SimFour": {
+                "full": {
+                  "by_person_pp": [
+                    -3.125,
+                    2.619047619047619,
+                    1.875,
+                    0.20833333333333334,
+                    -1.5625,
+                    2.1875,
+                    2.9166666666666665,
+                    3.125,
+                    -0.8333333333333334
+                  ],
+                  "by_seed_pp": [
+                    -0.26289682539682535,
+                    0.7589285714285714,
+                    1.974206349206349
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [],
+                  "mean_pp": 0.8234126984126984,
+                  "person_seed_pp": [
+                    [
+                      -3.4375,
+                      -2.1875,
+                      -3.75
+                    ],
+                    [
+                      3.5714285714285716,
+                      2.142857142857143,
+                      2.142857142857143
+                    ],
+                    [
+                      0.625,
+                      -0.3125,
+                      5.3125
+                    ],
+                    [
+                      0.625,
+                      0.9375,
+                      -0.9375
+                    ],
+                    [
+                      -1.875,
+                      -0.9375,
+                      -1.875
+                    ],
+                    [
+                      -0.9375,
+                      3.125,
+                      4.375
+                    ],
+                    [
+                      1.5625,
+                      2.5,
+                      4.6875
+                    ],
+                    [
+                      -0.625,
+                      0.625,
+                      9.375
+                    ],
+                    [
+                      -1.875,
+                      0.9375,
+                      -1.5625
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                },
+                "nll_gap": -0.02614736705929316,
+                "nll_warning": false,
+                "saving_pct": -377.4733637747336,
+                "support": true,
+                "unmarked": {
+                  "by_person_pp": [
+                    -3.2163742690058483,
+                    2.0408163265306123,
+                    2.6086956521739126,
+                    0.21715526601520083,
+                    -1.9536019536019538,
+                    1.9920318725099602,
+                    3.017241379310345,
+                    3.6231884057971016,
+                    -0.9523809523809524
+                  ],
+                  "by_seed_pp": [
+                    -0.479393552746769,
+                    1.1316997100032802,
+                    1.8066177518596152
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [],
+                  "mean_pp": 0.8196413030387087,
+                  "person_seed_pp": [
+                    [
+                      -3.508771929824561,
+                      -1.3157894736842106,
+                      -4.824561403508772
+                    ],
+                    [
+                      1.6326530612244898,
+                      2.0408163265306123,
+                      2.4489795918367347
+                    ],
+                    [
+                      2.1739130434782608,
+                      0.8695652173913043,
+                      4.782608695652174
+                    ],
+                    [
+                      0.3257328990228013,
+                      1.3029315960912051,
+                      -0.9771986970684039
+                    ],
+                    [
+                      -2.5641025641025643,
+                      -1.098901098901099,
+                      -2.197802197802198
+                    ],
+                    [
+                      -1.1952191235059761,
+                      2.3904382470119523,
+                      4.780876494023905
+                    ],
+                    [
+                      0.8620689655172413,
+                      4.310344827586207,
+                      3.8793103448275863
+                    ],
+                    [
+                      0.0,
+                      0.8695652173913043,
+                      10.0
+                    ],
+                    [
+                      -2.0408163265306123,
+                      0.8163265306122449,
+                      -1.6326530612244898
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                }
+              },
+              "SimSR": {
+                "full": {
+                  "by_person_pp": [
+                    4.166666666666667,
+                    2.142857142857143,
+                    -1.9791666666666667,
+                    -0.625,
+                    3.125,
+                    6.5625,
+                    0.20833333333333334,
+                    0.0,
+                    0.9375
+                  ],
+                  "by_seed_pp": [
+                    0.7390873015873016,
+                    2.0684523809523814,
+                    2.0386904761904763
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [],
+                  "mean_pp": 1.615410052910053,
+                  "person_seed_pp": [
+                    [
+                      5.625,
+                      -1.5625,
+                      8.4375
+                    ],
+                    [
+                      0.7142857142857143,
+                      3.9285714285714284,
+                      1.7857142857142858
+                    ],
+                    [
+                      -0.9375,
+                      -1.875,
+                      -3.125
+                    ],
+                    [
+                      -0.625,
+                      0.625,
+                      -1.875
+                    ],
+                    [
+                      0.3125,
+                      5.625,
+                      3.4375
+                    ],
+                    [
+                      0.625,
+                      10.625,
+                      8.4375
+                    ],
+                    [
+                      0.0,
+                      0.3125,
+                      0.3125
+                    ],
+                    [
+                      0.0,
+                      0.3125,
+                      -0.3125
+                    ],
+                    [
+                      0.9375,
+                      0.625,
+                      1.25
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                },
+                "nll_gap": -0.023281180045121586,
+                "nll_warning": false,
+                "saving_pct": -377.4733637747336,
+                "support": true,
+                "unmarked": {
+                  "by_person_pp": [
+                    3.5087719298245617,
+                    2.0408163265306123,
+                    -2.318840579710145,
+                    -0.6514657980456026,
+                    3.4188034188034186,
+                    4.780876494023905,
+                    0.14367816091954025,
+                    -0.14492753623188406,
+                    0.9523809523809524
+                  ],
+                  "by_seed_pp": [
+                    0.13047309681173436,
+                    1.7454498240498053,
+                    2.0341082019702466
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [],
+                  "mean_pp": 1.3033437076105951,
+                  "person_seed_pp": [
+                    [
+                      4.385964912280702,
+                      -2.6315789473684212,
+                      8.771929824561404
+                    ],
+                    [
+                      0.0,
+                      3.673469387755102,
+                      2.4489795918367347
+                    ],
+                    [
+                      -0.8695652173913043,
+                      -2.608695652173913,
+                      -3.4782608695652173
+                    ],
+                    [
+                      -0.9771986970684039,
+                      0.9771986970684039,
+                      -1.9543973941368078
+                    ],
+                    [
+                      0.3663003663003663,
+                      6.227106227106227,
+                      3.663003663003663
+                    ],
+                    [
+                      -0.796812749003984,
+                      8.366533864541832,
+                      6.772908366533865
+                    ],
+                    [
+                      -1.7241379310344827,
+                      0.8620689655172413,
+                      1.293103448275862
+                    ],
+                    [
+                      -0.43478260869565216,
+                      0.43478260869565216,
+                      -0.43478260869565216
+                    ],
+                    [
+                      1.2244897959183674,
+                      0.40816326530612246,
+                      1.2244897959183674
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                }
+              },
+              "TCFormer2": {
+                "full": {
+                  "by_person_pp": [
+                    -4.166666666666667,
+                    0.8333333333333334,
+                    -3.2291666666666665,
+                    -1.3541666666666667,
+                    0.3125,
+                    1.6666666666666667,
+                    -1.0416666666666667,
+                    -1.0416666666666667,
+                    1.9791666666666667
+                  ],
+                  "by_seed_pp": [
+                    -0.5902777777777778,
+                    -0.15873015873015875,
+                    -1.2648809523809523
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": false,
+                  "harmed_outer": [],
+                  "mean_pp": -0.6712962962962962,
+                  "person_seed_pp": [
+                    [
+                      -1.5625,
+                      -5.3125,
+                      -5.625
+                    ],
+                    [
+                      0.0,
+                      1.0714285714285714,
+                      1.4285714285714286
+                    ],
+                    [
+                      -1.875,
+                      -3.125,
+                      -4.6875
+                    ],
+                    [
+                      -0.625,
+                      -0.9375,
+                      -2.5
+                    ],
+                    [
+                      0.3125,
+                      2.8125,
+                      -2.1875
+                    ],
+                    [
+                      -1.25,
+                      4.6875,
+                      1.5625
+                    ],
+                    [
+                      0.0,
+                      -1.875,
+                      -1.25
+                    ],
+                    [
+                      -1.5625,
+                      -0.3125,
+                      -1.25
+                    ],
+                    [
+                      1.25,
+                      1.5625,
+                      3.125
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": false
+                },
+                "nll_gap": 0.01062730441897114,
+                "nll_warning": true,
+                "saving_pct": 91.52574423253553,
+                "support": false,
+                "unmarked": {
+                  "by_person_pp": [
+                    -6.871345029239767,
+                    0.6802721088435374,
+                    -3.1884057971014492,
+                    -1.3029315960912051,
+                    0.36630036630036616,
+                    0.6640106241699867,
+                    -1.0057471264367817,
+                    -1.0144927536231885,
+                    2.5850340136054424
+                  ],
+                  "by_seed_pp": [
+                    -1.184214852644737,
+                    -0.022295762538495485,
+                    -1.8225911146744538
+                  ],
+                  "cases10": [],
+                  "cases8": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "direction": false,
+                  "harmed_outer": [
+                    0
+                  ],
+                  "mean_pp": -1.0097005766192286,
+                  "person_seed_pp": [
+                    [
+                      -4.385964912280702,
+                      -7.894736842105263,
+                      -8.333333333333334
+                    ],
+                    [
+                      0.0,
+                      1.2244897959183674,
+                      0.8163265306122449
+                    ],
+                    [
+                      -2.608695652173913,
+                      -2.608695652173913,
+                      -4.3478260869565215
+                    ],
+                    [
+                      -0.6514657980456026,
+                      -0.6514657980456026,
+                      -2.6058631921824102
+                    ],
+                    [
+                      0.3663003663003663,
+                      3.2967032967032965,
+                      -2.5641025641025643
+                    ],
+                    [
+                      -2.3904382470119523,
+                      3.9840637450199203,
+                      0.398406374501992
+                    ],
+                    [
+                      -1.7241379310344827,
+                      0.0,
+                      -1.293103448275862
+                    ],
+                    [
+                      -1.3043478260869565,
+                      0.0,
+                      -1.7391304347826086
+                    ],
+                    [
+                      2.0408163265306123,
+                      2.4489795918367347,
+                      3.2653061224489797
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": false
+                }
+              },
+              "TCFormer2Four": {
+                "full": {
+                  "by_person_pp": [
+                    -5.208333333333333,
+                    -2.619047619047619,
+                    1.5625,
+                    2.7083333333333335,
+                    -1.0416666666666667,
+                    -0.20833333333333334,
+                    2.8125,
+                    -1.25,
+                    -1.0416666666666667
+                  ],
+                  "by_seed_pp": [
+                    -0.39186507936507936,
+                    -0.40674603174603174,
+                    -0.6299603174603176
+                  ],
+                  "cases10": [],
+                  "cases8": [],
+                  "direction": true,
+                  "harmed_outer": [
+                    0
+                  ],
+                  "mean_pp": -0.47619047619047616,
+                  "person_seed_pp": [
+                    [
+                      -4.0625,
+                      -5.3125,
+                      -6.25
+                    ],
+                    [
+                      -0.7142857142857143,
+                      -1.7857142857142858,
+                      -5.357142857142857
+                    ],
+                    [
+                      -0.3125,
+                      1.875,
+                      3.125
+                    ],
+                    [
+                      6.5625,
+                      2.8125,
+                      -1.25
+                    ],
+                    [
+                      -1.25,
+                      -0.625,
+                      -1.25
+                    ],
+                    [
+                      -3.4375,
+                      0.625,
+                      2.1875
+                    ],
+                    [
+                      3.4375,
+                      1.25,
+                      3.75
+                    ],
+                    [
+                      -3.75,
+                      0.625,
+                      -0.625
+                    ],
+                    [
+                      0.0,
+                      -3.125,
+                      0.0
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                },
+                "nll_gap": 0.012313144546911181,
+                "nll_warning": true,
+                "saving_pct": 91.52574423253553,
+                "support": true,
+                "unmarked": {
+                  "by_person_pp": [
+                    -7.017543859649123,
+                    -1.9047619047619044,
+                    2.463768115942029,
+                    2.9315960912052117,
+                    -1.2210012210012209,
+                    -0.5312084993359893,
+                    2.5862068965517238,
+                    -1.3043478260869565,
+                    -1.2244897959183674
+                  ],
+                  "by_seed_pp": [
+                    -0.4233930412462129,
+                    -0.2369167166202167,
+                    -1.0802842431517692
+                  ],
+                  "cases10": [],
+                  "cases8": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "direction": true,
+                  "harmed_outer": [
+                    0
+                  ],
+                  "mean_pp": -0.5801980003393997,
+                  "person_seed_pp": [
+                    [
+                      -4.824561403508772,
+                      -7.456140350877193,
+                      -8.771929824561404
+                    ],
+                    [
+                      -0.40816326530612246,
+                      0.0,
+                      -5.3061224489795915
+                    ],
+                    [
+                      0.43478260869565216,
+                      3.4782608695652173,
+                      3.4782608695652173
+                    ],
+                    [
+                      6.514657980456026,
+                      3.257328990228013,
+                      -0.9771986970684039
+                    ],
+                    [
+                      -1.465201465201465,
+                      -0.7326007326007326,
+                      -1.465201465201465
+                    ],
+                    [
+                      -3.585657370517928,
+                      0.0,
+                      1.9920318725099602
+                    ],
+                    [
+                      1.7241379310344827,
+                      2.586206896551724,
+                      3.4482758620689653
+                    ],
+                    [
+                      -2.608695652173913,
+                      0.0,
+                      -1.3043478260869565
+                    ],
+                    [
+                      0.40816326530612246,
+                      -3.2653061224489797,
+                      -0.8163265306122449
+                    ]
+                  ],
+                  "reversal": false,
+                  "risk_pass": true,
+                  "severe_outer": [],
+                  "support": true
+                }
+              }
+            },
+            "reference_probability_warning": true,
+            "retention": false,
+            "tiny_gain": true,
+            "unmarked_and_total": [
+              [
+                228,
+                320
+              ],
+              [
+                245,
+                280
+              ],
+              [
+                230,
+                320
+              ],
+              [
+                307,
+                320
+              ],
+              [
+                273,
+                320
+              ],
+              [
+                251,
+                320
+              ],
+              [
+                232,
+                320
+              ],
+              [
+                230,
+                320
+              ],
+              [
+                245,
+                320
+              ]
+            ]
+          },
+          "summary": {
+            "Factor": {
+              "accuracy_pp": 86.73611111111111,
+              "kappa": 0.7347222222222223,
+              "macro_f1": 0.8656708599175504,
+              "nll": 0.3148558073576584,
+              "parameters": 6274,
+              "recall": [
+                0.891005291005291,
+                0.8437169312169311
+              ]
+            },
+            "SimFour": {
+              "accuracy_pp": 85.9126984126984,
+              "kappa": 0.7182539682539683,
+              "macro_f1": 0.857730492185138,
+              "nll": 0.34100317441695155,
+              "parameters": 1314,
+              "recall": [
+                0.8747685185185186,
+                0.8434854497354498
+              ]
+            },
+            "SimSR": {
+              "accuracy_pp": 85.12070105820105,
+              "kappa": 0.7024140211640211,
+              "macro_f1": 0.8484000400281332,
+              "nll": 0.33813698740278,
+              "parameters": 1314,
+              "recall": [
+                0.8787367724867726,
+                0.8236772486772486
+              ]
+            },
+            "TCFormer2": {
+              "accuracy_pp": 87.4074074074074,
+              "kappa": 0.7481481481481481,
+              "macro_f1": 0.8732022547150365,
+              "nll": 0.30422850293868725,
+              "parameters": 74036,
+              "recall": [
+                0.8882936507936509,
+                0.8598544973544974
+              ]
+            },
+            "TCFormer2Four": {
+              "accuracy_pp": 87.21230158730158,
+              "kappa": 0.7442460317460317,
+              "macro_f1": 0.8715680315805548,
+              "nll": 0.3025426628107472,
+              "parameters": 74036,
+              "recall": [
+                0.8773478835978836,
+                0.8668981481481484
+              ]
+            }
+          },
+          "support": false
+        }
+      },
+      "disposition": "RISK_STOP",
+      "equal_dataset_delta_pp": 0.16589506172839502,
+      "fit_count": 270,
+      "fit_seal_sha256": "8971a16253c14766ebebf32e7b82764a4863a1d7d45ad892d13b18af3cc377e7",
+      "hosts_sha256": "746d7925763b9cdae9bae696d643a0e3e616ae7af10ebdbc700fa85f7af65deb",
+      "intake_proof": {
+        "analysis_receipt_sha256": "66f1cfa814feef1b2f29278448f0e7fd458d9b36b5de7c32fb0030ff56e099b6",
+        "artifact_manifest_sha256": "cf5f4abb33dbee0df93c5b508512677bde4979818a14370f535a041541b8aa7a",
+        "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
+        "full_payload_local": false,
+        "intake_scope": "analysis_v1",
+        "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+        "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+        "transfer_bytes": 318828628,
+        "verified": true
+      },
+      "outcome": "NO_SIGNAL",
+      "protocol": "co",
+      "round_id": "mvcnet-md5-cuescale-v1-cost1",
+      "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
+      "source_only_weighted_ce_selection_changes": [
+        {
+          "arm": "TCFormer2",
+          "outer": 1,
+          "primary_acc_ties": 29,
+          "primary_ce_tiebreaks": 8,
+          "primary_epoch": 203,
+          "seed": 2,
+          "source_only_shadow_epoch": 167,
+          "task_id": "fit-TCFormer2-BNCI2014004-seed2-outer1"
+        },
+        {
+          "arm": "TCFormer2Four",
+          "outer": 3,
+          "primary_acc_ties": 10,
+          "primary_ce_tiebreaks": 4,
+          "primary_epoch": 28,
+          "seed": 2,
+          "source_only_shadow_epoch": 24,
+          "task_id": "fit-TCFormer2Four-BNCI2014004-seed2-outer3"
+        },
+        {
+          "arm": "TCFormer2",
+          "outer": 4,
+          "primary_acc_ties": 46,
+          "primary_ce_tiebreaks": 13,
+          "primary_epoch": 293,
+          "seed": 2,
+          "source_only_shadow_epoch": 235,
+          "task_id": "fit-TCFormer2-BNCI2014004-seed2-outer4"
+        },
+        {
+          "arm": "TCFormer2",
+          "outer": 6,
+          "primary_acc_ties": 106,
+          "primary_ce_tiebreaks": 10,
+          "primary_epoch": 211,
+          "seed": 2,
+          "source_only_shadow_epoch": 244,
+          "task_id": "fit-TCFormer2-BNCI2014004-seed2-outer6"
+        },
+        {
+          "arm": "TCFormer2Four",
+          "outer": 6,
+          "primary_acc_ties": 21,
+          "primary_ce_tiebreaks": 11,
+          "primary_epoch": 133,
+          "seed": 2,
+          "source_only_shadow_epoch": 140,
+          "task_id": "fit-TCFormer2Four-BNCI2014004-seed2-outer6"
+        },
+        {
+          "arm": "TCFormer2Four",
+          "outer": 8,
+          "primary_acc_ties": 9,
+          "primary_ce_tiebreaks": 2,
+          "primary_epoch": 168,
+          "seed": 2,
+          "source_only_shadow_epoch": 56,
+          "task_id": "fit-TCFormer2Four-BNCI2014004-seed2-outer8"
+        },
+        {
+          "arm": "TCFormer2",
+          "outer": 0,
+          "primary_acc_ties": 74,
+          "primary_ce_tiebreaks": 13,
+          "primary_epoch": 337,
+          "seed": 3,
+          "source_only_shadow_epoch": 325,
+          "task_id": "fit-TCFormer2-BNCI2014004-seed3-outer0"
+        },
+        {
+          "arm": "TCFormer2Four",
+          "outer": 5,
+          "primary_acc_ties": 21,
+          "primary_ce_tiebreaks": 8,
+          "primary_epoch": 82,
+          "seed": 3,
+          "source_only_shadow_epoch": 88,
+          "task_id": "fit-TCFormer2Four-BNCI2014004-seed3-outer5"
+        },
+        {
+          "arm": "TCFormer2",
+          "outer": 6,
+          "primary_acc_ties": 10,
+          "primary_ce_tiebreaks": 4,
+          "primary_epoch": 39,
+          "seed": 3,
+          "source_only_shadow_epoch": 44,
+          "task_id": "fit-TCFormer2-BNCI2014004-seed3-outer6"
+        },
+        {
+          "arm": "TCFormer2Four",
+          "outer": 7,
+          "primary_acc_ties": 28,
+          "primary_ce_tiebreaks": 11,
+          "primary_epoch": 307,
+          "seed": 3,
+          "source_only_shadow_epoch": 316,
+          "task_id": "fit-TCFormer2Four-BNCI2014004-seed3-outer7"
+        },
+        {
+          "arm": "TCFormer2",
+          "outer": 8,
+          "primary_acc_ties": 26,
+          "primary_ce_tiebreaks": 4,
+          "primary_epoch": 144,
+          "seed": 3,
+          "source_only_shadow_epoch": 198,
+          "task_id": "fit-TCFormer2-BNCI2014004-seed3-outer8"
+        },
+        {
+          "arm": "TCFormer2",
+          "outer": 0,
+          "primary_acc_ties": 40,
+          "primary_ce_tiebreaks": 13,
+          "primary_epoch": 116,
+          "seed": 4,
+          "source_only_shadow_epoch": 113,
+          "task_id": "fit-TCFormer2-BNCI2014004-seed4-outer0"
+        },
+        {
+          "arm": "TCFormer2",
+          "outer": 1,
+          "primary_acc_ties": 10,
+          "primary_ce_tiebreaks": 4,
+          "primary_epoch": 29,
+          "seed": 4,
+          "source_only_shadow_epoch": 247,
+          "task_id": "fit-TCFormer2-BNCI2014004-seed4-outer1"
+        },
+        {
+          "arm": "TCFormer2Four",
+          "outer": 3,
+          "primary_acc_ties": 38,
+          "primary_ce_tiebreaks": 10,
+          "primary_epoch": 178,
+          "seed": 4,
+          "source_only_shadow_epoch": 184,
+          "task_id": "fit-TCFormer2Four-BNCI2014004-seed4-outer3"
+        },
+        {
+          "arm": "TCFormer2Four",
+          "outer": 5,
+          "primary_acc_ties": 33,
+          "primary_ce_tiebreaks": 12,
+          "primary_epoch": 327,
+          "seed": 4,
+          "source_only_shadow_epoch": 247,
+          "task_id": "fit-TCFormer2Four-BNCI2014004-seed4-outer5"
+        },
+        {
+          "arm": "Factor",
+          "outer": 0,
+          "primary_acc_ties": 24,
+          "primary_ce_tiebreaks": 14,
+          "primary_epoch": 471,
+          "seed": 2,
+          "source_only_shadow_epoch": 358,
+          "task_id": "fit-Factor-BNCI2014004-seed2-outer0"
+        },
+        {
+          "arm": "SimFour",
+          "outer": 1,
+          "primary_acc_ties": 7,
+          "primary_ce_tiebreaks": 6,
+          "primary_epoch": 44,
+          "seed": 2,
+          "source_only_shadow_epoch": 45,
+          "task_id": "fit-SimFour-BNCI2014004-seed2-outer1"
+        },
+        {
+          "arm": "SimSR",
+          "outer": 3,
+          "primary_acc_ties": 70,
+          "primary_ce_tiebreaks": 13,
+          "primary_epoch": 228,
+          "seed": 2,
+          "source_only_shadow_epoch": 131,
+          "task_id": "fit-SimSR-BNCI2014004-seed2-outer3"
+        },
+        {
+          "arm": "SimFour",
+          "outer": 3,
+          "primary_acc_ties": 108,
+          "primary_ce_tiebreaks": 11,
+          "primary_epoch": 31,
+          "seed": 2,
+          "source_only_shadow_epoch": 32,
+          "task_id": "fit-SimFour-BNCI2014004-seed2-outer3"
+        },
+        {
+          "arm": "Factor",
+          "outer": 5,
+          "primary_acc_ties": 70,
+          "primary_ce_tiebreaks": 27,
+          "primary_epoch": 450,
+          "seed": 2,
+          "source_only_shadow_epoch": 356,
+          "task_id": "fit-Factor-BNCI2014004-seed2-outer5"
+        },
+        {
+          "arm": "SimSR",
+          "outer": 6,
+          "primary_acc_ties": 137,
+          "primary_ce_tiebreaks": 28,
+          "primary_epoch": 378,
+          "seed": 2,
+          "source_only_shadow_epoch": 317,
+          "task_id": "fit-SimSR-BNCI2014004-seed2-outer6"
+        },
+        {
+          "arm": "Factor",
+          "outer": 8,
+          "primary_acc_ties": 17,
+          "primary_ce_tiebreaks": 5,
+          "primary_epoch": 87,
+          "seed": 2,
+          "source_only_shadow_epoch": 48,
+          "task_id": "fit-Factor-BNCI2014004-seed2-outer8"
+        },
+        {
+          "arm": "SimSR",
+          "outer": 1,
+          "primary_acc_ties": 35,
+          "primary_ce_tiebreaks": 22,
+          "primary_epoch": 372,
+          "seed": 3,
+          "source_only_shadow_epoch": 371,
+          "task_id": "fit-SimSR-BNCI2014004-seed3-outer1"
+        },
+        {
+          "arm": "Factor",
+          "outer": 1,
+          "primary_acc_ties": 51,
+          "primary_ce_tiebreaks": 26,
+          "primary_epoch": 361,
+          "seed": 3,
+          "source_only_shadow_epoch": 365,
+          "task_id": "fit-Factor-BNCI2014004-seed3-outer1"
+        },
+        {
+          "arm": "SimFour",
+          "outer": 5,
+          "primary_acc_ties": 97,
+          "primary_ce_tiebreaks": 27,
+          "primary_epoch": 405,
+          "seed": 3,
+          "source_only_shadow_epoch": 415,
+          "task_id": "fit-SimFour-BNCI2014004-seed3-outer5"
+        },
+        {
+          "arm": "Factor",
+          "outer": 8,
+          "primary_acc_ties": 12,
+          "primary_ce_tiebreaks": 5,
+          "primary_epoch": 52,
+          "seed": 3,
+          "source_only_shadow_epoch": 38,
+          "task_id": "fit-Factor-BNCI2014004-seed3-outer8"
+        },
+        {
+          "arm": "SimFour",
+          "outer": 2,
+          "primary_acc_ties": 7,
+          "primary_ce_tiebreaks": 5,
+          "primary_epoch": 326,
+          "seed": 4,
+          "source_only_shadow_epoch": 328,
+          "task_id": "fit-SimFour-BNCI2014004-seed4-outer2"
+        },
+        {
+          "arm": "SimSR",
+          "outer": 3,
+          "primary_acc_ties": 94,
+          "primary_ce_tiebreaks": 15,
+          "primary_epoch": 82,
+          "seed": 4,
+          "source_only_shadow_epoch": 98,
+          "task_id": "fit-SimSR-BNCI2014004-seed4-outer3"
+        },
+        {
+          "arm": "SimFour",
+          "outer": 3,
+          "primary_acc_ties": 251,
+          "primary_ce_tiebreaks": 17,
+          "primary_epoch": 325,
+          "seed": 4,
+          "source_only_shadow_epoch": 336,
+          "task_id": "fit-SimFour-BNCI2014004-seed4-outer3"
+        },
+        {
+          "arm": "SimSR",
+          "outer": 4,
+          "primary_acc_ties": 53,
+          "primary_ce_tiebreaks": 21,
+          "primary_epoch": 122,
+          "seed": 4,
+          "source_only_shadow_epoch": 239,
+          "task_id": "fit-SimSR-BNCI2014004-seed4-outer4"
+        },
+        {
+          "arm": "SimFour",
+          "outer": 5,
+          "primary_acc_ties": 14,
+          "primary_ce_tiebreaks": 7,
+          "primary_epoch": 37,
+          "seed": 4,
+          "source_only_shadow_epoch": 48,
+          "task_id": "fit-SimFour-BNCI2014004-seed4-outer5"
+        },
+        {
+          "arm": "Factor",
+          "outer": 6,
+          "primary_acc_ties": 21,
+          "primary_ce_tiebreaks": 11,
+          "primary_epoch": 98,
+          "seed": 4,
+          "source_only_shadow_epoch": 256,
+          "task_id": "fit-Factor-BNCI2014004-seed4-outer6"
+        },
+        {
+          "arm": "SimFour",
+          "outer": 6,
+          "primary_acc_ties": 99,
+          "primary_ce_tiebreaks": 17,
+          "primary_epoch": 344,
+          "seed": 4,
+          "source_only_shadow_epoch": 345,
+          "task_id": "fit-SimFour-BNCI2014004-seed4-outer6"
+        }
+      ],
+      "supporting_datasets": 0,
+      "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx"
+    },
+    "next_training_authorized": false,
+    "reason": "RISK_STOP",
+    "round_id": "mvcnet-md5-cuescale-v1-cost1",
+    "run_action": "STOP"
   },
   "last_remote_verified_analysis": {
     "analysis_report": "ai4s/programs/mvcnet/research/augmentation_readout/repair_resume69_oom_20261018/analysis_20261024/REPORT.md",
@@ -891069,22 +895175,22 @@
     "verified_at": "2026-10-23T18:51:33.808954+00:00"
   },
   "last_round_evidence": {
-    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-md5-cuescale-v1_decision.yaml",
-    "evidence_id": "AI4S-MVCNET-mvcnet-md5-cuescale-v1",
-    "role": "invalid_non_scientific_record"
+    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-md5-cuescale-v1-cost1_decision.yaml",
+    "evidence_id": "AI4S-MVCNET-mvcnet-md5-cuescale-v1-cost1",
+    "role": "exact_negative_boundary"
   },
   "last_run_reconciliation": "ai4s/programs/mvcnet/research/acm-r1/factorial/CONTROLLER_RECONCILIATION_20261116.json",
   "last_verified_intake": {
-    "analysis_receipt_sha256": "2dc6477c4f05981e3ae989dbd402d3c551174baef009a1a5cb003f85fb96a1c2",
-    "artifact_manifest_sha256": "9b9a333ffecf863df713ad591efef8b3add993e3a2ef4a8138e26fa8cf4cb539",
-    "contract_sha256": "f545968c45704e442ce2d5f1b3aa7d73b9201422f045af76f5efdf631d64df7d",
+    "analysis_receipt_sha256": "66f1cfa814feef1b2f29278448f0e7fd458d9b36b5de7c32fb0030ff56e099b6",
+    "artifact_manifest_sha256": "cf5f4abb33dbee0df93c5b508512677bde4979818a14370f535a041541b8aa7a",
+    "contract_sha256": "6dbf4a8b93f6a74d15252481f5d64813ae7157bdc9d9cdeeaa4d311d2a47935f",
     "full_payload_local": false,
-    "intake_path": "results/logs/remote/2027-01-01_mvcnet_cueparts_lab10-full-w1",
+    "intake_path": "results/logs/remote/2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
     "intake_scope": "analysis_v1",
-    "run_id": "2027-01-01_mvcnet_cueparts_lab10-full-w1",
+    "run_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-full-w1",
     "run_status": "complete",
-    "transaction_id": "2027-01-01_mvcnet_cueparts_lab10-tx",
-    "transfer_bytes": 162664396,
+    "transaction_id": "2027-01-01_mvcnet_cuescale_lab10_cost1-tx",
+    "transfer_bytes": 318828628,
     "verified": true,
     "verified_at": null
   },
@@ -892232,7 +896338,7 @@
       "verified_at": "2026-12-04T06:18:34.722483+00:00"
     }
   ],
-  "paused": false,
+  "paused": true,
   "pending_execution_budget": {
     "accounting_started_at": "2026-11-04T13:54:00+00:00",
     "auto_budget_extension_authorized": false,
@@ -892331,7 +896437,7 @@
     "monitor": "blocking",
     "night_budget_hours": 36.0,
     "queue_time_policy": "exclude_resource_wait",
-    "round_index": 0,
+    "round_index": 1,
     "started_at": "2027-01-01T14:55:25.096300+00:00"
   },
   "schema_version": "mieeg-ai4s-state-v1",
@@ -892690,11 +896796,11 @@
       }
     }
   ],
-  "status": "WAITING_REMOTE",
-  "updated_at": "2027-01-01T16:42:11.546052+00:00",
+  "status": "COMPLETE_MAX_ROUNDS",
+  "updated_at": "2027-01-02T07:37:51.981852+00:00",
   "v3_follow_up": {
-    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-md5-cueparts-v1_decision.yaml",
-    "evidence_id": "AI4S-MVCNET-mvcnet-md5-cueparts-v1",
+    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-md5-cuescale-v1-cost1_decision.yaml",
+    "evidence_id": "AI4S-MVCNET-mvcnet-md5-cuescale-v1-cost1",
     "next_design": null,
     "reason": "round_limit"
   },
